@@ -58,14 +58,14 @@ The screen has one tab for each provider:
 
 <figure><img src="../../.gitbook/assets/hotel-providers-tabs.png" alt="The tabs of Hotel Providers: General, Hotel beds, D-Edge, ElGreco, Seekda, and SkiStar Resort, with the Default Provider field on the General tab"><figcaption><p>The tabs of Hotel Providers.</p></figcaption></figure>
 
-| Tab                | What you set up                                                                                                                      | More                                              |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------- |
-| **General**        | **Default Provider**: the provider used for searching in live offer. The option for D-Edge is labeled **Availpro**.                  |                                                   |
-| **Hotel beds**     | The Hotelbeds connection: endpoints, API key and secret, and the facilities template.                                                | [Hotelbeds integration](hotelbeds-integration.md) |
-| **D-Edge**         | The D-Edge connection: login, push login, and endpoint.                                                                              | [D-Edge integration](d-edge-integration.md)       |
-| **ElGreco**        | The ElGreco connection: URL, username, and password.                                                                                 |                                                   |
-| **Seekda**         | The Seekda connection: credentials, requestor details, channel and PMS hotel IDs, and endpoint.                                      |                                                   |
-| **SkiStar Resort** | The stay lengths SkiStar Sync fetches for each SkiStar resort. The SkiStar connection itself has no tab: Tourpaq Support sets it up. | [SkiStar integration](skistar-integration.md)     |
+| Tab                | What you set up                                                                                                                      | More                                                           |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------- |
+| **General**        | **Default Provider**: the provider used for searching in live offer. The option for D-Edge is labeled **Availpro**.                  |                                                                |
+| **Hotel beds**     | The Hotelbeds connection: endpoints, API key and secret, and the facilities template.                                                | [Hotelbeds integration](hotelbeds-integration.md)              |
+| **D-Edge**         | The D-Edge connection: login, push login, and endpoint.                                                                              | [D-Edge integration](d-edge-integration.md)                    |
+| **ElGreco**        | The ElGreco connection: URL, username, and password.                                                                                 |                                                                |
+| **Seekda**         | The Seekda connection: credentials, requestor details, channel and PMS hotel IDs, and endpoint.                                      | [Seekda Integration](../pms-integration/seekda-integration.md) |
+| **SkiStar Resort** | The stay lengths SkiStar Sync fetches for each SkiStar resort. The SkiStar connection itself has no tab: Tourpaq Support sets it up. | [SkiStar integration](skistar-integration.md)                  |
 
 ## Configuration
 
