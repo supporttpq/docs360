@@ -99,13 +99,20 @@ The text of the **Remarks** tab prints as a bullet list. Internal notes never pr
 
 #### Rules
 
-Rules print on their own pages. Each rule shows its number. Each line of the rule text prints on its own line, and a line that wraps is indented under the number. The payment details of the supplier (creditor name, SWIFT code, and IBAN) print at the top of the first rules page. See [Rules - Hotel Contract Configuration](rules-hotel-contract-configuration.md).
+Rules print on their own pages. Each rule shows its number. Each line of the rule text prints on its own line, and a line that wraps is indented under the number. See [Rules - Hotel Contract Configuration](rules-hotel-contract-configuration.md).
 
 <figure><img src="../.gitbook/assets/hotel-contract-pdf-rules.png" alt="Rule number 6 in the Contract PDF. Each line of the rule text starts on its own line with a bullet, and a line that wraps is indented."><figcaption><p>A rule in the PDF: one line per line of text, wrapped lines indented.</p></figcaption></figure>
+
+#### Payment details
+
+The payment details print at the top of the first rules page. They show the hotel name, and the creditor name, SWIFT code, and IBAN of the supplier. Below **IBAN**, the **Payment terms** line shows the days and the discount of the contract, for example **7 days; discount 2.7%**. The line shows only when the contract has payment terms. You set them on the [Hotel contract - Contract Name](hotel-contract-contract-name.md) page.
+
+<figure><img src="../.gitbook/assets/hotel-contract-pdf-payment-details.png" alt="The Payment Details box of the Hotel Contract PDF with the rows Hotel Name, Creditor Name, SWIFT Code, IBAN, and Payment terms. The Payment terms row shows 7 days; discount 2.7%."><figcaption><p>The Payment details box. The Payment terms line is below IBAN.</p></figcaption></figure>
 
 ## Related pages
 
 * [Actions - Hotel Contract Configurations](actions-hotel-contract-configurations.md): The **Share** tab with the export button.
+* [Hotel contract - Contract Name](hotel-contract-contract-name.md): The **Payment terms** and **Discount (%)** fields.
 * [Rooms – Hotel Contract Configuration](rooms-hotel-contract-configuration.md): Occupancy and infant settings per room type.
 * [Early Booking Discount – Hotel Contract Configuration](early-booking-discount-hotel-contract-configuration.md) and [Stay & Pay - Hotel Contract Configuration](stay-and-pay-hotel-contract-configuration.md): The discounts and offers that print as tables.
 * [Payment Plan - Hotel Contract Configuration](payment-plan-hotel-contract-configuration.md): The payment plan tables.

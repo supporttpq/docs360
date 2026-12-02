@@ -6,7 +6,7 @@ The **Actions** tab lets you run **contract-level bulk actions**. You can reimpo
 
 ***
 
-<figure><img src="../.gitbook/assets/image (8) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/hotel-contract-reimport-options.png" alt="The Import tab of an imported hotel contract. Hotel Allotment, Room Cost, Stay And Pay, Early Booking, Extra Bed Cost, Extra Cost, Release, and Payment terms are ticked. Board Supplements, Gala Dinner, Deposits, and Facilities are not ticked. The Reimport Hotel Contract button is below the list."><figcaption><p>The Import tab of a contract that is already imported.</p></figcaption></figure>
 
 ***
 
@@ -30,20 +30,31 @@ Use this tab to reimport selected sections. Only the selected sections are updat
 
 #### Sections available for reimport
 
-| Section                      | Description                                                   |
-| ---------------------------- | ------------------------------------------------------------- |
-| **Hotel Allotment**          | Reimports allotments for each period and room type.           |
-| **Room Cost**                | Updates room cost per period.                                 |
-| **Stay & Pay**               | Reimports stay/pay deals (for example “Stay 7, Pay 6”).       |
-| **Early Booking**            | Reimports early booking discount rules.                       |
-| **Cut Down Hotel Allotment** | Applies reductions to predefined allotments.                  |
-| **Extra Bed Cost**           | Syncs prices for additional beds.                             |
-| **Extra Cost Rule**          | Reimports extra cost rules.                                   |
-| **Release**                  | Updates release rules (for example lead time before booking). |
-| **Board Supplements**        | Imports supplements like Half Board or Full Board.            |
-| **Gala Dinner**              | Reimports gala dinner rules.                                  |
-| **Deposits**                 | Imports deposit payment structure.                            |
-| **Facilities**               | Imports facilities (e.g., Wi-Fi, Pool, Parking).              |
+| Section               | Description                                                                          |
+| --------------------- | ------------------------------------------------------------------------------------ |
+| **Hotel Allotment**   | Reimports allotments for each period and room type.                                  |
+| **Room Cost**         | Updates room cost per period.                                                        |
+| **Stay And Pay**      | Reimports stay/pay deals (for example “Stay 7, Pay 6”).                              |
+| **Early Booking**     | Reimports early booking discount rules.                                              |
+| **Extra Bed Cost**    | Syncs prices for additional beds.                                                    |
+| **Extra Cost**        | Reimports extra cost rules.                                                          |
+| **Release**           | Updates release rules (for example lead time before booking).                        |
+| **Board Supplements** | Imports supplements like Half Board or Full Board.                                   |
+| **Gala Dinner**       | Reimports gala dinner rules.                                                         |
+| **Deposits**          | Imports deposit payment structure.                                                   |
+| **Payment terms**     | Adds the payment terms and discount of the contract to the creditor of the contract. |
+| **Facilities**        | Imports facilities (e.g., Wi-Fi, Pool, Parking).                                     |
+
+When a contract is not imported yet, all sections are ticked except **Facilities**, which you can't tick, and the button is **Import Hotel Contract**. When a contract is already imported, **Board Supplements**, **Gala Dinner**, **Deposits**, and **Facilities** are unticked, and you can't tick them.
+
+#### Import payment terms
+
+Select **Payment terms** to copy the payment terms of the contract to its creditor. Set **Payment terms** on the contract and save the contract first. If the contract has none, Tourpaq stops the import and shows a message.
+
+* Tourpaq adds a line for the hotel of the contract to the creditor. The line starts on the **From** date of the contract period.
+* If the creditor already has a line for the hotel with the same start date, Tourpaq overwrites its payment terms and discount.
+* Otherwise, Tourpaq adds a new line only when the payment terms or the discount differ from the line that applies before that date.
+* If you don't select **Payment terms**, the payment terms of the creditor stay as they are.
 
 #### Run a reimport
 
