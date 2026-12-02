@@ -88,12 +88,17 @@ A room needs at least one price from Seekda before you book it. Without a price,
 
 ### Example
 
-Seekda sends 20 rooms and a price of 200 for the room code `H010200-CONVENIENT` for May. In Tourpaq:
+The hotel has the room code `H010200-CONVENIENT`, and on 15-01-2029 **Allotment per Day** shows **NO.** 10, **BOOK** 3, and **FREE** 7. You book the room for one week from that day, with two adults:
 
-1. **Allotment per Day** shows 20 rooms on each day in May.
-2. **Room Costs** shows a rule for each day with **Price** 200 and **Single Price** 240, the price Seekda sends for one guest.
-3. You book the room for a week in May. On **Allotment per Day**, **BOOK** is 1 and **FREE** is 19 for each night of the stay.
-4. Tourpaq sends the booking to Seekda with the status **Reserved**.
+1. Create the booking. The **Hotel** panel shows the room, and the **Avail.** column shows the rooms that are still free.
+
+<figure><img src="../../.gitbook/assets/booking-created.png" alt="The Hotel and Booking panels of a booking with a Seekda hotel room for 15-01 to 22-01"><figcaption><p>A booking of the Seekda hotel, with 6 rooms still available.</p></figcaption></figure>
+
+2. Open the hotel, and on the **Allotment per Day** tab, search the week of the stay. For each night, **BOOK** is 4 and **FREE** is 6.
+
+<figure><img src="../../.gitbook/assets/allotment-after-booking.png" alt="The Allotment per Day tab of the Seekda hotel with BOOK 4 and FREE 6 for each night from 15-01 to 21-01"><figcaption><p>Allotment per Day after the booking.</p></figcaption></figure>
+
+Tourpaq sends the booking to Seekda as described in [Bookings sent to Seekda](seekda-integration.md#bookings-sent-to-seekda).
 
 ## Reference
 
