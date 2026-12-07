@@ -19,9 +19,18 @@ At a high level, once a Transport Supplier is configured for it, the Paxport API
 
 * **New bookings** — when a booking including such a flight is made, it is reported to Paxport as a new booking.
 * **Updated bookings** — when a previously reported booking changes (for example passenger or flight details), the change is reported to Paxport as an update.
-* **Cancelled bookings** — when the booking, or the relevant flight on it, is cancelled, the cancellation is reported to Paxport.
+* **Cancelled bookings** — when the booking, or the relevant flight on it, is cancelled, the cancellation is reported to Paxport. This works for transports and for Real Transports.
 
 Each of these is sent automatically, following the timing configured on the supplier's Communication rule (see **Configuration** below) — there is no manual step to trigger a report. The exact data sent for each event follows Paxport's own OpenPax REST API specification; the field-level payload structure is outside the scope of this page.
+
+Paxport accepts a booking only when all its passengers travel together on the same flights. Tourpaq therefore sends:
+
+* One Paxport booking for each airline on the booking, with all that airline's flights, out and home.
+* One Paxport booking for each group of passengers who take the same flights. The first group keeps the booking number. The next groups get a suffix: `-2`, `-3`, and so on.
+
+When a Paxport booking no longer matches the booking in Tourpaq, for example because the airline changed or the passengers travel together again, Tourpaq cancels that Paxport booking.
+
+Tourpaq sends the seats with the booking. If Paxport refuses a seat because it is already taken, Tourpaq sends the booking again without seats.
 
 ### Transport Reporting methods
 
@@ -38,6 +47,10 @@ The methods can be selected on a given Communication rule depends on its **Repor
 ### Configuration
 
 Configuration of the Paxport API happens in two places: the global connection settings under **Setup**, and the per-airline reporting settings on each **Transport Supplier**.
+
+{% hint style="info" %}
+Ask Paxport to set up every airline and every SSR code before you report it. Paxport doesn't accept a code it doesn't know.
+{% endhint %}
 
 #### Setup > Reporting API > Paxport
 
@@ -66,7 +79,7 @@ Below the fields is a **Save** button (saves the configuration) and a **Check co
 
 #### Setup > Reporting API > Carrier codes
 
-This tab maintains the mapping between a flight number's airline prefix and its IATA carrier code, so Tourpaq can identify the correct carrier when reporting a flight to Paxport.
+This tab maintains the mapping between a flight number's airline prefix and the carrier code that Paxport uses for that airline, so Tourpaq reports each flight with the right carrier. Paxport's carrier code is not always the IATA code. For example, flights with prefix `D8` are reported with carrier code `DY`.
 
 <figure><img src="../.gitbook/assets/carrier-codes-tab.png" alt=""><figcaption></figcaption></figure>
 
@@ -76,6 +89,10 @@ This tab maintains the mapping between a flight number's airline prefix and its 
 | **New** button | Adds a new, editable row with two required fields: **Flight number prefix** and **Carrier code**. A save icon and a cancel icon appear on the row while it is being edited. |
 | List table     | Columns: **Flight number prefix** and **Carrier code**, both sortable. Each row has an edit (pencil) icon and a delete (trash) icon.                                        |
 | Pagination     | Page selector and a page-size selector (e.g. 25/page) at the bottom of the list.                                                                                            |
+
+{% hint style="info" %}
+When a flight number prefix has no mapping, Tourpaq reports the letters at the start of the flight number as the carrier code, without digits. A `D8` flight goes as `D`, and Paxport rejects it. Add the mapping before the first report.
+{% endhint %}
 
 #### Transport Supplier
 
@@ -87,19 +104,19 @@ On the Transport Supplier's **Communication** tab, each communication rule start
 
 The remaining columns on the Communication tab define when and how the rule fires. The ones introduced or changed by this feature are described above; the other columns already existed for FTP/Mail-based reporting and are listed here for completeness:
 
-| Column                                                              | Description                                                                                                                                                                                                                                             |
-| ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Out/Home**                                                        | Direction the rule applies to: **Outbound** or **Homebound**.                                                                                                                                                                                           |
-| **Departure** / **Arrival**                                         | The departure and/or arrival points the rule is restricted to (multi-select, e.g. "Selected all" or "Multiple selected"; left empty to apply to all).                                                                                                   |
-| **Hour**                                                            | Time of day the report is sent.                                                                                                                                                                                                                         |
-| **Reporting Type**                                                  | The Transport Reporting type this rule applies to (e.g. Paxport API).                                                                                                                                                                                   |
-| **Minutes B.D**, **Days B.D**, **Days B.D.T**, **Minutes interval** | Not specified in detail by this feature — existing scheduling fields controlling how long before departure, and at what interval, the report is triggered.                                                                                              |
-| **Alternative**                                                     | Alternative reporting type                                                                                                                                                                                                                              |
-| **Email** / **Subject**                                             | Enter the recipient's email address and define the subject line of the email.                                                                                                                                                                           |
-| **FTP System**                                                      | The FTP system to use — not applicable when Method is API. If using FTP, select the appropriate FTP configuration/system. (is defined in System Setup FTP menu).                                                                                        |
-| **Use F.no**, **Stop Sale**, **ADL**                                | <p>Checkbox: Use flight number if enabled.</p><p>Checkbox: Mark if this triggers a Stop Sale action.<br>Checkbox: Enable ADL flag if needed. ADL reporting must is done whenever there are changes to a flight after the initial reporting is sent.</p> |
-| **Resend**                                                          | Work only with ADL checkbox marked and offer the posibility to resend any ADl report for a specific date.                                                                                                                                               |
-| **Comm.**                                                           | Communication link: gives access to the latest payload sent to, and the latest response received from, the Paxport API for this rule, to help diagnose communication issues.                                                                            |
+| Column                                                              | Description                                                                                                                                                                                                                                                                                                                        |
+| ------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Out/Home**                                                        | Direction the rule applies to: **Outbound** or **Homebound**.                                                                                                                                                                                                                                                                      |
+| **Departure** / **Arrival**                                         | The departure and/or arrival points the rule is restricted to (multi-select, e.g. "Selected all" or "Multiple selected"; left empty to apply to all).                                                                                                                                                                              |
+| **Hour**                                                            | Time of day the report is sent.                                                                                                                                                                                                                                                                                                    |
+| **Reporting Type**                                                  | The Transport Reporting type this rule applies to (e.g. Paxport API).                                                                                                                                                                                                                                                              |
+| **Minutes B.D**, **Days B.D**, **Days B.D.T**, **Minutes interval** | Not specified in detail by this feature — existing scheduling fields controlling how long before departure, and at what interval, the report is triggered.                                                                                                                                                                         |
+| **Alternative**                                                     | Alternative reporting type                                                                                                                                                                                                                                                                                                         |
+| **Email** / **Subject**                                             | Enter the recipient's email address and define the subject line of the email.                                                                                                                                                                                                                                                      |
+| **FTP System**                                                      | The FTP system to use — not applicable when Method is API. If using FTP, select the appropriate FTP configuration/system. (is defined in System Setup FTP menu).                                                                                                                                                                   |
+| **Use F.no**, **Stop Sale**, **ADL**                                | <p>Checkbox: Use flight number if enabled.</p><p>Checkbox: Mark if this triggers a Stop Sale action.<br>Checkbox: Enable ADL flag if needed. ADL reporting must is done whenever there are changes to a flight after the initial reporting is sent.</p>                                                                            |
+| **Resend**                                                          | Work only with ADL checkbox marked and offer the posibility to resend any ADl report for a specific date.                                                                                                                                                                                                                          |
+| **Comm.**                                                           | Communication link: gives access to the latest payload sent to, and the latest response received from, the Paxport API for this rule, to help diagnose communication issues. A run that failed is listed too, with "- failed" after its title, so you can read Paxport's answer. Tourpaq runs it again at the next scheduled time. |
 
 #### Transport
 
@@ -112,7 +129,7 @@ Besides being configured on the **Transport Supplier, Paxport API** reporting ca
 <figure><img src="../.gitbook/assets/image (300).png" alt="The Settings section on a transport&#x27;s Overview tab, with Tour Operator Name and Reporting Type (set to Paxport API) highlighted"><figcaption><p>The Settings section under a transport's Overview tab, with Tour Operator Name and Reporting Type set to Paxport API.</p></figcaption></figure>
 
 {% hint style="info" %}
-The **Tour Operator Name** field is available next to **Tour Operator Code** in **Settings**. Both of them must be completed when **Paxport API** is selected as the reporting type, as the value is required (not mandatory) for **Paxport API** reporting.
+The **Tour Operator Name** field is available next to **Tour Operator Code** in **Settings**. Both of them must be completed when **Paxport API** is selected as the reporting type, as the value is required (not mandatory) for **Paxport API** reporting. Use the tour operator code and name that Paxport gave you.
 {% endhint %}
 
 The same **Reporting Type** and **Tour Operator Name** settings are also available in the general settings of a **Real Transport**, so reporting can be configured per departure.
@@ -131,19 +148,22 @@ The same **Reporting Type** and **Tour Operator Name** settings are also availab
 
 ### Rules and conditions
 
-| Condition                                                             | System behavior                                                                                                        |
-| --------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| **Enable** is unchecked on the Paxport tab                            | **Paxport API** cannot be selected as a Reporting Type / Method anywhere.                                              |
-| **Enable** is checked and credentials are valid                       | **Paxport API** is available for selection as a Reporting Type on Transport Suppliers.                                 |
-| A Communication rule's Reporting Type is **Paxport API**              | Only **API** can be chosen as the Method for that rule; **FTP** and **Mail** are disabled.                             |
-| A Communication rule's Reporting Type does not support the API method | **API** is disabled as a Method for that rule.                                                                         |
-| Domain name has no scheme prefix                                      | `https://` is assumed.                                                                                                 |
-| **ping** succeeds (HTTP 200)                                          | The server is reachable and the entered credentials were accepted.                                                     |
-| **ping\_dependencies** returns HTTP 200                               | All of Paxport's backend systems are available.                                                                        |
-| **ping\_dependencies** returns HTTP 503                               | At least one of Paxport's backend systems could not be contacted, even though the credentials themselves may be valid. |
-| Reporting Type **Paxport** (file-based) vs. **Paxport API**           | The two are independent: SSR codes and other configuration are not shared or inherited between them.                   |
-| Reporting Type **Radixx** (existing API-based reporting)              | Not migrated to this new structure — kept as-is; out of scope for this feature.                                        |
-| Passport data / API-style passenger documents                         | Not supported by this integration — adding this data to bookings is explicitly out of scope.                           |
+| Condition                                                                                   | System behavior                                                                                                                                                                                                             |
+| ------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Enable** is unchecked on the Paxport tab                                                  | **Paxport API** cannot be selected as a Reporting Type / Method anywhere.                                                                                                                                                   |
+| **Enable** is unchecked and a Communication rule already uses **Paxport API**               | Tourpaq sends nothing for that rule: no request to Paxport, no email, and no warning. Tourpaq keeps what it already reported, so the first run after you check **Enable** again sends every booking that is new or changed. |
+| **Enable** is checked, but **Domain name**, **URL**, **Username**, or **Password** is empty | Tourpaq sends nothing and raises a warning in the **Transport Warnings** notification list. Complete the settings under **Setup > Reporting API > Paxport**.                                                                |
+| **Enable** is checked and credentials are valid                                             | **Paxport API** is available for selection as a Reporting Type on Transport Suppliers.                                                                                                                                      |
+| A booking flies with a different airline home than out                                      | Tourpaq sends two Paxport bookings, one for each airline. Paxport requires the home flight to depart at least 50 hours after the outbound flight. Tourpaq doesn't check this.                                               |
+| A Communication rule's Reporting Type is **Paxport API**                                    | Only **API** can be chosen as the Method for that rule; **FTP** and **Mail** are disabled.                                                                                                                                  |
+| A Communication rule's Reporting Type does not support the API method                       | **API** is disabled as a Method for that rule.                                                                                                                                                                              |
+| Domain name has no scheme prefix                                                            | `https://` is assumed.                                                                                                                                                                                                      |
+| **ping** succeeds (HTTP 200)                                                                | The server is reachable and the entered credentials were accepted.                                                                                                                                                          |
+| **ping\_dependencies** returns HTTP 200                                                     | All of Paxport's backend systems are available.                                                                                                                                                                             |
+| **ping\_dependencies** returns HTTP 503                                                     | At least one of Paxport's backend systems could not be contacted, even though the credentials themselves may be valid.                                                                                                      |
+| Reporting Type **Paxport** (file-based) vs. **Paxport API**                                 | The two are independent: SSR codes and other configuration are not shared or inherited between them.                                                                                                                        |
+| Reporting Type **Radixx** (existing API-based reporting)                                    | Not migrated to this new structure — kept as-is; out of scope for this feature.                                                                                                                                             |
+| Passport data / API-style passenger documents                                               | Not supported by this integration — adding this data to bookings is explicitly out of scope.                                                                                                                                |
 
 ### Manifestation in Tourpaq
 
@@ -155,7 +175,7 @@ The same **Reporting Type** and **Tour Operator Name** settings are also availab
 
 **Given:**
 
-* **Setup > Reporting API > Paxport**: Enable is checked, Domain name `staging.paxport.se`, URL `openpax2-api/rest`, Username `bravotours`, Password set.
+* **Setup > Reporting API > Paxport**: Enable is checked, Domain name `staging.paxport.se`, URL `openpax2-api/rest`, Username and Password set.
 * Transport Supplier "Airseven (Paxport API)" has Reporting Type set to **Paxport API**, and a Communication rule with Method **API**, Out/Home **Outbound**, Hour `09:00`, Minutes B.D `60`.
 
 **When:**
