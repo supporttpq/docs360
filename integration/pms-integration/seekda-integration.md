@@ -35,7 +35,7 @@ Before you start, make sure the [Seekda connection of the company](seekda-integr
 
 <figure><img src="../../.gitbook/assets/room-types.png" alt="The Room Types tab of a hotel with two rooms and their room codes"><figcaption><p>Seekda identifies each room by its room code.</p></figcaption></figure>
 
-A room code that doesn't exist on the hotel changes nothing in Tourpaq. Seekda doesn't get an error for it.
+If Seekda sends a room code that doesn't exist on the hotel, Tourpaq refuses the request and Seekda gets an error.
 
 ### What Seekda updates in Tourpaq
 
@@ -43,16 +43,19 @@ Tourpaq processes the updates in the background, so they show a short time after
 
 **Availability.** Seekda sends the number of rooms for a period.
 
-* **Allotment per Day**: **NO.** is set to the rooms Seekda sends, plus the rooms already booked in Tourpaq.
-* Days in the past are ignored.
+* **Allotment per Day**: **NO.** is set to the rooms Seekda sends, plus the rooms already booked in Tourpaq. If Seekda sends no number of rooms, the allotment stays as it is.
+* When Seekda closes a room (a stop sale), Tourpaq stops the sale of the room on those days. When Seekda opens it again, Tourpaq lifts the stop sale, except on days that a stop sale set in Tourpaq still covers. Days without an allotment don't change.
+* Seekda can limit a message to certain weekdays. Tourpaq changes only those days. Days in the past are ignored.
 * When Seekda sends rooms for dates that have no allotment yet, Tourpaq schedules a price list update for the room.
 
 <figure><img src="../../.gitbook/assets/allotment-per-day.png" alt="The Allotment per Day tab of the Seekda test hotel with 20 rooms per day in May"><figcaption><p>Availability from Seekda on Allotment per Day.</p></figcaption></figure>
 
 **Prices.** Seekda sends the price of a room for a period.
 
-* **Room Costs**: one rule for each day. **Price** is the price of the room, and **Single Price** is the price for one guest.
+* **Room Costs**: one rule for each day. **Price** is the price of the room, and **Single Price** is the price for one guest. When Seekda sends a price with and without tax, Tourpaq uses the price with tax.
 * **Extra Beds Costs**: the prices Seekda sends for extra guests, by age group.
+* Seekda can limit a price to certain weekdays. Tourpaq writes only those days. A rate that carries no price changes no cost. A negative price is refused.
+* Tourpaq doesn't use the closed to arrival and closed to departure restrictions that Seekda can send.
 * Tourpaq converts the prices to the currency of the hotel's creditor. If the hotel has no creditor currency, Tourpaq uses the company currency.
 * Tourpaq keeps the rate plan code of Seekda on the prices. It sends the code back with every booking of the room.
 
@@ -139,8 +142,8 @@ Seekda identifies the hotel by the **Code** of the hotel (**Overview › Basic s
 
 * **Seekda reports "Invalid or missing credentials":** check that **Username** and **Secret** on the **Seekda** tab are the ones Seekda sends.
 * **Seekda reports that the hotel doesn't exist or isn't assigned to Seekda:** check that the **Code** of the hotel is the hotel code Seekda sends, and that **Managed by** is **Seekda**.
-* **Seekda reports success, but nothing changes in Tourpaq:** check that the **Room Code** of the room type is the room code Seekda sends.
-* **The price is missing or in the wrong currency:** Tourpaq needs a currency rate from the currency of Seekda to the currency of the hotel's creditor. Without a rate, Tourpaq keeps the amount as Seekda sends it.
+* **Seekda reports that a room with the code doesn't exist for the hotel:** check that the **Room Code** of the room type is the room code Seekda sends.
+* **The price is missing or in the wrong currency:** check that Seekda sent an amount for the rate. Tourpaq also needs a currency rate from the currency of Seekda to the currency of the hotel's creditor. Without a rate, Tourpaq keeps the amount as Seekda sends it.
 
 ## Related pages
 
