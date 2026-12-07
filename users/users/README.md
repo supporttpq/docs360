@@ -176,7 +176,18 @@ The guide team user type is used in the situations when a guide that manages tou
 The guide team user type can have the following additional rights:
 
 * Allow to add special cost
-* Is destination Admin
+* **Is destination admin**
+
+**Is destination admin** gives SMS in the Guide App. When the guide team login has it, the guide team login and the team's own guides see the SMS screens:
+
+* The team's own guides are the guide names you add in the **Guide Names** field of the team under **Users → Guide Teams**. A guide logs in to the Guide App with the login you create under **Users → Guide Names**.
+* A guide reaches the same guests as the team login: the team's resorts and brands, with the brand's SMS templates. See [SMS in the Guide App](../../guest-app/guide-app/sms.md).
+* A guide who is not linked to a guide team has no SMS screens.
+* Guides see a change to the setting after they log out of the Guide App and log in again.
+
+{% hint style="info" %}
+Link a guide to one guide team only. A guide linked to several teams gets the setting, resorts, and brands of just one of them.
+{% endhint %}
 
 #### 🔑 **Guide Master**
 

@@ -26,9 +26,10 @@ The Guide App is not the Guest App. Guests sign in to the Guest App with a booki
 
 ### Preconditions
 
-* A Tourpaq user for the guide — see [Users Management](../../users/users/users-management.md) and [Guide teams](../../guides/).
+* A Tourpaq user for the guide — see [Users Management](../../users/users/users-management.md) and [Guide teams](../../guides/). A guide logs in with the login created under **Users → Guide Names** and needs no two-factor code. See [2 Factor Authentication](../../2-factor-authentication.md).
 * The Guide App is installed on the guide's device.
 * For **Lists**: the user is a **guide** or **guide master**. Other users cannot generate the export files.
+* For **Sms**: the guide team login has **Is destination admin**. The guide team login and the team's own guides then see the SMS screens. See [Users](../../users/users/).
 * For excursion sales in **Extras**: the setup described on Extras. Only guides can sell products in the app.
 
 ### How-to
@@ -95,8 +96,6 @@ After sign-in, the **Home** screen shows the sections listed under Field Referen
 
 <figure><img src="../../.gitbook/assets/guide-app-login.png" alt="Guide App sign-in screen with the Username and Password fields and a green Login button" width="188"><figcaption><p>The Guide App sign-in screen.</p></figcaption></figure>
 
-
-
 | Field        | Description                               | Notes                                                                          |
 | ------------ | ----------------------------------------- | ------------------------------------------------------------------------------ |
 | **Username** | The username of the guide's Tourpaq user. | The same username the guide uses to sign in to Tourpaq Office.                 |
@@ -114,7 +113,7 @@ After sign-in, the **Home** screen shows the sections listed under Field Referen
 
 #### Side menu
 
-<figure><img src="../../.gitbook/assets/guide-app-side-menu.png" alt="Side menu listing the ten Home sections, then Change Password and Logout, with the brand selector at the bottom" width="375"><figcaption><p>The side menu, opened with the three lines icon </p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/guide-app-side-menu.png" alt="Side menu listing the ten Home sections, then Change Password and Logout, with the brand selector at the bottom" width="375"><figcaption><p>The side menu, opened with the three lines icon</p></figcaption></figure>
 
 | Item                                                                                                                               | Description                                                                                    |
 | ---------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
@@ -137,7 +136,7 @@ After sign-in, the **Home** screen shows the sections listed under Field Referen
 | **Guides**        | Not yet documented.                                                                                                |
 | **Reminder**      | Not yet documented.                                                                                                |
 | **Reports**       | Not yet documented.                                                                                                |
-| **Sms**           | Not yet documented.                                                                                                |
+| **Sms**           | Send SMS to guests. Needs **Is destination admin** on the guide team login. See [SMS](sms.md).                     |
 | **Conversations** | Chat with guests. Not yet documented in detail.                                                                    |
 
 #### Session
