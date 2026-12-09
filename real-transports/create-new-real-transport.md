@@ -118,22 +118,74 @@ Examples may include:
 
 ***
 
-**Parent -** Links this real transport, the child, to another real transport, the parent. You can select the parent only when you create the real transport. In an existing real transport, the field is read-only.
+**Parent -** Links this real transport, the child, to another real transport, the parent. You can select the parent only when you create the real transport. In an existing real transport, the field is read-only. See [Parent and child transports](create-new-real-transport.md#parent-and-child-transports).
 
-If you use **parent-child transports**, the system can **share the same seat layout** between them:
+***
 
-* The child transport uses the **same layout selected for the parent** in the **Layout** tab.
+**Transport Supplier -** Defines the supplier responsible for operating the transport (**Example: saxaxa)**
 
-For **Real Transport + Parent/Child transports**, the system ties together **allotments**, **seat layout**, and **seat cost** like this:
+***
 
-#### 1) Allotment handling (what gets booked) <a href="#undefined" id="undefined"></a>
+**Hide as Filter on Lists -** Hide the real transport in the lists throught the system
 
-When a booking is created with a **child transport**, the seat usage is deducted from **both**:
+* Enabled - The transport will **not** appear as a selectable filter.
+* Disabled - The transport can be selected in filters throughout the system.
 
-* the **child transport allotment**, and
-* the relevant **parent transport allotment(s)**
+***
 
-The **outbound Real Transport** uses one Real Transport, while the **homebound Real Transport** uses another. Therefore, they always have **different parent Real Transports**.
+**Use for Homebound -** Check this when is it used for return home
+
+* Enabled - The transport becomes available for homebound assignments.
+
+***
+
+## Parent and child transports
+
+Use a parent and a child when passengers from different departure points fly on the same main flight and share its seats.
+
+* The **parent** is the real transport of the main flight, for example Copenhagen to Phuket (CPHHKT).
+* A **child** is the real transport of another departure point that uses the main flight, for example Aalborg to Phuket (AALHKT), where the passenger changes flights in Copenhagen.
+
+One parent can have several children, such as Aalborg, Aarhus, and Billund. A real transport has one parent at most.
+
+A child can be only another departure point on the main flight. It can also include an extra feeder flight with its own cost. The **Real Transport: Use child cost** option decides whose cost Tourpaq uses. See [Cost](create-new-real-transport.md#cost).
+
+### How the child and the parent work together
+
+|                 | Parent                                                     | Child                                                                                                                                                                                           |
+| --------------- | ---------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Departures**  | Its own departures, with its own times and flight number.  | Its own departures, with its own times and flight number. You can create a child departure only on a date that exists in the parent. Tourpaq links it to the parent departure of the same date. |
+| **Seats**       | The seats of the main flight.                              | Its own seats on each departure. A passenger also takes a seat of the parent departure.                                                                                                         |
+| **Booked**      | The bookings of the parent and of all its children.        | Only the bookings made on the child.                                                                                                                                                            |
+| **Seat layout** | The layout of the main flight.                             | Can use the same layout as the parent. See [Seat layout](create-new-real-transport.md#seat-layout).                                                                                             |
+| **Cost**        | Used when **Real Transport: Use child cost** is unchecked. | Used when **Real Transport: Use child cost** is checked.                                                                                                                                        |
+
+### Set up a parent and a child
+
+1. Create the parent real transport and its departures.
+2. Create the child real transport and select the parent in **Parent**. After you save, the field is read-only.
+3. On the **Departures** tab of the child, create the departures. Use only dates that exist in the parent. Otherwise, Tourpaq shows the message “Some of the selected departures do not exist in the parent transport and cannot be added!”
+4. To share the seat layout, select the layout of the parent for the child. See [Seat layout](create-new-real-transport.md#seat-layout).
+5. If you use the child cost, enter the cost on each child departure. See [Cost](create-new-real-transport.md#cost).
+
+### How a booking uses the seats of the parent
+
+When you book a child transport, Tourpaq takes the seats from two departures for each leg of the trip:
+
+* the child departure of that date, and
+* the parent departure of the same date.
+
+The outbound leg and the homebound leg are different real transports, so they have different parents. The outbound child uses the outbound parent, and the homebound child uses the homebound parent.
+
+Tourpaq accepts the booking only if both departures have enough free seats. If the parent departure has too few free seats, Tourpaq refuses the booking and shows the message “There are no available seats for outbound in the parent transport!” (or “homebound” for the return leg). The parent limits the sales of all its children: when a parent departure is sold out, you can't book any of its children on that date, even if a child still has free seats.
+
+On the **Departures** tab of a child, the **Booked attached** column shows the booked seats of the parent departure. The column is hidden by default. Select it in the column selector, the three-dot icon above the table.
+
+**Example:** On 23-12-2026, the parent CPHHKT has 15 seats and 13 booked. The child AALHKT has 20 seats and 2 booked. Those 2 bookings are part of the 13 on the parent, which is the number in **Booked attached** on the child. Two seats are left on the parent, so Tourpaq refuses a booking for three passengers on any child of this parent. On 30-12-2026, the parent has 10 seats and 10 booked, so you can't book any of its children on that date, although the child AALHKT shows 20 seats and no bookings.
+
+<figure><img src="../.gitbook/assets/child-departures-booked-attached.png" alt="The Departures tab of the child AALHKT with the columns Seats, Guaranteed, Booked, and Booked attached."><figcaption><p>The child AALHKT: Booked shows its own bookings, and Booked attached shows the booked seats of the parent.</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/parent-departures-booked.png" alt="The Departures tab of the parent CPHHKT with 15 seats and 13 booked on 23-12-2026."><figcaption><p>The parent CPHHKT: Booked includes the bookings of its children.</p></figcaption></figure>
 
 See: [Allotments](https://manual.tourpaq.com/transport/transport/allotments)
 
@@ -141,7 +193,7 @@ Also, for **child transports**, **Fix quota generation depends on the parents**�
 
 See: [Transport creation](https://manual.tourpaq.com/transport/transport/transport-creation)
 
-#### 2) Layout (what seats look like) <a href="#undefined" id="undefined"></a>
+### Seat layout
 
 If you use **shared layouts** (parent/child):
 
@@ -154,7 +206,7 @@ For a specific **Real Transport departure**, assign the seating layout in the Re
 
 See: [Layout](https://manual.tourpaq.com/real-transports/layout)
 
-#### 3) Cost (how seat prices are calculated) <a href="#undefined" id="undefined"></a>
+### Cost
 
 * Seat **cost price per seat** is derived from **transport allotments** (guaranteed seats, pro rates, free/booked intervals) and **tax**, per the algorithm in the Transport Dashboard.
 
@@ -178,28 +230,15 @@ The seats and the load factor always come from the parent.
 
 <figure><img src="../.gitbook/assets/booking-profit-child-transport-cost.png" alt="The Profit tab of a booking with a child transport, with a transport cost of 25,434 DKK."><figcaption><p>The transport cost in the Profit tab of a booking with a child transport.</p></figcaption></figure>
 
+**In the Price List**, hover over a value in the **PD1** column (**PD2** to **PD4** for the other intervals) to see the costs behind the profit forecast. **Transport** shows the Base Cost of the transport, followed by the calculated transport cost in parentheses. If no Base Cost is set, it shows only the calculated cost. With **Real Transport: Use child cost** checked, both values come from the child transport. With the option unchecked, they come from the parent transport. In the example, the Base Cost is 13,400 (6,700 for each leg) and the calculated cost is 12,717, the same cost per passenger that the **Profit** tab uses.
+
+<figure><img src="../.gitbook/assets/price-list-pd1-tooltip.png" alt="The Price List with the tooltip of a PD1 value, showing Transport 13400.00 (12717.00) and the other costs."><figcaption><p>The tooltip of a PD1 value in the Price List: the Base Cost of the child transport and, in parentheses, its calculated cost.</p></figcaption></figure>
+
 {% hint style="warning" %}
 Enter the cost on the departures of the child transport. Tourpaq doesn't use the parent cost as a fallback, so a child departure without a cost has a transport cost of 0.
 {% endhint %}
 
-Tourpaq applies the option to a departure the next time it recalculates the cost of that departure, for example after you change the cost. See [When is the cost updated on the booking?](departures/#when-is-the-cost-updated-on-the-booking)
-
-***
-
-**Transport Supplier -** Defines the supplier responsible for operating the transport (**Example: saxaxa)**
-
-***
-
-**Hide as Filter on Lists -** Hide the real transport in the lists throught the system
-
-* Enabled - The transport will **not** appear as a selectable filter.
-* Disabled - The transport can be selected in filters throughout the system.
-
-***
-
-**Use for Homebound -** Check this when is it used for return home
-
-* Enabled - The transport becomes available for homebound assignments.
+When you check or uncheck the option, Tourpaq marks all future departures of child transports for recalculation. The price service then recalculates their cost in the background and updates the price lists and the bookings. See [When is the cost updated on the booking?](departures/#when-is-the-cost-updated-on-the-booking)
 
 ***
 
