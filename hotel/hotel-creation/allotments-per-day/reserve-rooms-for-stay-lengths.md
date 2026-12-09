@@ -65,42 +65,43 @@ You reserve rooms for an **arrival day** and a **stay length**.
 
 This lets you reserve rooms for specific durations.
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) ( (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ZCqO8EQ5P5Mioq1zbQAc/blobs/UEHcKjfKikuzaCjTXONn/allotment-per-day-stay-length.png" alt="Allotment per Day after Search With Stay Length. The Stay Length column 7 is at the right of the table, after the PAX1, PAX2, PAX3, PAX4+, and Min columns."><figcaption><p>The result of Search With Stay Length: one column for each stay length.</p></figcaption></figure>
 
 ### Fields
 
-| Column        | Meaning                                                                                                                                                                                                                       |
-| ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ROOM TYPE     | Room type / code.                                                                                                                                                                                                             |
-| DATE          | Date of arrival.                                                                                                                                                                                                              |
-| DAY           | Weekday.                                                                                                                                                                                                                      |
-| NO.           | Total rooms allocated for the date.                                                                                                                                                                                           |
-| SECURED       | The number of secured rooms                                                                                                                                                                                                   |
-| GUARANTEED    | The number of guaranteed rooms                                                                                                                                                                                                |
-| BOOK          | Rooms booked for the date.                                                                                                                                                                                                    |
-| FREE          | Rooms still available.                                                                                                                                                                                                        |
-| DAYS          | <p>The number of days before arrival, the release is executed (only daily releases).<br>The cell is empty if no release rules are defined.<br>The cell is editable, allowing the release days to be edited.</p>               |
-| R             | <p>If the release is executed, the box is checked, and the release can be undone by removing the checkmark.</p><p>When a release is undone, edit DAYS with the new deadline and update AR and SR to make rooms available.</p> |
-| AR            | <p>The number of allotment rooms released.</p><p>Edit AR when a release is undone to adjust the number of rooms moved back.</p>                                                                                               |
-| SR            | <p>The number of secured rooms released.<br>Edit SR when a release is undone to adjust the number of rooms moved back.</p>                                                                                                    |
-| PAX 1 - PAX 4 | Max rooms by occupancy (1–4 pax).                                                                                                                                                                                             |
-| MIN           | Minimum stay (nights).                                                                                                                                                                                                        |
-| STAY LENGTH   | Columns where you reserve rooms per stay length. Only stay lengths from the company's **Minimum Reserve Stay Length** (3 or 5 days) and up are shown.                                                                         |
+| Column       | Meaning                                                                                                                                                                                                                       |
+| ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ROOM TYPE    | Room type / code.                                                                                                                                                                                                             |
+| DATE         | Date of arrival.                                                                                                                                                                                                              |
+| DAY          | Weekday.                                                                                                                                                                                                                      |
+| NO.          | Total rooms allocated for the date.                                                                                                                                                                                           |
+| SECURED      | The number of secured rooms                                                                                                                                                                                                   |
+| GUARANTEED   | The number of guaranteed rooms                                                                                                                                                                                                |
+| BOOK         | Rooms booked for the date.                                                                                                                                                                                                    |
+| FREE         | Rooms still available.                                                                                                                                                                                                        |
+| DAYS         | <p>The number of days before arrival, the release is executed (only daily releases).<br>The cell is empty if no release rules are defined.<br>The cell is editable, allowing the release days to be edited.</p>               |
+| R            | <p>If the release is executed, the box is checked, and the release can be undone by removing the checkmark.</p><p>When a release is undone, edit DAYS with the new deadline and update AR and SR to make rooms available.</p> |
+| AR           | <p>The number of allotment rooms released.</p><p>Edit AR when a release is undone to adjust the number of rooms moved back.</p>                                                                                               |
+| SR           | <p>The number of secured rooms released.<br>Edit SR when a release is undone to adjust the number of rooms moved back.</p>                                                                                                    |
+| PAX1 - PAX4+ | Max rooms by occupancy (one to four or more passengers).                                                                                                                                                                      |
+| MIN          | Minimum stay (nights).                                                                                                                                                                                                        |
+| STAY LENGTH  | Columns where you reserve rooms per stay length. Only stay lengths from the company's **Minimum Reserve Stay Length** (3 or 5 days) and up are shown.                                                                         |
 
 {% hint style="warning" %}
 **Stay length (for example 5, 6, 7, 8)**: Hover a cell to see reserved, booked, available, and free rooms for that stay length.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) ( (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ZCqO8EQ5P5Mioq1zbQAc/blobs/fsc1hV5S0hlbssntgyrl/allotment-per-day-stay-length-tooltip.png" alt="Tooltip over a Stay Length cell of Allotment per Day with the lines Reserved rooms, Booked rooms, Available rooms, Free rooms (FHA), and Free rooms for all."><figcaption><p>The tooltip of a Stay Length cell.</p></figcaption></figure>
 
 The tooltip helps you interpret what the cell value actually means.
 
-| **Value**           | **Explanation**                                                                                                                                                            |
-| ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Reserved rooms**  | The number of rooms reserved for the current stay length. This is the same number shown in the cell, displayed in the tooltip for easier visibility.                       |
-| **Booked rooms**    | The number of rooms booked with a stay length equal to the current stay length, or a multiple of it.                                                                       |
-| **Available rooms** | The number of rooms still available from the total reserved rooms.                                                                                                         |
-| **Free rooms**      | The number of rooms that are not reserved for any stay length and are free to book. “Free” indicates that it is possible to reserve additional rooms for this stay length. |
+| **Value**              | **Explanation**                                                                                                                                                                                                                           |
+| ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Reserved rooms**     | The number of rooms reserved for the current stay length. This is the same number shown in the cell, displayed in the tooltip for easier visibility.                                                                                      |
+| **Booked rooms**       | The number of rooms booked with a stay length equal to the current stay length, or a multiple of it.                                                                                                                                      |
+| **Available rooms**    | The number of rooms still available from the total reserved rooms.                                                                                                                                                                        |
+| **Free rooms (FHA)**   | The number of free rooms for the current stay length, including the rooms reserved for it. The price list shows it as **FHA**.                                                                                                            |
+| **Free rooms for all** | The number of rooms that are not reserved for any stay length and are free to book. It is **Free rooms (FHA)** minus **Available rooms**, and never below 0. It shows if it is possible to reserve additional rooms for this stay length. |
 
 {% hint style="info" %}
 Stay length reservations are applied per eligible transport interval.
@@ -114,9 +115,9 @@ For each possible duration (based on the eligible transport intervals), rooms ca
 The same rule applies to the **number of booked rooms**. The booked value reflects not only the exact stay length, but also all multiples of that stay length.
 {% endhint %}
 
-The **Free Hotel Allotment (FHA)** in the price list represents the total of **Available** plus **Free** rooms.
+The **Free Hotel Allotment (FHA)** in the price list represents the total of **Available rooms** plus **Free rooms for all**.
 
-<figure><img src="../../../.gitbook/assets/image (4) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ZCqO8EQ5P5Mioq1zbQAc/blobs/v6K6Lxxf48Iq3RfDxOqz/price-list-and-stay-length.png" alt="The Price list with the Stay Length filter set to 7 and the FHA column showing 2 for a room. Below it, Allotment per Day for the same room and date with the Stay Length tooltip: Reserved rooms 2, Booked rooms 0, Available rooms 2, Free rooms (FHA) 2, Free rooms for all 0."><figcaption><p>The FHA column in the price list and the Stay Length cell in Allotment per Day for the same room and date.</p></figcaption></figure>
 
 {% hint style="info" %}
 * After changes are made, the system may require up to one minute to update and display the new values.

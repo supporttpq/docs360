@@ -30,22 +30,32 @@ Use this tab to reimport selected sections. Only the selected sections are updat
 
 #### Sections available for reimport
 
-| Section               | Description                                                                          |
-| --------------------- | ------------------------------------------------------------------------------------ |
-| **Hotel Allotment**   | Reimports allotments for each period and room type.                                  |
-| **Room Cost**         | Updates room cost per period.                                                        |
-| **Stay And Pay**      | Reimports stay/pay deals (for example “Stay 7, Pay 6”).                              |
-| **Early Booking**     | Reimports early booking discount rules.                                              |
-| **Extra Bed Cost**    | Syncs prices for additional beds.                                                    |
-| **Extra Cost**        | Reimports extra cost rules.                                                          |
-| **Release**           | Updates release rules (for example lead time before booking).                        |
-| **Board Supplements** | Imports supplements like Half Board or Full Board.                                   |
-| **Gala Dinner**       | Reimports gala dinner rules.                                                         |
-| **Deposits**          | Imports deposit payment structure.                                                   |
-| **Payment terms**     | Adds the payment terms and discount of the contract to the creditor of the contract. |
-| **Facilities**        | Imports facilities (e.g., Wi-Fi, Pool, Parking).                                     |
+| Section               | Description                                                                                                                                                                                       |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Hotel Allotment**   | Reimports allotments for each period and room type. With **Room Occupancy**, it also imports the PAX limits. See [Import PAX limits](actions-hotel-contract-configurations.md#import-pax-limits). |
+| **Room Cost**         | Updates room cost per period.                                                                                                                                                                     |
+| **Stay And Pay**      | Reimports stay/pay deals (for example “Stay 7, Pay 6”).                                                                                                                                           |
+| **Early Booking**     | Reimports early booking discount rules.                                                                                                                                                           |
+| **Extra Bed Cost**    | Syncs prices for additional beds.                                                                                                                                                                 |
+| **Extra Cost**        | Reimports extra cost rules.                                                                                                                                                                       |
+| **Release**           | Updates release rules (for example lead time before booking).                                                                                                                                     |
+| **Board Supplements** | Imports supplements like Half Board or Full Board.                                                                                                                                                |
+| **Gala Dinner**       | Reimports gala dinner rules.                                                                                                                                                                      |
+| **Deposits**          | Imports deposit payment structure.                                                                                                                                                                |
+| **Payment terms**     | Adds the payment terms and discount of the contract to the creditor of the contract.                                                                                                              |
+| **Facilities**        | Imports facilities (e.g., Wi-Fi, Pool, Parking).                                                                                                                                                  |
 
 When a contract is not imported yet, all sections are ticked except **Facilities**, which you can't tick, and the button is **Import Hotel Contract**. When a contract is already imported, **Board Supplements**, **Gala Dinner**, **Deposits**, and **Facilities** are unticked, and you can't tick them.
+
+#### Import PAX limits
+
+If the company has **Room Occupancy** enabled, **Hotel Allotment** imports **PAX1** to **PAX4+** from the [Periods](periods-hotel-contract-configuration.md#pax-limits) tab to the matching columns of **Hotel › Hotels › Allotment per Day**.
+
+* Tourpaq fills the columns for every day of the period, for each room type of the contract.
+* An empty value in the contract leaves the field in **Allotment per Day** empty, also on a reimport.
+* A reimport overwrites the PAX values that you changed directly in **Allotment per Day**.
+* Rooms that the contract uses as shared rooms get no PAX limits.
+* Without **Room Occupancy**, the import doesn't create PAX values.
 
 #### Import payment terms
 

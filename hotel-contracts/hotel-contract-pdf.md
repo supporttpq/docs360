@@ -74,6 +74,9 @@ Columns without data are hidden:
 * **Allotment Units**, **Commitment Units**, **Secured Units**, and **Minimum Stay** show only when at least one room type has a value above zero.
 * **Stay Length** shows only when at least one room type uses the stay type PRS.
 * **Stay Type** and **Board Type** always show.
+* With **Room Occupancy**, the PAX limits of the contract follow **Board Type**: **Max rooms single use**, **Max rooms 2 pax**, **Max rooms 3 pax**, and **Max rooms 4+ pax**. Each column shows only when at least one room type has a value. A room with a single supplement and no **PAX1** value shows ∞ (no limit) under **Max rooms single use**.
+
+<figure><img src="../.gitbook/assets/pdf-pax-columns.png" alt="The Capacity and Rate matrix of the Hotel Contract PDF with the Max rooms single use, Max rooms 2 pax, Max rooms 3 pax, and Max rooms 4+ pax columns after Board Type. A room type shows the limit set for each occupancy; an empty cell means no limit is set."><figcaption><p>The PAX limits in the Capacity and Rate matrix.</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/hotel-contract-pdf-capacity-rate-matrix.png" alt="Capacity and Rate matrix with four periods side by side. Each period has the columns Allotment Units, Commitment Units, Stay Type, and Board Type, a Release line, and the Cost and Single Supp columns with amounts in EUR."><figcaption><p>The Capacity and Rate matrix of a contract with committed units. The name and address of the tour operator are covered.</p></figcaption></figure>
 

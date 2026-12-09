@@ -17,7 +17,7 @@ Use editable releases to:
 
 This is operational tooling. It avoids changing the underlying contract.
 
-<figure><img src="../../../.gitbook/assets/image (3) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/allotment-per-day-table.png" alt="Allotment per Day for 1 to 30 April 2027 with the columns No., Allotment, Secured, Guaranteed, Book, Free, the release columns Days, R, AR, and SR, then PAX1, PAX2, PAX3, PAX4+, and Min."><figcaption><p>Allotment per Day with the release columns and the PAX columns.</p></figcaption></figure>
 
 ### Fields
 
@@ -88,7 +88,7 @@ Release handling here applies to **daily releases only**.
 * Editable only when undoing a release
 * Controls how many secured rooms are restored
 
-**PAX1–PAX4**: Max rooms by occupancy (1–4 pax).
+**PAX1–PAX4+**: Max rooms by occupancy (one to four or more passengers).
 
 * Used for pax-based control and limits per room.
 
@@ -124,7 +124,7 @@ By default, undoing a release restores all released rooms unless adjusted.
 
 ### Bulk updates (Change Value tool)
 
-<figure><img src="../../../.gitbook/assets/image (3) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/allotment-per-day-change-values.png" alt="The Change values tool of Allotment per Day with all rows selected and the Column list open. The list shows Guaranteed, Days, R, AR, SR, PAX1, PAX2, PAX3, PAX4+, and Min."><figcaption><p>The Change Value tool with the Column list open.</p></figcaption></figure>
 
 The Change Value tool can be used to:
 
