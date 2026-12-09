@@ -49,7 +49,7 @@ This section controls core financial logic, reminder timing, and export formats:
 
 #### Settings
 
-<div data-with-frame="true"><figure><img src="../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../../.gitbook/assets/sys_setup_settings.png" alt=""><figcaption></figcaption></figure></div>
 
 This area contains global preferences, voucher display rules, and profit margin behavior:
 
