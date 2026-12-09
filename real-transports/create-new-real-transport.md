@@ -222,17 +222,26 @@ If you set **Base Cost** on a **Real Transport** departure:
 * **Checked** – Tourpaq reads the cost and the Base Cost from the child transport. This cost applies to the sales price in the Price List and to the transport cost in the **Profit** tab of the booking.
 * **Unchecked** – Tourpaq reads the cost and the Base Cost from the parent transport. The cost of the child transport is not used, even if the two flights have different costs.
 
-The seats and the load factor always come from the parent.
+The table shows what the option changes for a child transport:
 
-<figure><img src="../.gitbook/assets/system-setup-use-child-cost.png" alt="The Real Transport: Use child cost option in System Setup, with its tooltip."><figcaption><p>The Real Transport: Use child cost option in System Setup.</p></figcaption></figure>
+|                                                     | **Checked**                           | **Unchecked**                          |
+| --------------------------------------------------- | ------------------------------------- | -------------------------------------- |
+| **Transport cost in the Profit tab of the booking** | The cost of the child transport.      | The cost of the parent transport.      |
+| **Sales price in the Price List**                   | The cost of the child transport.      | The cost of the parent transport.      |
+| **Base Cost in the Price List**                     | The Base Cost of the child transport. | The Base Cost of the parent transport. |
+| **Seats, booked seats, and load factor**            | Always from the parent transport.     | Always from the parent transport.      |
+
+<figure><img src="../.gitbook/assets/system-setup-use-child-cost.png" alt="The Real Transport: Use child cost option, checked, in System Setup, with its tooltip."><figcaption><p>The Real Transport: Use child cost option, checked, in System Setup.</p></figcaption></figure>
+
+The next example and the two screenshots after it show a child transport with the option checked.
 
 **Example:** A passenger flies from Aalborg to Phuket through Copenhagen. On the outbound departure, the child transport AALHKT has a guaranteed seat cost of 4,900 and a tax of 1,459. Its parent CPHHKT has a guaranteed seat cost of 4,750 and a tax of 1,393. On the way back, the child costs 4,900 plus a tax of 1,458, and the parent costs 4,750 plus a tax of 1,392. For two passengers, the transport cost in the **Profit** tab of the booking is 25,434 with **Real Transport: Use child cost** checked, and 24,570 with the option unchecked.
 
-<figure><img src="../.gitbook/assets/booking-profit-child-transport-cost.png" alt="The Profit tab of a booking with a child transport, with a transport cost of 25,434 DKK."><figcaption><p>The transport cost in the Profit tab of a booking with a child transport.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/booking-profit-child-transport-cost.png" alt="The Profit tab of a booking with a child transport and the option checked, with a transport cost of 25,434 DKK."><figcaption><p>The transport cost in the Profit tab of a booking with a child transport, with the option checked.</p></figcaption></figure>
 
 **In the Price List**, hover over a value in the **PD1** column (**PD2** to **PD4** for the other intervals) to see the costs behind the profit forecast. **Transport** shows the Base Cost of the transport, followed by the calculated transport cost in parentheses. If no Base Cost is set, it shows only the calculated cost. With **Real Transport: Use child cost** checked, both values come from the child transport. With the option unchecked, they come from the parent transport. In the example, the Base Cost is 13,400 (6,700 for each leg) and the calculated cost is 12,717, the same cost per passenger that the **Profit** tab uses.
 
-<figure><img src="../.gitbook/assets/price-list-pd1-tooltip.png" alt="The Price List with the tooltip of a PD1 value, showing Transport 13400.00 (12717.00) and the other costs."><figcaption><p>The tooltip of a PD1 value in the Price List: the Base Cost of the child transport and, in parentheses, its calculated cost.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/price-list-pd1-tooltip.png" alt="The Price List with the option checked and the tooltip of a PD1 value, showing Transport 13400.00 (12717.00) and the other costs."><figcaption><p>The tooltip of a PD1 value in the Price List, with the option checked: the Base Cost of the child transport and, in parentheses, its calculated cost.</p></figcaption></figure>
 
 {% hint style="warning" %}
 Enter the cost on the departures of the child transport. Tourpaq doesn't use the parent cost as a fallback, so a child departure without a cost has a transport cost of 0.
