@@ -12,7 +12,7 @@ The integration supports automated reporting for:
 
 The reporting mechanism is schedule-driven and tracks previously reported bookings to identify newly created, updated, or cancelled reservations.
 
-This functionality is only available for companies where the **MTS Globe Reporting** feature is enabled by a Super Administrator.
+This functionality is only available for companies where the **Hotel Manifest CSV** feature is enabled by a Super Administrator.
 
 ***
 
@@ -36,7 +36,7 @@ The implementation consists of the following areas:
 1. Supplier Communication Configuration
 2. Scheduler & Reporting Management
 3. Company Feature Management
-4. Supplier Handling Code
+4. Supplier Handling Code and Distributor Code
 5. Export List Support
 6. Reporting Logic & Booking Tracking
 
@@ -137,15 +137,15 @@ For other reporting formats the current list shall be resent using existing beha
 
 ## 3. Company feature management
 
-* Control visibility of the MTS Globe functionality per company.Feature Group
+* Control visibility of the Hotel Manifest CSV functionality per company.
 * The feature shall be located under Apps and Integrations
 * The feature can only be enabled by: Super Administrator
 
 ***
 
-## 4. Supplier handling code
+## 4. Supplier handling code and distributor code
 
-The MTS Globe reporting format requires a supplier handling code.This code is included in the generated reporting files.
+The Hotel Manifest CSV format needs a supplier handling code. The code is reported in the **Office** column of the generated files.
 
 ***
 
@@ -161,15 +161,33 @@ Validation - **Maximum length: 50 characters**
 
 Info Tooltip - Tooltip text:
 
-> The handling code is used in the reporting and is agreed on with the supplier. MTS Globe reporting needs this handling code.
+> The handling code is used in the reporting and is agreed on with the supplier. Hotel Manifest reporting needs this handling code.
+
+***
+
+### Distributor code
+
+The distributor code identifies the supplier in the Hotel Manifest CSV files. The supplier provides the code.
+
+Field Name - **Distributor Code**
+
+Location - Users → Suppliers → **General** tab, below **Handling Code**. The field is shown only for companies where the **Hotel Manifest CSV** feature is enabled.
+
+Validation - The field is optional. It is empty, or it has 1 to 4 characters: letters (A–Z, a–z) and digits (0–9). Tourpaq rejects any other value.
+
+Use of the code:
+
+* The **Distributor** column of the files has the Distributor Code.
+* The first four characters of the file name are the Distributor Code. See [File naming convention](specification-and-config.md#file-naming-convention).
+* When the supplier has no Distributor Code, both use the first four letters of the supplier name, in capitals.
 
 ***
 
 ## 5. Export list support
 
-* Location: Exports → Lists
-* Allow users to manually generate MTS Globe booking exports.
-* New Report Type: MTS Globe CSV
+* Location: Export → Lists
+* Allow users to manually generate Hotel Manifest CSV exports.
+* Report Type: **Hotel Manifest CSV**
 
 <figure><img src="../.gitbook/assets/19.05.2026_13.55.54_REC.png" alt=""><figcaption></figcaption></figure>
 
@@ -181,7 +199,8 @@ The export shall:
 
 * Generate a CSV file
 * Include current bookings matching the selected filters
-* Follow the MTS Globe CSV specification for new bookings
+* Use the same header and columns as the scheduled files. Canceled bookings are not included.
+* Name the file `HotelManifest_DD-MM-YYYY.csv`, with the date of the export. The Distributor Code is not used in this file name.
 
 ***
 
@@ -299,9 +318,12 @@ The following file naming structure shall be used:
 | Cancelled Bookings | XXXX\_canx\_date.csv  |
 | Amended Bookings   | XXXX\_amend\_date.csv |
 
-* `XXXX` = the first four letters of the supplier name, in capitals and without spaces.
-* `date` = the reporting date, in the format `YYYYMMDD`.
+* `XXXX` = the **Distributor Code** of the supplier. When the supplier has no Distributor Code: the first four letters of the supplier name, in capitals.
+* `date` = the reporting date, in the format `YYYY_MM_DD`.
 * A file is generated only when it has rows.
+* Email and FTP delivery use the same file names.
+
+Example: for a supplier with the Distributor Code `ABCD`, the files of 10 December 2026 are `ABCD_new_2026_12_10.csv`, `ABCD_amend_2026_12_10.csv`, and `ABCD_canx_2026_12_10.csv`.
 
 ***
 

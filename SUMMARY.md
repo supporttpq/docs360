@@ -370,7 +370,7 @@
 * [Flight Transfer Export](flight-transfer-export.md)
 * [MTS Globe hotel reporting](mts-globe-hotel-reporting/README.md)
   * [Specification & Config](mts-globe-hotel-reporting/specification-and-config.md)
-  * [MTS Globe CSV File Documentation](mts-globe-hotel-reporting/mts-globe-csv-file-documentation.md)
+  * [Hotel Manifest CSV file documentation](mts-globe-hotel-reporting/mts-globe-csv-file-documentation.md)
 
 ## <i class="fa-user-group">:user-group:</i> Users
 
