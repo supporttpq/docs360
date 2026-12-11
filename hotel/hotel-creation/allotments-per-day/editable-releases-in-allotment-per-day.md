@@ -88,7 +88,7 @@ Release handling here applies to **daily releases only**.
 * Editable only when undoing a release
 * Controls how many secured rooms are restored
 
-**PAX1–PAX4+**: Max rooms by occupancy (one to four or more passengers).
+**PAX1 – PAX4+**: Max rooms by occupancy (one to four or more passengers).
 
 * Used for pax-based control and limits per room.
 
