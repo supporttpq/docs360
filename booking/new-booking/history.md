@@ -11,7 +11,7 @@ description: >-
 
 The **History** tab in **Tourpaq Office** is the booking **change log** and **audit trail**. It records every booking update (manual or automatic) with user, date/time, and **old vs new values**. Use it to trace changes to passengers, prices, status, rooms, and services.
 
-<figure><img src="../../.gitbook/assets/image (551).png" alt="Booking History tab showing change log with old and new values"><figcaption><p>Booking change log (History).</p></figcaption></figure>
+<figure><img src="https://1539646852-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FZCqO8EQ5P5Mioq1zbQAc%2Fuploads%2FOaRRiQYaPaU602UjmhGu%2Fimage.png?alt=media&#x26;token=4567d405-889f-4d85-9270-63f05e6195ee" alt="Booking History tab showing change log with old and new values"><figcaption><p>Booking change log (History).</p></figcaption></figure>
 
 ***
 
@@ -61,6 +61,20 @@ Each history entry contains the following columns:
 | **New value** | The value after the modification.                                                                                                     |
 | **Passenger** | Shows which passenger the change relates to, when applicable. Empty if the change is at booking level.                                |
 | **Engine**    | Identifies the source system of the change (for example, `APICore`, web booking, office user).                                        |
+
+***
+
+#### Extra Orders in History
+
+When an Extra Order paid via the booking is added, changed, or removed, the **Change** column shows one of these lines. It is recorded when you do it on the **Extra Orders** tab, when the guest does it on the My Booking page, and when a guide does it in the Guide App.
+
+| Change                   | Old value and new value                                                                                                                      |
+| ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Extra order added:**   | The order number, and each excursion with its date, adults, children, and amount.                                                            |
+| **Extra order changed:** | Before: the excursion with its date, and its adults and children. After: the adults and children left, the amount taken off, and the reason. |
+| **Extra order removed:** | The order as when it was added, and the reason.                                                                                              |
+
+Orders paid directly are not recorded. See Extra Orders.
 
 ***
 

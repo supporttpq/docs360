@@ -22,7 +22,7 @@ Assign the Extra to each brand with one of these options:
 
 **Extra Orders**
 
-Any option that includes **Guide sale** makes the Extra an **Extra Order** for that brand, provided the **Allotment Type** is **Manual** or **Generic**. An Extra Order is ordered and paid separately from the booking, and appears in Destination lists and on the [Extra Orders](../../booking/new-booking/extra-orders.md) tab of the booking. When it is ordered before departure through WebBooking, its price is added to the booking total and paid with the booking.
+Any option that includes **Guide sale** makes the Extra an **Extra Order** for that brand, provided the **Allotment Type** is **Manual** or **Generic**. An Extra Order is normally ordered and paid separately from the booking, and appears in Destination lists and on the [Extra Orders](../../booking/new-booking/extra-orders.md) tab of the booking. When it is ordered before departure through WebBooking or added on the **Extra Orders** tab with the payment type **Booking**, its price is added to the booking total and paid with the booking.
 
 The full set-up of an excursion is described in [Guide App](../../destination-mobile-guide-app.md).
 
