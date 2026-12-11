@@ -21,6 +21,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # How to set autobilling for hotels
@@ -66,7 +68,7 @@ Before configuring Autobilling for hotels:
 
 #### 1. Access
 
-Navigate to: `Hotel → Hotel → Main Tab`
+Navigate to: `Hotel → Basic setup`, then open the **Automatic billing** panel
 
 #### 2. Enable Autobilling
 
@@ -82,11 +84,11 @@ All fields are mandatory for Autobilling to work correctly:
 | ----------------------- | ----------------------------------- | --------------------- |
 | Automatic Billing       | Enables invoicing                   | Activates Autobilling |
 | Schedule                | Defines when invoices are generated | Controls timing       |
-| Account Debit           | Accounting reference                | Used in exports       |
+| Account debit           | Accounting reference                | Used in exports       |
 | Creditor                | Supplier receiving invoice          | Defines recipient     |
-| Account Deposit         | Deposit accounting                  | Used for prepayments  |
+| Account deposit         | Deposit accounting                  | Used for prepayments  |
 | Department Code         | Internal accounting mapping         | Used in finance       |
-| Schedule Before Arrival | Allows invoicing before arrival     | Enables pre-invoicing |
+| Schedule before arrival | Allows invoicing before arrival     | Enables pre-invoicing |
 
 * **Creditor:** A linked creditor is mandatory for autobilling to function. See [How to create a creditor](how-to-create-a-creditor.md).
 
@@ -106,7 +108,7 @@ Invoices can be generated on the following schedules:
 * **Daily**
 * **Weekly** – select the weekday.
 * **Monthly** – select the day of the month.
-* **Days After Departure** – generate invoices a set number of days after guest departure.
+* **Days after** – generate invoices a set number of days after guest departure.
 
 ### Invoice information fields
 
@@ -127,7 +129,46 @@ The same scheduling options apply:
 
 #### Generating past invoices
 
-You can create invoices for **past periods** by entering the desired dates in the settings.
+Use **Schedule in the past** to create hotel invoices for bookings that were never invoiced, for example because the creditor had no schedule when the bookings were made. It does not recreate an invoice that already exists.
+
+1. Open the hotel and go to **Basic setup**. In the **Automatic billing** panel, select **Schedule in the past**.
+2. Enter **Date From** and **Date To**. **Date To** cannot be in the future.
+3. Click **Save**. The invoice service creates the invoices, and they appear under **Finance → Invoices**.
+
+<figure><img src="../.gitbook/assets/schedule-in-the-past-panel.png" alt="Automatic billing panel with Schedule in the past selected, the Date From and Date To fields, and the list of periods already scheduled"><figcaption><p>Select Schedule in the past, enter the period, and save the hotel.</p></figcaption></figure>
+
+**What it covers**
+
+* Only hotel invoices for the creditor of the hotel. It does not create deposit invoices or handling invoices.
+* It ignores the **Send only deposit invoices** setting of the hotel.
+* It skips bookings that are already on an invoice for that creditor, and bookings with a calculated cost of zero.
+
+**Choose the date range**
+
+Enter the period the bookings fall in, not the date the invoice should have been sent. The **Days after** and **Days before** offsets of the schedule are ignored.
+
+For example, a hotel invoice is missing for a stay that starts on 22 February, and the schedule is set to 20 days before arrival. Enter 15 February to 22 February.
+
+**Choose the right action**
+
+| Situation                                                        | What to do                                                                                                                                                                                                                                                         |
+| ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| The invoice was never generated                                  | Use **Schedule in the past**.                                                                                                                                                                                                                                      |
+| The invoice exists, but the content is wrong or the email failed | Regenerate the invoice (see below).                                                                                                                                                                                                                                |
+| A deposit invoice is missing                                     | Check that the creditor has a schedule under **Users → Creditors → Schedules Hotel**. If the invoice is still missing, delete the deposit on the hotel's **Deposit** tab and add it again with **New deposit**. The **Deposit Date** must be today or in the past. |
+| A handling invoice is missing                                    | Contact support.                                                                                                                                                                                                                                                   |
+
+To regenerate an invoice, go to **Finance → Invoices**, click the clock icon next to the invoice status, and confirm with **Regenerate**. The invoice keeps its number, and regenerating does not use up the deposit.
+
+<figure><img src="../.gitbook/assets/invoice-regenerate-icon.png" alt="Finance invoice list with a clock icon next to the Pending status and the tooltip Add to the invoice regenerate queue"><figcaption><p>The clock icon next to the status adds the invoice to the regenerate queue.</p></figcaption></figure>
+
+**Deposit invoices**
+
+Deposit invoices are created from the hotel deposits, for creditors that have a schedule. The service creates the invoice when the **Deposit Date** is today or in the past. Deleting a deposit also deletes its deposit invoice.
+
+{% hint style="warning" %}
+Do not delete an invoice to run it again with **Schedule in the past**. Bookings that are already on an invoice for the creditor are skipped, so no invoice is created. Regenerate the invoice instead.
+{% endhint %}
 
 #### Finalizing settings
 
