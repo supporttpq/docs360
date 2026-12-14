@@ -158,6 +158,10 @@ For example, a hotel invoice is missing for a stay that starts on 22 February, a
 | A deposit invoice is missing                                     | Check that the creditor has a schedule under **Users → Creditors → Schedules Hotel**. If the invoice is still missing, delete the deposit on the hotel's **Deposit** tab and add it again with **New deposit**. The **Deposit Date** must be today or in the past. |
 | A handling invoice is missing                                    | Contact support.                                                                                                                                                                                                                                                   |
 
+{% hint style="warning" %}
+Do not delete a hotel invoice to run it again with **Schedule in the past**. Bookings that are already on an invoice for the creditor are skipped, so no invoice is created. Regenerate the invoice instead.
+{% endhint %}
+
 To regenerate an invoice, go to **Finance → Invoices**, click the clock icon next to the invoice status, and confirm with **Regenerate**. The invoice keeps its number, and regenerating does not use up the deposit.
 
 <figure><img src="../.gitbook/assets/invoice-regenerate-icon.png" alt="Finance invoice list with a clock icon next to the Pending status and the tooltip Add to the invoice regenerate queue"><figcaption><p>The clock icon next to the status adds the invoice to the regenerate queue.</p></figcaption></figure>
@@ -166,9 +170,7 @@ To regenerate an invoice, go to **Finance → Invoices**, click the clock icon n
 
 Deposit invoices are created from the hotel deposits, for creditors that have a schedule. The service creates the invoice when the **Deposit Date** is today or in the past. Deleting a deposit also deletes its deposit invoice.
 
-{% hint style="warning" %}
-Do not delete an invoice to run it again with **Schedule in the past**. Bookings that are already on an invoice for the creditor are skipped, so no invoice is created. Regenerate the invoice instead.
-{% endhint %}
+<figure><img src="../.gitbook/assets/deposit-tab-annotated.png" alt="The hotel Deposit tab with five numbered callouts. 1: the Deposit Date column; the deposit invoice is created when this date is today or in the past. 2: the Invoice No column; a deposit invoice exists for these deposits, and the number opens it. 3: rows without an invoice number; the Deposit Date is in the future or the creditor has no schedule. 4: the delete icon; it also deletes the deposit invoice. 5: the Invoices table with the deposit invoices of the hotel."><figcaption><p>The hotel Deposit tab: what each part of a deposit row and the Invoices table shows.</p></figcaption></figure>
 
 #### Finalizing settings
 
