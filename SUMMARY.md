@@ -10,15 +10,15 @@
   * [Navigate the System](tourpaq-manual/readme/navigate-the-system.md)
   * [Your Learning Path by Role](tourpaq-manual/readme/your-learning-path-by-role.md)
 
-## Dashboard
+## <i class="fa-chart-pie-simple">:chart-pie-simple:</i> Dashboard
 
 * [Dashboard](dashboard/dashboard.md)
 
-## Notifications
+## <i class="fa-bell">:bell:</i> Notifications
 
 * [Notifications](notifications/notification.md)
 
-## Booking
+## <i class="fa-book-open">:book-open:</i> Booking
 
 * [Booking overview](booking/booking-overview.md)
 * [All bookings](booking/all-bookings/README.md)
@@ -98,7 +98,7 @@
 * [Campaign Statistics](campaign-statistics.md)
 * [Live Offer Confirmation](live-offer-confirmation.md)
 
-## Customer
+## <i class="fa-people-group">:people-group:</i> Customer
 
 * [Customers](customer/customers/README.md)
   * [Customer Details](customer/customers/customer-details.md)
@@ -116,7 +116,7 @@
   * [Customer Information Booking Flow](customer-information-errata/customer-information-booking-flow.md)
   * [Customer Information displayed on the Ticket](customer-information-errata/customer-information-displayed-on-the-ticket.md)
 
-## Tickets
+## <i class="fa-ticket-perforated">:ticket-perforated:</i> Tickets
 
 * [Print Tickets](tickets/print-tickets.md)
 
@@ -125,7 +125,7 @@
 * [E-tickets Overview](e-tickets-overview.md)
 * [SMS Overview](sms-overview.md)
 
-## Finance
+## <i class="fa-money-bills">:money-bills:</i> Finance
 
 * [Payment Registration](finance/payment-registration.md)
 * [Payment File Import](finance/payment-file-import/README.md)
@@ -156,7 +156,7 @@
 * [Invoice Hotel Payments](invoice-hotel-payments.md)
 * [Pending payments DIBS transaction late response](pending-payments-dibs-transaction-late-response.md)
 
-## Price List
+## <i class="fa-list-radio">:list-radio:</i> Price List
 
 * [Price List](price-list/pricelist.md)
 * [Price List Setup](price-list/pricelist-setup.md)
@@ -181,7 +181,7 @@
   * [CH1P1 is correctly used in WB](2-x-child-prices-+-child-price-discount/ch1p1-is-correctly-used-in-wb.md)
   * [CH1P1 & CH2P1 used in a booking with 3 children using extra beds](2-x-child-prices-+-child-price-discount/ch1p1-and-ch2p1-used-in-a-booking-with-3-children-using-extra-beds.md)
 
-## Hotel
+## <i class="fa-hotel">:hotel:</i> Hotel
 
 * [Hotels](hotel/hotels/README.md)
   * [Hotels list page](hotel/hotels/hotels-list-page.md)
@@ -270,7 +270,7 @@
 * [Special Offers](special-offers.md)
 * [Seats vs Beds](seats-vs-beds.md)
 
-## Transport
+## <i class="fa-plane-up">:plane-up:</i> Transport
 
 * [All Transports](transport/all-transports.md)
 * [Transport](transport/transport/README.md)
@@ -294,6 +294,7 @@
   * [Create Transport Rule](transport-rules/create-transport-rule.md)
   * [Edit Transport Rule](transport-rules/edit-transport-rule.md)
   * [Edit Quota](transport-rules/edit-quota.md)
+  * [Passenger Information](transport-rules/passenger-information.md)
   * [Notes](transport-rules/notes.md)
   * [Transport Rules for Hotel Only](transport-rules/transport-rules-for-hotel-only.md)
   * [Transport Rule Weekdays Support](transport-rules/transport-rule-weekdays-support.md)
@@ -336,7 +337,7 @@
   * [Flight Change - Email Template](flight-change/flight-change-email-template.md)
   * [Flight Change - How it Works](flight-change/flight-change-how-it-works.md)
 
-## Quality
+## <i class="fa-circle-check">:circle-check:</i> Quality
 
 * [Quality Management](quality/quality-management/README.md)
   * [Questionnaires - General](quality/quality-management/questionnaires-schemas.md)
@@ -356,10 +357,20 @@
   * [Compensation & Deduction](service-cases/compensation-and-deduction.md)
   * [Search filters, results, export & stats](service-cases/search-filters-results-export-and-stats.md)
 
-## Export
+## <i class="fa-arrow-down-from-line">:arrow-down-from-line:</i> Export
 
 * [Export](export-1/export.md)
-* [Lists](export-1/lists.md)
+* [Lists](export-1/lists-page/README.md)
+  * [How the lists work](export-1/lists-page/how-the-lists-work.md)
+  * [Arrivals](export-1/lists-page/arrivals.md)
+  * [Cancellations](export-1/lists-page/cancellations.md)
+  * [Manifest](export-1/lists-page/manifest.md)
+  * [Fast Check-in](export-1/lists-page/fast-check-in.md)
+  * [Guide Info](export-1/lists-page/guide-info.md)
+  * [Passengers](export-1/lists-page/passengers.md)
+  * [Labels](export-1/lists-page/labels.md)
+  * [Transfer](export-1/lists-page/transfer.md)
+* [Lists (old page)](export-1/lists.md)
 * [Extras List](export-1/extras-list.md)
 
 ***
@@ -369,9 +380,9 @@
 * [Flight Transfer Export](flight-transfer-export.md)
 * [MTS Globe hotel reporting](mts-globe-hotel-reporting/README.md)
   * [Specification & Config](mts-globe-hotel-reporting/specification-and-config.md)
-  * [MTS Globe CSV File Documentation](mts-globe-hotel-reporting/mts-globe-csv-file-documentation.md)
+  * [Hotel Manifest CSV file documentation](mts-globe-hotel-reporting/mts-globe-csv-file-documentation.md)
 
-## Users
+## <i class="fa-user-group">:user-group:</i> Users
 
 * [Users](users/users/README.md)
   * [Users Management](users/users/users-management.md)
@@ -419,7 +430,7 @@
 * [Restful API authentication](restful-api-authentication.md)
 * [Security measures](security-measures.md)
 
-## Guest App
+## <i class="fa-globe">:globe:</i> Guest App
 
 * [Guide App](destination-mobile-guide-app.md)
 * [Guest App](visit-sun-app.md)
@@ -443,7 +454,7 @@
   * [SMS](guest-app/guide-app/sms.md)
   * [Conversations](guest-app/guide-app/conversations.md)
 
-## Extras Setup
+## <i class="fa-gears">:gears:</i> Extras Setup
 
 * [Extras - General page](extras-setup/extras-general-page/README.md)
   * [Overview](extras-setup/extras-general-page/extras.md)
@@ -495,11 +506,10 @@
   * [How to use a Board Type](board-type/board-type-webboking.md)
   * [Board Behaviour During Booking](board-type/board-behaviour-during-booking.md)
 
-## Email Setup
+## <i class="fa-envelope">:envelope:</i> Email Setup
 
 * [Tickets attachments](email-setup/tickets-attachments/README.md)
   * [Ticket Attachments](email-setup/tickets-attachments/ticket-attachments.md)
-  * [Ticket texts](email-setup/tickets-attachments/ticket-texts.md)
 * [E-mail center](email-setup/e-mail-center.md)
 * [Dynamic E-mail/SMS Center](email-setup/dynamic-e-mail-sms-center/README.md)
   * [Setup for Dynamic E-mail/SMS Center](email-setup/dynamic-e-mail-sms-center/setup-for-dynamic-e-mail-sms-center.md)
@@ -513,7 +523,7 @@
 * [Warning notification rules](warning-notification-rules.md)
 * [Destination SMS Mappings](destination-sms-mappings.md)
 
-## Setup
+## <i class="fa-gear-complex">:gear-complex:</i> Setup
 
 * [Arrival Gateways](setup/arrival-gateways/README.md)
   * [Create New Arrival](setup/arrival-gateways/create-new-arrival.md)
@@ -562,7 +572,7 @@
   * [SSR Codes whitelist and PNL reporting format](setup/ssr-codes/ssr-codes-whitelist-and-pnl-reporting-format.md)
 * [Web Booking API flow](setup/web-booking-api-flow.md)
 
-## Integration
+## <i class="fa-webhook">:webhook:</i> Integration
 
 * [Overview](integration/overview.md)
 * [PMS Integration](integration/pms-integration/README.md)
@@ -570,8 +580,10 @@
     * [Opera integration – technical reference](integration/pms-integration/opera-integration-tourpaq-pms/opera-integration-technical-reference.md)
   * [Seekda Integration](integration/pms-integration/seekda-integration.md)
 * [Hotel Providers](integration/hotel-providers/README.md)
-  * [Hotel Beds / D-Edge / SkiStar](integration/hotel-providers/system-setup-hotel-providers.md)
+  * [System Setup – Hotel Providers](integration/hotel-providers/system-setup-hotel-providers.md)
   * [SkiStar integration](integration/hotel-providers/skistar-integration.md)
+  * [D-Edge integration](integration/hotel-providers/d-edge-integration.md)
+  * [Hotelbeds integration](integration/hotel-providers/hotelbeds-integration.md)
 * [Transport Providers](integration/transport-providers/README.md)
   * [TravelPort](integration/transport-providers/travelport.md)
   * [Paxport](integration/transport-providers/paxport.md)

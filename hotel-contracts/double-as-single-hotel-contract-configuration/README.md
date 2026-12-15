@@ -4,9 +4,15 @@
 
 The **Double as Single** tab is used to define additional costs (or discounts) when a double room is occupied by a single person. This is especially relevant for pricing logic and ensures fair cost allocation when occupancy is reduced.
 
+{% hint style="info" %}
+If the company has **Room Occupancy** enabled, the PAX limits replace **Double as Single**. See [PAX limits](../periods-hotel-contract-configuration.md#pax-limits) on the **Periods** tab.
+
+* The tab shows the lines you already have. You can't edit them, and you can't add new ones. You can only delete them.
+{% endhint %}
+
 ### Screenshot
 
-<figure><img src="../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1)  (19).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/double-as-single-read-only.png" alt="The Double as Single tab of a contract with Room Occupancy enabled. The cost line and the room line are greyed out and can&#x27;t be edited. Each line has a delete icon."><figcaption><p>The Double as Single tab with Room Occupancy enabled. Only the delete icons are active.</p></figcaption></figure>
 
 ***
 

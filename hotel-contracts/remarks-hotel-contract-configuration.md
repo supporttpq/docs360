@@ -66,7 +66,7 @@ If Notes exist, the Contract PDF shows a small indicator under **Remarks**:
 
 This tells the reader to open the contract in Tourpaq to view the Notes.
 
-<figure><img src="../.gitbook/assets/hotel-contract-pdf-internal-notes.png" alt="The line [X] Internal Notes under the last table of the Contract PDF."><figcaption><p>The internal notes indicator in the Contract PDF.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/hotel-contract-pdf-internal-notes (3).png" alt="The line [X] Internal Notes under the last table of the Contract PDF."><figcaption><p>The internal notes indicator in the Contract PDF.</p></figcaption></figure>
 
 ***
 
