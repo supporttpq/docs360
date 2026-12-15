@@ -360,7 +360,17 @@
 ## <i class="fa-arrow-down-from-line">:arrow-down-from-line:</i> Export
 
 * [Export](export-1/export.md)
-* [Lists](export-1/lists.md)
+* [Lists](export-1/lists-page/README.md)
+  * [How the lists work](export-1/lists-page/how-the-lists-work.md)
+  * [Arrivals](export-1/lists-page/arrivals.md)
+  * [Cancellations](export-1/lists-page/cancellations.md)
+  * [Manifest](export-1/lists-page/manifest.md)
+  * [Fast Check-in](export-1/lists-page/fast-check-in.md)
+  * [Guide Info](export-1/lists-page/guide-info.md)
+  * [Passengers](export-1/lists-page/passengers.md)
+  * [Labels](export-1/lists-page/labels.md)
+  * [Transfer](export-1/lists-page/transfer.md)
+* [Lists (old page)](export-1/lists.md)
 * [Extras List](export-1/extras-list.md)
 
 ***
