@@ -38,7 +38,7 @@ Transport Rule names can be edited at any time. Renaming a Transport Rule will a
 
 To maintain data consistency, the system does not allow two Transport Rules to share the same name.
 
-<figure><img src="../.gitbook/assets/image (7) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/edit-rule-name.png" alt="Edit Transport Rule page with the tabs General, Edit Quota, Passenger Information, and Notes. The rule name in the page title and in the Code field is outlined in red."><figcaption><p>The rule name in the page title and in the <strong>Code</strong> field.</p></figcaption></figure>
 
 **Example:**\
 If a Transport Rule was initially created as `CPH_CHQ`, but the correct naming should be `CPH_CHQ_T1`, updating the rule name will also rename all associated generated transports accordingly.
@@ -47,7 +47,7 @@ If a Transport Rule was initially created as `CPH_CHQ`, but the correct naming s
 
 When a user clicks the **“+”** button to add new stay days, the system automatically preselects the first available stay day from the drop-down list.
 
-<figure><img src="../.gitbook/assets/image (4) (1) (1) (1) (1) (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/edit-rule-add-stay-day.png" alt="Stay Days table of a transport rule. The plus button and the new stay day row are outlined in red."><figcaption><p>The plus button adds a stay day.</p></figcaption></figure>
 
 This behavior allows users to repeatedly press **“+”** and quickly add all remaining stay days in sequence, creating a faster and more efficient workflow.
 
@@ -55,15 +55,13 @@ This behavior allows users to repeatedly press **“+”** and quickly add all r
 
 In the Stay Days table, an additional column is introduced to display the name of the generated transport associated with each stay day.
 
-<figure><img src="../.gitbook/assets/image (5) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
-
 The transport name is a clickable link. Selecting this link opens the corresponding generated transport in a new browser tab, allowing users to review or manage it without losing their place in the current view.
 
-<figure><img src="../.gitbook/assets/image (8) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/edit-rule-transport-link.png" alt="Stay Days table with the transport code of a stay day outlined in red."><figcaption><p>The transport code opens the generated transport in a new browser tab.</p></figcaption></figure>
 
-After the new Stay Days have been added, click the "Generate" button at the bottom right of the screen to generate eligible transports for them.
+After the new Stay Days have been added, click the "Generate" button at the bottom right of the screen to generate eligible transports for them. Tourpaq also copies the passenger information of the rule to the new transports. See [Passenger Information](passenger-information.md).
 
-<figure><img src="../.gitbook/assets/image (9) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/edit-rule-generate.png" alt="Stay Days table with a stay day that has no transport, and the Generate button at the bottom right. Both are outlined in red."><figcaption><p>A stay day without a transport and the <strong>Generate</strong> button.</p></figcaption></figure>
 
 #### Editing Dates Before Transport Generation
 
@@ -121,7 +119,7 @@ This makes it possible to:
 
 A single Transport Rule can contain several **date periods (seasons)**. For each season, the following can be configured independently:
 
-<figure><img src="../.gitbook/assets/image (6) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/edit-rule-seasons.png" alt="Top of the Edit Transport Rule page with the settings and a date period table that lists two seasons."><figcaption><p>A transport rule with two date periods (seasons).</p></figcaption></figure>
 
 For every season, the following shall be specified:
 
@@ -136,7 +134,7 @@ For every season, the following shall be specified:
 Date periods must not overlap. If date periods are overlapping, you will not be able to save it, and the date box that makes the overlap will be marked red.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/image (12) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/edit-rule-overlap.png" alt="Date period table with an overlapping period. The Date from field of the overlapping period is outlined in red."><figcaption><p>An overlapping period is marked in red.</p></figcaption></figure>
 
 #### Page Structure
 

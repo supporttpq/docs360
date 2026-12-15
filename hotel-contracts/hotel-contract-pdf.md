@@ -55,7 +55,7 @@ The facilities and the rules of the contract print on separate pages after the m
 
 The hotel rating shows as stars out of five. A rating with a plus, such as 4+, adds a half star. If the hotel has no address, phone, website, or email, the PDF prints **Not provided**. The operation days are the total days of all periods.
 
-<figure><img src="../.gitbook/assets/hotel-contract-pdf-header.png" alt="Header of the Hotel Contract PDF: the hotel name followed by three yellow stars and two grey stars, the resort, the contact details, and the contract name, contract type, and currency on the right."><figcaption><p>The header of the Hotel Contract PDF. The logo is covered in this image.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/hotel-contract-pdf-header (1).png" alt="Header of the Hotel Contract PDF: the hotel name followed by three yellow stars and two grey stars, the resort, the contact details, and the contract name, contract type, and currency on the right."><figcaption><p>The header of the Hotel Contract PDF. The logo is covered in this image.</p></figcaption></figure>
 
 #### Capacity and Rate matrix
 
@@ -74,6 +74,9 @@ Columns without data are hidden:
 * **Allotment Units**, **Commitment Units**, **Secured Units**, and **Minimum Stay** show only when at least one room type has a value above zero.
 * **Stay Length** shows only when at least one room type uses the stay type PRS.
 * **Stay Type** and **Board Type** always show.
+* With **Room Occupancy**, the PAX limits of the contract follow **Board Type**: **Max rooms single use**, **Max rooms 2 pax**, **Max rooms 3 pax**, and **Max rooms 4+ pax**. Each column shows only when at least one room type has a value. A room with a single supplement and no **PAX1** value shows ∞ (no limit) under **Max rooms single use**.
+
+<figure><img src="../.gitbook/assets/pdf-pax-columns.png" alt="The Capacity and Rate matrix of the Hotel Contract PDF with the Max rooms single use, Max rooms 2 pax, Max rooms 3 pax, and Max rooms 4+ pax columns after Board Type. A room type shows the limit set for each occupancy; an empty cell means no limit is set."><figcaption><p>The PAX limits in the Capacity and Rate matrix.</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/hotel-contract-pdf-capacity-rate-matrix.png" alt="Capacity and Rate matrix with four periods side by side. Each period has the columns Allotment Units, Commitment Units, Stay Type, and Board Type, a Release line, and the Cost and Single Supp columns with amounts in EUR."><figcaption><p>The Capacity and Rate matrix of a contract with committed units. The name and address of the tour operator are covered.</p></figcaption></figure>
 
@@ -99,13 +102,20 @@ The text of the **Remarks** tab prints as a bullet list. Internal notes never pr
 
 #### Rules
 
-Rules print on their own pages. Each rule shows its number. Each line of the rule text prints on its own line, and a line that wraps is indented under the number. The payment details of the supplier (creditor name, SWIFT code, and IBAN) print at the top of the first rules page. See [Rules - Hotel Contract Configuration](rules-hotel-contract-configuration.md).
+Rules print on their own pages. Each rule shows its number. Each line of the rule text prints on its own line, and a line that wraps is indented under the number. See [Rules - Hotel Contract Configuration](rules-hotel-contract-configuration.md).
 
 <figure><img src="../.gitbook/assets/hotel-contract-pdf-rules.png" alt="Rule number 6 in the Contract PDF. Each line of the rule text starts on its own line with a bullet, and a line that wraps is indented."><figcaption><p>A rule in the PDF: one line per line of text, wrapped lines indented.</p></figcaption></figure>
+
+#### Payment details
+
+The payment details print at the top of the first rules page. They show the hotel name, and the creditor name, SWIFT code, and IBAN of the supplier. Below **IBAN**, the **Payment terms** line shows the days and the discount of the contract, for example **7 days; discount 2.7%**. The line shows only when the contract has payment terms. You set them on the [Hotel contract - Contract Name](hotel-contract-contract-name.md) page.
+
+<figure><img src="../.gitbook/assets/hotel-contract-pdf-payment-details.png" alt="The Payment Details box of the Hotel Contract PDF with the rows Hotel Name, Creditor Name, SWIFT Code, IBAN, and Payment terms. The Payment terms row shows 7 days; discount 2.7%."><figcaption><p>The Payment details box. The Payment terms line is below IBAN.</p></figcaption></figure>
 
 ## Related pages
 
 * [Actions - Hotel Contract Configurations](actions-hotel-contract-configurations.md): The **Share** tab with the export button.
+* [Hotel contract - Contract Name](hotel-contract-contract-name.md): The **Payment terms** and **Discount (%)** fields.
 * [Rooms – Hotel Contract Configuration](rooms-hotel-contract-configuration.md): Occupancy and infant settings per room type.
 * [Early Booking Discount – Hotel Contract Configuration](early-booking-discount-hotel-contract-configuration.md) and [Stay & Pay - Hotel Contract Configuration](stay-and-pay-hotel-contract-configuration.md): The discounts and offers that print as tables.
 * [Payment Plan - Hotel Contract Configuration](payment-plan-hotel-contract-configuration.md): The payment plan tables.

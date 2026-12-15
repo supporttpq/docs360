@@ -31,16 +31,16 @@ The purpose of this documentation is to help team members understand:
 
 Each file must follow a strict naming structure based on the booking action type.
 
-| Booking Type       | Example File Name         |
-| ------------------ | ------------------------- |
-| New Bookings       | `XXXX_new_20170907.csv`   |
-| Cancelled Bookings | `XXXX_canx_20170907.csv`  |
-| Modified Bookings  | `XXXX_amend_20170907.csv` |
+| Booking Type       | Example File Name           |
+| ------------------ | --------------------------- |
+| New Bookings       | `XXXX_new_2017_09_07.csv`   |
+| Cancelled Bookings | `XXXX_canx_2017_09_07.csv`  |
+| Modified Bookings  | `XXXX_amend_2017_09_07.csv` |
 
 ### Notes
 
-* `XXXX` = the first four letters of the supplier name, in capitals and without spaces.
-* Date format = `YYYYMMDD`
+* `XXXX` = the Distributor Code of the supplier. When the supplier has no Distributor Code: the first four letters of the supplier name, in capitals.
+* Date format = `YYYY_MM_DD`
 
 ***
 
@@ -58,7 +58,7 @@ The import file must use the following format:
 
 ```csv
 "Office";"Distributor";"Reference";"Pax Name"
-"PMI";"XXXX";"INH19BZ4VQC";"KOLEN, ROSA JOHANNA"
+"PMI";"XXXX";"INH19BZ4VQC";"Kolen, Rosa Johanna"
 ```
 
 ***
@@ -111,7 +111,7 @@ When a booking is modified:
 | Distributor | Yes      | Distributor code         | `TPQ`                 |
 | Brand       | Yes      | Brand code               | Tourpaq DK            |
 | Reference   | Yes      | Unique booking reference | `INH19BZ4VQC`         |
-| Pax Name    | Yes      | Lead passenger           | `KOLEN, ROSA JOHANNA` |
+| Pax Name    | Yes      | Lead passenger           | `Kolen, Rosa Johanna` |
 
 ***
 

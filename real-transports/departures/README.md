@@ -135,7 +135,7 @@ These are the most common columns on this page.
 | **Load Factor (%)**    | Expected percentage of seats that will be filled                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 | **Booked**             | Number of booked passengers                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 | **PNR**                | Booking reference (PNR), if used for this departure                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| **Booked Attached**    | If enabled, the departure is linked to the parent transport                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| **Booked Attached**    | On a child transport, the number of seats booked on the parent departure of the same date, including the bookings of all its children. Empty on a transport without a parent. The column is hidden by default. Select it in the column selector, the three-dot icon above the table. See [Parent and child transports](../create-new-real-transport.md#parent-and-child-transports).                                                                                                                                                                                                      |
 
 You can edit most fields directly in the table. Some fields may be locked.
 
@@ -180,6 +180,8 @@ Useful for:
       * **Departure time UTC** icon – Shows the UTC times and flight time.
 3. Click **Save** to store the departure.
 
+**Child transport:** Create departures only for dates that exist in the parent transport. Tourpaq links each new departure to the parent departure of the same date. See [Parent and child transports](../create-new-real-transport.md#parent-and-child-transports).
+
 ## Real Transport Cost Calculation
 
 The Real Transport cost represents the cost allocated to each passenger based on the transport's guaranteed commitment and the number of passengers booked on the corresponding departure.
@@ -206,6 +208,14 @@ In the **Departures** tab, the relevant cost fields are displayed in the **Cost*
 {% hint style="info" %}
 The guaranteed commitment is calculated from the guaranteed seats and the applicable cost per guaranteed seat.
 {% endhint %}
+
+### Cost of a child transport
+
+On a child transport, an info icon appears next to **Cost**. Hover over the icon to see where the child cost is used: the sales price in the Price List, when a Profit Margin rule is set, and the **Profit** tab of a booking with a child transport.
+
+The **Real Transport: Use child cost** option in **Setup → System Setup → General Information** decides which cost applies. When it is checked, Tourpaq uses the cost and the Base Cost of the child transport. When it is unchecked, Tourpaq uses the cost and the Base Cost of the parent transport. See [Create New Real Transport](../create-new-real-transport.md).
+
+<figure><img src="../../.gitbook/assets/departures-cost-tooltip.png" alt="The info icon next to Cost in the Departures tab of a child transport, with its tooltip."><figcaption><p>The info icon next to Cost on a child transport.</p></figcaption></figure>
 
 ### How the passenger cost is calculated
 

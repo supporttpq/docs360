@@ -60,6 +60,13 @@ In this pop-up, we’ll have the following elements:
 * Redirection to another method of verification, just if it exists.
 * Details regarding the company, in order to not leaving the user locked out
 
+### Who needs a code
+
+When two-factor login is on for the company, the code depends on the type of login:
+
+* **Guide teams and guide masters** log in to Tourpaq Office and need a code.
+* **Guides** need no code. A guide logs in with the login created under **Users → Guide Names** and uses only the Guide App. Guides send SMS in the Guide App when their guide team login has **Is destination admin**. See [Users](users/users/).
+
 ### 2FA methods <a href="#id-2-fa-methods" id="id-2-fa-methods"></a>
 
 #### Text message

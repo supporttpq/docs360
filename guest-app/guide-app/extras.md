@@ -21,7 +21,7 @@ The same Extra can be ordered in these places:
 | ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
 | **Guide App**                                         | A guide, on behalf of the guest.                                                                                    |
 | **Guest App**                                         | The guest.                                                                                                          |
-| **Extra Orders** tab of the booking in Tourpaq Office | An Administrator or Guide user.                                                                                     |
+| **Extra Orders** tab of the booking in Tourpaq Office | An Administrator, Brand Manager, or Sales user.                                                                     |
 | WebBooking                                            | The customer, before departure. The order is created through the Booking API. Reach out to Tourpaq for API support. |
 
 Extras with **Manual** and **Generic** allotment are sold in the same way. The allotment type decides how availability is managed, not whether the excursion can be sold.
@@ -174,6 +174,8 @@ How an order is cancelled depends on the payment flow:
 | **Extra Order** (ordered and paid in the app) | From the **Booked** tab. Refunded as described under Sell and Cancel above.                                                                                                                                                                                                                                                  |
 | **Pre-booked Extra** (booking payment flow)   | Removed from the booking. The difference is shown as a negative balance in Balance Administration.                                                                                                                                                                                                                           |
 | Booked through OneHome (WebBooking)           | The Booking API inserts the product as an Extra Order. Its price is added to the booking total and no payment is assigned to the Extra Order. The product is in the Guide App export, and a guide can cancel it from the Guide App. The amount is shown as a negative balance for the booking, not as an Extra Order refund. |
+
+An order added on the **Extra Orders** tab of the booking with the payment type **Booking** is paid like a WebBooking order: its price is part of the booking total. When a guide cancels an order paid via the booking, or lowers its adults or children, the booking total goes down by the amount. No refund payment is made, even if the guide chooses to refund. The guest gets the money back through the normal refund of the booking.
 
 See **Cancelling an Extra** on Extra Orders.
 

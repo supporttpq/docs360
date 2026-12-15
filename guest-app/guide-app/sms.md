@@ -12,7 +12,9 @@ The **SMS** section of the Guide App lets a guide send a text message to custome
 
 <figure><img src="../../.gitbook/assets/blurred-guide-app-sms-menu.jpg" alt="Guide App SMS menu listing Hotel, Excursions, Arrival, Booking, Homebound and Destination" width="375"><figcaption><p>The SMS menu in the Guide App.</p></figcaption></figure>
 
-In Tourpaq Office, messages sent this way are listed under **Tickets → SMS Overview** with the SMS type **Destination APP Sms**.&#x20;
+In Tourpaq Office, messages sent this way are listed under **Tickets → SMS Overview** with the SMS type **Destination APP Sms**.
+
+The guide team login and the team's own guides can send SMS when the guide team login has **Is destination admin**. A guide reaches the same guests as the team login: the team's resorts and brands, with the brand's SMS templates.
 
 #### Purpose
 
@@ -20,8 +22,9 @@ Use the SMS section to notify customers of practical information during their st
 
 #### Preconditions
 
-* The guide is signed in to the Guide App.
-* An SMS template exists for the message type, when a template is used. Templates are maintained under Destination SMS Mappings.
+* The guide is signed in to the Guide App with the guide team login or with the login of one of the team's guides. The guide team login has **Is destination admin**; without it the SMS screens are not shown. See [Users](../../users/users/).
+* After the setting changes, the guides log out of the Guide App and log in again to see the change.
+* An SMS template exists for the message type, also when the guide writes custom text. Templates are maintained under Destination SMS Mappings.
 * The customer has a valid phone number and the SMS integration is enabled, as described in SMS Overview.
 
 #### How-to
@@ -114,7 +117,8 @@ The counter text in the app reads **The sms will be send to N customers.**
 
 #### Related pages
 
-* Guide App
+* [Guide App](./)
+* [Users](../../users/users/)
 * SMS Overview
 * SMS (booking)
 * Destination SMS Mappings
