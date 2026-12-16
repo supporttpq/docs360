@@ -50,6 +50,7 @@ Go to **Hotel → Close Out** and click **Create**.
 2. Select **Arrival** to close sales for one arrival gateway only. Leave `All Arrivals` to close every arrival.
 3. Select **Transport Type**, **Transport**, **Destination**, **Resort** and **Hotel** as needed.
 4. To close specific room types, select exactly one hotel, then select the **Room Type**.
+5. Select up to 100 items in each of **Transport**, **Destination**, **Resort**, and **Hotel**. To close more than 100 hotels, create a second rule with the same intervals.
 {% endstep %}
 
 {% step %}
@@ -87,9 +88,9 @@ The whole page works from the keyboard. Press **Tab** to move between fields.
 
 The fields with a blue info icon show these tooltips:
 
-Intervals: The Close Out takes effect for every interval added here.\
-Brand: If one or more brands are selected, the Close Out will only take effect for the selected brands\
-Arrival: When an arrival is selected, the Close Out will only take effect for the selected Arrival. This is relevant when a Close Out is needed for all arrivals to a single airport.\
+Intervals: The Close Out takes effect for every interval added here.\
+Brand: If one or more brands are selected, the Close Out will only take effect for the selected brands\
+Arrival: When an arrival is selected, the Close Out will only take effect for the selected Arrival. This is relevant when a Close Out is needed for all arrivals to a single airport.\
 Room Type: Room types can only be selected for a single hotel.
 
 ### Related pages

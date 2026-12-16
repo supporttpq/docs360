@@ -60,6 +60,8 @@ To sort the list, click the **FROM DATE** or **TO DATE** column header. Click **
 2. To change a note, click the **NOTE** cell. Edit the text in the **Edit Note** window and click **Save** in that window.
 3. Click **Save** at the bottom of the screen to store all changes. Click **Cancel** to discard them.
 
+A rule can have up to 100 items in each of **Transport**, **Destination**, **Resort**, and **Hotel**. Tourpaq rejects a change that goes over this limit.
+
 Tourpaq updates the affected price lists for the changed part of the rule only. If you extend a rule by a week, only that extra week is recalculated.
 {% endstep %}
 
