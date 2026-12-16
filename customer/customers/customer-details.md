@@ -42,7 +42,7 @@ The Customer Details page is typically used by sales agents, customer service te
 
 ### Page layout
 
-<figure><img src="../../.gitbook/assets/customers.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/customer-details-layout.png" alt="Customer Details page with the customer information and Details panel on the left, the Bookings, Offers, and other sections in the center, and the Totals panel on the right."><figcaption><p>Customer Details page: customer information, activity and history, and totals.</p></figcaption></figure>
 
 The page is typically split into three areas:
 
@@ -112,24 +112,38 @@ The Details section contains customer profile information and is divided into tw
 
 Contains the main customer information fields:
 
-| Field             | Description                           |
-| ----------------- | ------------------------------------- |
-| **Phone**         | Customer phone number                 |
-| **First Name**    | Customer first name                   |
-| **Last Name**     | Customer last name                    |
-| **Address**       | Street address                        |
-| **Country**       | Customer country                      |
-| **Zip code**      | Postal code                           |
-| **City**          | City name                             |
-| **Gained Bonus**  | Registered customer bonus amount      |
-| **Email**         | Customer email address                |
-| **Special Guest** | Marks the customer as a special guest |
+| Field             | Description                                                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Phone**         | Customer phone number                                                                                                                                                           |
+| **First Name**    | Customer first name                                                                                                                                                             |
+| **Last Name**     | Customer last name                                                                                                                                                              |
+| **Address**       | Street address                                                                                                                                                                  |
+| **Country**       | Customer country                                                                                                                                                                |
+| **Zip code**      | Postal code                                                                                                                                                                     |
+| **City**          | City name                                                                                                                                                                       |
+| **Gained Bonus**  | Registered customer bonus amount                                                                                                                                                |
+| **Email**         | Customer email address                                                                                                                                                          |
+| **Special Guest** | Shows a `✓` if the customer is a Special Guest, and a `×` if not. Tourpaq sets it automatically, and you can't edit it. See [Special Guest](customer-details.md#special-guest). |
 
 Additional information displayed below the fields:
 
 * Happiness overall
 * Happiness represent.
 * Total Complaints
+
+#### Special Guest
+
+A Special Guest is a customer with more than one booking with the status **OK**. Tourpaq counts all of the customer's **OK** bookings, past and future. Canceled bookings and bookings with the status **Error** don't count. A customer with one **OK** booking is not a Special Guest.
+
+<figure><img src="../../.gitbook/assets/customer-special-guest-yes.png" alt="Customer Details page of a customer with two OK bookings. The Special Guest field in the Primary tab shows a green check mark."><figcaption><p>The Special Guest field shows a check mark for a customer with more than one OK booking.</p></figcaption></figure>
+
+Tourpaq updates the field every time a booking changes its status or moves to another customer:
+
+* A booking that changes from **Error** to **OK** can make the customer a Special Guest.
+* A cancellation that leaves the customer with one **OK** booking removes the Special Guest status.
+* When you merge customers, Tourpaq counts the **OK** bookings of the main and the merged customers together. See [Merge customers](../../merge-customers.md).
+
+The **Special Guest** checkbox in the customer dialog of the booking page is available only until the customer is saved for the first time. The customer card shows the value that Tourpaq calculates from the bookings.
 
 #### Behaviour
 
@@ -197,6 +211,7 @@ Shows the customer’s bookings in a list/table.
 * **Old Bookings**: historical bookings
 * **Bonus Packages**: bonus programs linked to the customer (if used)
 * **Catalog Orders**: customer orders (if used)
+* **Merged Info**: the customers that were merged into this customer (see [Merge customers](../../merge-customers.md))
 
 You can expand/collapse sections individually. If available, use **Close all** to collapse everything and reduce clutter.
 
@@ -321,11 +336,11 @@ Bookings are linked to customer profiles during the booking workflow.
 
 #### Common Scenarios
 
-| Scenario          | Behaviour                                         |
-| ----------------- | ------------------------------------------------- |
-| Booking cancelled | May still affect totals depending on setup        |
-| Booking deleted   | May be removed from customer history              |
-| Customer merged   | Bookings are reassigned to the remaining customer |
+| Scenario          | Behaviour                                                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------- |
+| Booking cancelled | May still affect totals depending on setup                                                                        |
+| Booking deleted   | May be removed from customer history                                                                              |
+| Customer merged   | Bookings move to the main customer, depending on the merge type. See [Merge customers](../../merge-customers.md). |
 
 ***
 
@@ -346,22 +361,23 @@ Duplicate profiles may occur when:
 ### Merge Workflow
 
 1. Open the **Merge Customers** page
-2. Select the source customer
-3. Select the target customer
-4. Review the merge information
-5. Confirm the merge
+2. Open the tab with the type of duplicates, for example **Grouped customers by ZIP and Address**
+3. Tick **Main** on the customer to keep
+4. Tick **Subgroup** on the customers to merge into it
+5. Click **Merge**
 
 ***
 
 ### Merge Behaviour
 
-| Data Type        | Behaviour                                 |
-| ---------------- | ----------------------------------------- |
-| Bookings         | Reassigned to the remaining customer      |
-| Offers           | Reassigned                                |
-| Notes            | Preserved                                 |
-| Service Cases    | Preserved                                 |
-| Removed customer | Deleted or deactivated depending on setup |
+| Data Type       | Behaviour                                                                                                                                                               |
+| --------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Bookings        | Moved to the main customer for ZIP code and address merges. For email and phone merges, moved only if your company has the **Merge customers without deletion** setting |
+| Offers          | Reassigned                                                                                                                                                              |
+| Notes           | Preserved                                                                                                                                                               |
+| Service Cases   | Preserved                                                                                                                                                               |
+| Merged customer | Linked to the main customer when bookings move. Otherwise deleted                                                                                                       |
+| Special Guest   | The main customer becomes a Special Guest if it has more than one **OK** booking after the merge. Merged customers are not Special Guests                               |
 
 {% hint style="warning" %}
 Merge operations is not reversible.
@@ -388,20 +404,6 @@ Customers can typically be searched using:
 2. Edit the contact fields
 3. Click **Update**
 4. Verify the changes
-
-***
-
-### Mark a Customer as Special Guest
-
-1. Open the customer profile
-2. Enable the **Special Guest** option
-3. Save the changes
-
-#### Typical Use Cases
-
-* VIP customers
-* Priority handling
-* Internal customer categorization
 
 ***
 
