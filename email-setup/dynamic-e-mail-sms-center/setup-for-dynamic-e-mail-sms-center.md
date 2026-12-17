@@ -144,7 +144,7 @@ If you select multiple items in **Customers who have not bought**, a booking is 
 
 For example, the system sends the email as follows:
 
-![Example of bought and not bought filter logic](https://docs.tourpaq.com/assets/images/email_center_bought_or_not-2d059498dd98bfbfdb95f18ad94222f1.png)
+<div data-with-frame="true"><figure><img src="../../.gitbook/assets/dynamic-setup-product-resourser-with-and.png" alt="Table of four example bookings that bought Pension, Baggage, both, or neither. For Customers who have bought, the default setting sends the email to bookings 1, 2, and 3, and With And sends it to booking 1 only. For Customers who have not bought, the default setting sends it to booking 4 only, and With And sends it to bookings 2, 3, and 4."><figcaption><p>Which bookings get the email, with and without Product Resourser With And.</p></figcaption></figure></div>
 
 Note: `1` means the email is sent. `0` means it is not sent.
 
@@ -152,7 +152,7 @@ Note: `1` means the email is sent. `0` means it is not sent.
 
 <div data-with-frame="true"><figure><img src="../../.gitbook/assets/image (6) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt="Message editor for a dynamic email template."><figcaption><p>Dynamic template message editor.</p></figcaption></figure></div>
 
-The message editor works like the regular **Email Center**.
+The message editor works like the regular **Email Center**. To add an image, see [Dynamic Email - Upload Image](dynamic-email-upload-image.md).
 
 The email body can include the name of the Transport Supplier.
 
@@ -160,7 +160,7 @@ Support is available for Real Transport. The Transport Supplier name inserted in
 
 #### Add a link to the Customer Center
 
-Write the link text (for example, “Open your booking”). Select it. Then click the **Link** button in the editor toolbar.
+Write the link text (for example, “Open your booking”). Select it. Then click the **Link** button in the editor toolbar. For all options of the link window, see [Dynamic Email - Link Dialog](dynamic-email-link-dialog.md).
 
 <div data-with-frame="true"><figure><img src="../../.gitbook/assets/image (7) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt="Add link button in the message editor."><figcaption><p>Add link button in the message editor.</p></figcaption></figure></div>
 

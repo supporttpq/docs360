@@ -16,7 +16,7 @@ Before you start, check the following:
 
 * You have the Administrator, Brand Manager, or Support role, you have the user right for this page, and your company has the **Dynamic Email/SMS Center** feature.
 * The list shows only the templates of the brand selected in the page header.
-* The brand has its SMTP settings (server, user name, password, and port). Without them, Tourpaq sends no email for the brand. Tourpaq skips an SMS for a booking that has no phone number.
+* The brand has its [SMTP settings](../../brands/how-to-set-smtp-settings.md) (server, user name, password, and port). Without them, Tourpaq sends no email for the brand. Tourpaq skips an SMS for a booking that has no phone number.
 
 ### Purpose
 
@@ -62,6 +62,7 @@ You can:
 * Apply filters to define the target audience.
 * Send a test message with **Test** before you activate the template. Save the template first, because the test sends the saved version. Enter a booking number of the selected brand.
 * See when a template was last updated.
+* See what Tourpaq sent in [E-mail/SMS Center Statistics](../../e-mail-sms-center-statistics.md).
 
 {% hint style="danger" %}
 **Important**
@@ -83,13 +84,13 @@ Click **Create**. In **Email Type**, select **Dynamic Email / SMS**. Then select
 {% step %}
 #### Write the message
 
-For an email, write the subject and the message body. For an SMS, write the message in **Body**.
+For an email, write the subject and the message body. For an SMS, write the message in **Body**. To add an image or a link to an email, see [Dynamic Email - Upload Image](dynamic-email-upload-image.md) and [Dynamic Email - Link Dialog](dynamic-email-link-dialog.md).
 {% endstep %}
 
 {% step %}
 #### Choose who should receive it
 
-Under **When to send**, add at least one rule. Then set the filters on the other tabs for the bookings you want to reach.
+Under **When to send**, add at least one rule. Then set the filters on the other tabs for the bookings you want to reach. For all rules and filters, see [Setup for Dynamic E-mail/SMS Center](setup-for-dynamic-e-mail-sms-center.md).
 {% endstep %}
 
 {% step %}

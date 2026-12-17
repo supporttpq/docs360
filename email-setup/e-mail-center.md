@@ -19,6 +19,8 @@ Use the Email Center to:
 
 Open **Email Setup** → **Email Center** in the back office.
 
+The brand needs SMTP settings. Without them, Tourpaq sends no email for the brand. See [How to set SMTP Settings](../brands/how-to-set-smtp-settings.md).
+
 ### Table structure
 
 <div data-with-frame="true"><figure><img src="../.gitbook/assets/email-center-list.png" alt="Email Center list with the Email Type, Brand, From Email, Last Update, Updated By, and Active columns."><figcaption><p>Email Center list of email templates.</p></figcaption></figure></div>
@@ -56,13 +58,15 @@ If you activate **Thank you for booking** on 10 June, bookings made from 3 June 
 
 #### Row actions
 
+{% hint style="warning" %}
+Delete carefully: without a template, Tourpaq doesn't send that type of email for the brand.
+{% endhint %}
+
 Each row includes these action controls:
 
 * Click the email type in a row to open and edit the template.
 * **Delete (trash icon)**\
   Removes the template after you confirm with **Delete**.
-
-Delete carefully: without a template, Tourpaq doesn't send that type of email for the brand.
 
 ### Template fields
 
@@ -126,6 +130,8 @@ The system can send many types of automated emails. Common examples, as named in
 * **Pending payment notification** – Sent when the payment provider (DIBS) needs more time.
 * **Captured money but no allotment** – Sent when payment succeeds, but availability is gone. A refund often follows.
 
+For the conditions of each type, see [Email Templates](../email-templates.md).
+
 ### Step-by-step: configure an email template
 
 {% stepper %}
@@ -149,7 +155,7 @@ Either:
 
 Set:
 
-* **From Email** – Use a valid address that belongs to your domain.
+* **From Email** – Enter a valid email address.
 * **From Name** – Use a clear name that customers will recognize as your company or brand.
 {% endstep %}
 
@@ -183,6 +189,15 @@ Set:
 * The system then uses it automatically.
 {% endstep %}
 {% endstepper %}
+
+### If an email isn't sent
+
+Check these points in order:
+
+* The template is **Active**.
+* The brand has [SMTP settings](../brands/how-to-set-smtp-settings.md).
+* The booking is inside the look-back window of the email type. For example, **Thank you for booking** covers bookings made in the last 7 days.
+* The time in **Delay Minutes** has passed since the last change to the booking.
 
 ### Best practices
 

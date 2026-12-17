@@ -32,9 +32,9 @@ In the email editor, click the **Image** button.
 3. Click **Send it to the Server**.
 4. Wait until you see **Success**.
 
-The image can be up to 500 KB.
+The image can be up to 500 KB. Tourpaq rejects a larger file.
 
-<div data-with-frame="true"><figure><img src="../../.gitbook/assets/image (381).png" alt="Upload tab with Browse and Send it to the Server controls."><figcaption><p>Upload an image to the server.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../../.gitbook/assets/image (381).png" alt="Upload tab with the Choose File button and the Send it to the Server button."><figcaption><p>Upload an image to the server.</p></figcaption></figure></div>
 
 <div data-with-frame="true"><figure><img src="../../.gitbook/assets/image (383).png" alt="Upload tab with a chosen file and the Send it to the Server button."><figcaption><p>Send the chosen file to the server.</p></figcaption></figure></div>
 {% endstep %}
@@ -48,8 +48,6 @@ The image can be up to 500 KB.
 4. Click **OK**.
 
 The image is placed in the email body.
-
-<div data-with-frame="true"><figure><img src="../../.gitbook/assets/image (382).png" alt="Upload tab with the Choose File button."><figcaption><p>Upload tab with the Choose File button.</p></figcaption></figure></div>
 
 <div data-with-frame="true"><figure><img src="../../.gitbook/assets/up-browse-server-v2.png" alt="Image Info tab with the Browse Server button."><figcaption><p>Open the Browse Server window.</p></figcaption></figure></div>
 
