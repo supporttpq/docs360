@@ -510,15 +510,15 @@
 
 * [Tickets attachments](email-setup/tickets-attachments/README.md)
   * [Ticket Attachments](email-setup/tickets-attachments/ticket-attachments.md)
-* [E-mail center](email-setup/e-mail-center.md)
-* [Dynamic E-mail/SMS Center](email-setup/dynamic-e-mail-sms-center/README.md)
-  * [Setup for Dynamic E-mail/SMS Center](email-setup/dynamic-e-mail-sms-center/setup-for-dynamic-e-mail-sms-center.md)
+* [Email Center](email-setup/e-mail-center.md)
+* [Dynamic Email/SMS Center](email-setup/dynamic-e-mail-sms-center/README.md)
+  * [Setup for Dynamic Email/SMS Center](email-setup/dynamic-e-mail-sms-center/setup-for-dynamic-e-mail-sms-center.md)
   * [Dynamic Email - Upload Image](email-setup/dynamic-e-mail-sms-center/dynamic-email-upload-image.md)
   * [Dynamic Email - Link Dialog](email-setup/dynamic-e-mail-sms-center/dynamic-email-link-dialog.md)
 
 ***
 
-* [E-mail/SMS Center Statistics](e-mail-sms-center-statistics.md)
+* [Email/SMS Center Statistics](e-mail-sms-center-statistics.md)
 * [Email Templates](email-templates.md)
 * [Warning notification rules](warning-notification-rules.md)
 * [Destination SMS Mappings](destination-sms-mappings.md)

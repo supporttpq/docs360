@@ -54,11 +54,11 @@ These are some of the most used templates:
 
 * Booking confirmation (thank you for booking)
 * Reservation canceled
-* Payment pre-reminder and payment reminder
+* Payment preminder and payment reminder
 * Deposit received and payment received
 * Insurance information missing
 * Welcome home and welcome home reminder
-* Flight changes
+* Flight Changes Email
 * Hotel and supplier reporting emails
 
 ### Full list of automatic emails
@@ -108,7 +108,7 @@ Typical conditions:
 * Booking status is **CXL**.
 * The booking was canceled on or before the departure date, in the last 14 days.
 
-**3. Payment pre-reminder**
+**3. Payment preminder**
 
 Sent the number of days before the payment due date that you set in **When to Send**. It can be sent on the day of booking.
 
@@ -136,7 +136,7 @@ Typical conditions:
 
 **5. Booking canceled in 48 hours**
 
-Sent to bookings with missing payments and outstanding balances, seven or more days after the payment due date.
+Sent to bookings with missing payments and outstanding balances, seven or more days after the payment due date. The email is a notice. Sending it does not cancel the booking.
 
 Typical conditions:
 
@@ -219,7 +219,7 @@ Typical conditions:
 * The email has not been sent before.
 * Booking status is **OK**.
 
-**12. Reporting schedule communication**
+**12. Reporting Schedule Communication**
 
 Sent by automated transport passenger reporting.
 
@@ -247,9 +247,9 @@ Typical conditions:
 
 **15. Hotel release**
 
-Sent by hotel release automation.
+Sent when hotel rooms are released.
 
-**16. Flight changes**
+**16. Flight Changes Email**
 
 Sent when a flight change is made.
 
@@ -259,7 +259,7 @@ Typical conditions:
 * Booking status is **OK**.
 * The departure date or the return date is not in the past.
 
-**17. Welcome home reminder**
+**17. Welcome Home Reminder**
 
 Sent the number of days after return day that you set in **When to Send**, if a questionnaire is still missing.
 
@@ -270,7 +270,7 @@ Typical conditions:
 * The email has not been sent before.
 * Booking status is **OK**.
 
-**18. Seat email reminder**
+**18. Seat Email Reminder**
 
 Sent to let the customer know seats can be reserved.
 
@@ -281,11 +281,11 @@ Typical conditions:
 * The booking is at least 12 hours old.
 * The booking has no seat product.
 
-**19. Financial export**
+**19. Financial Export Email**
 
 Sent based on settings per agency. It covers bookings in a specific interval.
 
-**20. Questionnaire after deposit paid**
+**20. Questionnaire After Deposit Paid**
 
 Sent after the deposit is paid.
 
@@ -308,7 +308,7 @@ Typical conditions:
 * Email has not been sent before.
 * The booking hasn't changed for the **Delay Minutes** of the template (about one minute for a booking made in Web Booking).
 
-**22. Vouchers generated**
+**22. Vouchers Generated**
 
 Sent after vouchers are generated.
 
@@ -331,7 +331,7 @@ Typical conditions:
 * Booking status is **OK**.
 * Departure within 30 days: the deposit is paid. Later departure: the booking is fully paid.
 
-**24. Creditor invoice**
+**24. Creditor Invoice**
 
 Sent to creditors with financial information for hotels and products.
 
@@ -341,23 +341,23 @@ Sent to creditors with financial information for hotels and products.
 
 <summary>25–35: Reporting, documents, manual sends, payments waiting, and edge cases</summary>
 
-**25. Hotel reporting**
+**25. Hotel Reporting**
 
 Sent based on intervals set in the hotel’s **Communication** tab.
 
-**26. Extras reporting**
+**26. Extras Reporting**
 
 Sent based on intervals set in the extra’s **Communication** tab.
 
-**27. Supplier extras reporting**
+**27. Supplier Extras Reporting**
 
 Sent based on intervals set on the supplier.
 
-**28. Documents uploaded**
+**28. Documents Uploaded**
 
-Template type in the **Email Center**.
+Sent to all eligible bookings when a document is uploaded for a transport, hotel, or product.
 
-**29. Email sent from View all bookings**
+**29. Email sent from view all bookings**
 
 Sent manually by an admin or seller to filtered bookings.
 
@@ -380,7 +380,7 @@ Can include two emails, depending on settings:
 * A rooming list email to the supplier.
 * A financial invoice email to the creditor.
 
-**33. Extras category reporting**
+**33. Extras Category Reporting**
 
 Sent based on intervals set in the extra category’s **Communication** tab.
 
@@ -404,13 +404,13 @@ This email explains the situation. A refund may follow.
 
 <summary>36–46: Individual payments, guest app templates, and confirmations</summary>
 
-**36. Individual payment email**
+**36. Individual Payment Email**
 
 Sent from the booking page to passengers with an email address.
 
 It includes a link to the Customer Center for individual payment.
 
-**37. Destination email**
+**37. Destination Email**
 
 Used by the Destination or Guest App.
 
@@ -421,7 +421,7 @@ It can be used for:
 * Arrival messages
 * Hotel stay messages
 
-**38. Hotel contract**
+**38. Hotel Contract**
 
 Sent from the hotel contract, with the contract attached and a link to approve or reject. It needs an active template of this type.
 
@@ -435,9 +435,9 @@ Common examples:
 * Full payment received
 * Thank you for your LMS booking
 * Booking updated
-* Flight changes
+* Flight Changes Email
 
-**39. Product reservation email**
+**39. Product Reservation Email**
 
 Sent to a passenger who bought a parking extra.
 
@@ -449,27 +449,27 @@ Typical conditions:
 * VRN (vehicle registration) is completed.
 * Sent 30 days before departure.
 
-**40. Special offer rejected**
+**40. Special offer Rejected**
 
 Sent when a hotel or extra special offer is rejected.
 
 **41. Quotation list**
 
-Template type in the **Email Center**.
+Sent to a potential customer with a quotation list.
 
 **42. Stop sales introduction**
 
 Sent when a new stop sale is created.
 
-**43. Mail platform for SMS**
+**43. Mail Platform For Sms**
 
-Template type in the **Email Center**.
+Sent to notify the guest of different information.
 
 **44. Dynamic Email / SMS**
 
 Used for messages like reminders, welcomes, and product tips.
 
-**45. Confirmation hotel**
+**45. Confirmation Hotel**
 
 Sent to the hotel when a user clicks **Send hotel Confirm.** on a booking, not automatically, and only once per booking. The email has a link for the hotel to approve or reject, the booking number, hotel, customer name, number of guests (with the children's ages), room types with guest names, and the check-in and check-out dates for a la carte bookings or the flight details for other bookings.
 
@@ -480,7 +480,7 @@ To work correctly, you need:
 * An active **Confirmation Hotel** template in the [Dynamic Email/SMS Center](email-setup/dynamic-e-mail-sms-center/).
 * The **Hotel and Transfer Confirmation** setting selected for the company.
 
-**46. Confirmation transfer**
+**46. Confirmation Transfer**
 
 Sent to the transfer supplier when a user clicks **Send hotel Confirm.** on a booking, not automatically, and only once per booking. The email has a link for the supplier to approve or reject, the booking number, hotel, customer name, number of adults and children, and the outbound and homebound flight date, time, airport, and flight number.
 
@@ -497,11 +497,11 @@ To work correctly, you need:
 
 <summary>47–64: Reporting, gift cards, deprecated templates, and flight change variants</summary>
 
-**47. Seats vs. beds reporting**
+**47. Seats vs Beds Reporting**
 
 Sent based on a communication scheduler. A report is attached.
 
-**48. Gift card email**
+**48. Giftcard Email**
 
 Sent automatically after the gift card is paid.
 
@@ -509,21 +509,21 @@ Sent automatically after the gift card is paid.
 
 Sent to a time share owner when an unpaid service fee is created.
 
-**50. Select offer SMS**
+**50. Select Offer SMS**
 
 Sent manually to inform the customer about a requested offer.
 
 The text can be configured under **Brands → Select Offer**.
 
-**51–52. Time share fee reminder / pre-reminder**
+**51–52. Time share fee reminder / preminder**
 
 Sent to a time share owner whose service fee is still unpaid, on the service fee date plus the release days: the pre-reminder first, then the reminder.
 
-**53. Car registration**
+**53. CarRegistration**
 
 Sent to passengers with a product requiring car registration.
 
-**54. Full individual payment received**
+**54. Full Individual Payment Received**
 
 Sent when a passenger completes a full individual payment.
 

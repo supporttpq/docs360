@@ -12,6 +12,8 @@ Good templates help customers get clear and timely updates. For example, order c
 
 Open **Email Setup → Destination SMS Mappings**.
 
+The page is available when your company has the **Use Destination** feature and you have the **Destination Sms Mappings** user right.
+
 {% hint style="info" %}
 **Hotel**, **Excursion**, **Arrival**, and **Resort** messages go out when a guide sends them from the Guide App. If the guide writes custom text, it replaces the template text.
 

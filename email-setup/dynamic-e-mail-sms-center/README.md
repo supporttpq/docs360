@@ -2,7 +2,7 @@
 description: Send targeted emails or SMS messages to selected bookings using filters.
 ---
 
-# Dynamic E-mail/SMS Center
+# Dynamic Email/SMS Center
 
 ### Overview
 
@@ -14,7 +14,7 @@ Open **Email Setup → Dynamic Email/SMS Center**.
 
 Before you start, check the following:
 
-* You have the Administrator, Brand Manager, or Support role, you have the user right for this page, and your company has the **Dynamic Email/SMS Center** feature.
+* You have the Administrator, Brand Manager, or Support role, you have the **Dynamic Email Sms Center** user right, and your company has the **Dynamic Email/SMS Center** feature.
 * The list shows only the templates of the brand selected in the page header.
 * The brand has its [SMTP settings](../../brands/how-to-set-smtp-settings.md) (server, user name, password, and port). Without them, Tourpaq sends no email for the brand. Tourpaq skips an SMS for a booking that has no phone number.
 

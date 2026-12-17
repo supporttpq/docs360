@@ -1,4 +1,4 @@
-# E-mail center
+# Email Center
 
 ### Overview
 
@@ -129,6 +129,8 @@ The system can send many types of automated emails. Common examples, as named in
 * Extras Category Reporting
 * **Pending payment notification** – Sent when the payment provider (DIBS) needs more time.
 * **Captured money but no allotment** – Sent when payment succeeds, but availability is gone. A refund often follows.
+
+The list in **Email Type** depends on the features of your company. For example, **Vouchers Generated**, **Individual Payment Email**, and the flight change types appear only when your company has the matching feature.
 
 For the conditions of each type, see [Email Templates](../email-templates.md).
 

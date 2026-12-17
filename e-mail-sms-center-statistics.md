@@ -1,4 +1,4 @@
-# E-mail/SMS Center Statistics
+# Email/SMS Center Statistics
 
 ### Overview
 
@@ -66,5 +66,5 @@ To save the statistics for the selected filters as a PDF file, or to send them b
 
 ### Related pages
 
-* [Dynamic E-mail/SMS Center](email-setup/dynamic-e-mail-sms-center/)
-* [E-mail center](email-setup/e-mail-center.md)
+* [Dynamic Email/SMS Center](email-setup/dynamic-e-mail-sms-center/)
+* [Email Center](email-setup/e-mail-center.md)

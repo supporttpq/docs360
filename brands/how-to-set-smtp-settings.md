@@ -12,14 +12,18 @@ SMTP settings define how Tourpaq sends emails to customers. This includes bookin
 * Administrators enter the provider’s account details into the system.
 * Once configured, all outgoing emails are sent using this SMTP connection.
 
-<figure><img src="../.gitbook/assets/image (5) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+To set them, open the brand and select the **SMTP Settings** tab.
+
+<figure><img src="../.gitbook/assets/image (5) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt="SMTP Settings tab of a brand with the fields Server Address, Username, Password, Bcc Email, and Port Number, and an SMTP API Settings panel with Api Link and Api Key."><figcaption><p>SMTP Settings tab of a brand.</p></figcaption></figure>
 
 ### **Key Features / Functions**
 
 * **Server Address**: The SMTP server provided by your email provider (e.g., `smtp.gmail.com`).
 * **Username**: The login username for the SMTP account.
 * **Password**: The password associated with the SMTP account.
+* **Bcc Email**: An address that gets a blind copy of every email Tourpaq sends for the brand, in addition to the **BCC** of the email template. Tourpaq checks that it is a valid email address when you save.
 * **Port Number**: The port used to communicate with the SMTP server (commonly 587 or 465).
+* **Api Link** and **Api Key** (under **SMTP API Settings**): Optional. If you fill in **Api Link**, Tourpaq sends the emails of the brand through this email service API, with the **Api Key**, instead of through the SMTP server. Fill in the SMTP fields as well: without them, Tourpaq sends no email for the brand.
 * **Save Settings**: Click **Save** to apply the configuration and enable email sending.
 
 ***
