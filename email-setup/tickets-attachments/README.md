@@ -4,7 +4,7 @@ description: Configure PDF documents that Tourpaq adds to ticket emails and tick
 
 # Ticket Attachments
 
-Ticket attachments add PDF documents to customer tickets. They support standard travel documents and booking-specific information. The configuration works with [Print Tickets](../tickets/print-tickets.md) and ticket email delivery.
+Ticket attachments add PDF documents to customer tickets. They support standard travel documents and booking-specific information. The configuration works with [Print Tickets](../../tickets/print-tickets.md) and ticket email delivery.
 
 ### Overview
 
@@ -44,7 +44,7 @@ Settings are brand-specific. Select the brand before you open or change an attac
 The **Ticket Attachments** page contains these controls:
 
 * The brand list at the top of Tourpaq Office selects the brand whose attachment configuration appears. This setting scopes every upload and replacement.
-* Transport-type tabs define the attachment scope. See [Tabs by transport type](tickets-attachments.md#tabs-by-transport-type).
+* Transport-type tabs define the attachment scope. See [Tabs by transport type](./#tabs-by-transport-type).
 * Each tab has two upload fields, one for each delivery option. An uploaded document shows as its file name: click the name to download it, or click **Delete** to remove it.
 
 ### Words used on this page
@@ -78,13 +78,13 @@ The page includes up to **five tabs**, each corresponding to a transport type. *
 
 Each tab shows which documents are set up for that transport type:
 
-<div data-with-frame="true"><figure><img src="../.gitbook/assets/image (302).png" alt="Ticket Attachments overview screen."><figcaption><p>Ticket Attachments overview for a brand.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../../.gitbook/assets/image (302).png" alt="Ticket Attachments overview screen."><figcaption><p>Ticket Attachments overview for a brand.</p></figcaption></figure></div>
 
 #### All Transports
 
 For each field, Tourpaq uses the document in **All Transports** first. It uses the document of another tab only when that field is empty in **All Transports**.
 
-<div data-with-frame="true"><figure><img src="../.gitbook/assets/image (303).png" alt="All Transports tab with its tooltip."><figcaption><p>All Transports tab. Its documents are used for every transport type.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../../.gitbook/assets/image (303).png" alt="All Transports tab with its tooltip."><figcaption><p>All Transports tab. Its documents are used for every transport type.</p></figcaption></figure></div>
 
 ### Delivery options
 
@@ -101,7 +101,7 @@ Tourpaq can include attachments from several booking levels:
 
 * Documents on the **Ticket Attachments** page apply to all bookings of the brand, or of one transport type.
 * **Resort**, **Hotel**, **Facility**, **Transport**, **Real Transport**, and **Extra** attachments apply when the booking contains that item.
-* A PDF you add to a booking in [Comments](../booking/new-booking/comments.md) as a ticket attachment applies to that booking only.
+* A PDF you add to a booking in [Comments](../../booking/new-booking/comments.md) as a ticket attachment applies to that booking only.
 
 Facility documents support hotel facilities. The facility category must have **Show on ticket** selected. Tourpaq merges at most five facility documents per ticket.
 
@@ -162,7 +162,7 @@ Select or drag the PDF into the field, and then click **Upload**. Each field hol
 Give each document its own file name. Tourpaq stores all documents of a brand in one folder, so a file with the same name as an earlier upload replaces that file, also in other tabs and fields.
 {% endhint %}
 
-<div data-with-frame="true"><figure><img src="../.gitbook/assets/image (304).png" alt="Charter Transports tab with two uploaded PDF files and their Delete buttons."><figcaption><p>Uploaded conditions documents on a transport tab.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../../.gitbook/assets/image (304).png" alt="Charter Transports tab with two uploaded PDF files and their Delete buttons."><figcaption><p>Uploaded conditions documents on a transport tab.</p></figcaption></figure></div>
 
 #### Download an attachment
 
@@ -199,6 +199,6 @@ Upload a pool or spa rules PDF on the relevant facility. On the facility categor
 
 ### Related pages
 
-* [Print Tickets](../tickets/print-tickets.md) explains ticket generation and email delivery.
-* [E-tickets Overview](../e-tickets-overview.md) helps verify sent and failed ticket emails.
-* [Comments](../booking/new-booking/comments.md) explains the ticket attachments of one booking.
+* [Print Tickets](../../tickets/print-tickets.md) explains ticket generation and email delivery.
+* [E-tickets Overview](../../e-tickets-overview.md) helps verify sent and failed ticket emails.
+* [Comments](../../booking/new-booking/comments.md) explains the ticket attachments of one booking.
