@@ -35,6 +35,8 @@ Before you edit anything, select the correct brand in the brand list in the page
 
 The settings below apply to **Dynamic Email / SMS** templates. A **Confirmation Hotel** or **Confirmation Transfer** template has only the name, sender (**From Name**, **From Email**, **Reply To**, and **BCC**), **Active**, **Hidden**, subject, and body fields. You can create one of each per brand.
 
+You must fill in **Template Name**, **Email Type**, **Template Type**, and the subject. For an email, you must also fill in **From Name**, **From Email**, and the body. **From Email** must be a valid email address.
+
 #### Basic template settings
 
 * **Template Name**: a clear name you can recognize later.
@@ -43,7 +45,7 @@ The settings below apply to **Dynamic Email / SMS** templates. A **Confirmation 
 * **Active**: allows the template to be used for sending.
 * **Hidden**: hides the template from the list on the **Dynamic Email/SMS Center** page. Select **Show Hidden** there to see it.
 * **Hour to send**: the earliest time of day Tourpaq sends the message. If you leave it blank, Tourpaq sends it as soon as a booking matches.
-* **Product Resourser With And:** when checked, the system finds all bookings with all resources purchased / not purchased
+* **Product Resourser With And**: changes how several selected items are combined. See **Product Resourser** below.
 
 #### Email-only settings
 
@@ -67,7 +69,7 @@ The settings below apply to **Dynamic Email / SMS** templates. A **Confirmation 
 
 <div data-with-frame="true"><figure><img src="../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1)  (83).png" alt="Sending options and rule builder for a dynamic template."><figcaption><p>Sending options and rule builder.</p></figcaption></figure></div>
 
-Use these fields to decide **when** the message should be sent.
+Use these fields to decide **when** the message should be sent. A **Dynamic Email / SMS** template needs at least one sending rule.
 
 The first dropdown contains the primary sending options for the template:
 
@@ -154,7 +156,7 @@ Note: `1` means the email is sent. `0` means it is not sent.
 
 The message editor works like the regular **Email Center**. To add an image, see [Dynamic Email - Upload Image](dynamic-email-upload-image.md).
 
-The email body can include the name of the Transport Supplier.
+The email body can include the name of the Transport Supplier. To add it, select **TransportSupplierName** in the **Variable** list of the editor.
 
 Support is available for Real Transport. The Transport Supplier name inserted into the email is taken from the outbound transport.
 

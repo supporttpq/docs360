@@ -79,10 +79,12 @@ For each email template, you can configure the following fields:
 * **Hidden** – Hides the template from the list unless **Show Hidden** is selected.
 * **Reply To** – The address that replies go to, if it differs from **From Email**.
 * **BCC** – Addresses that get a blind copy. Separate several addresses with a semicolon (;).
-* **Delay Minutes** – How long Tourpaq waits after the last change to a booking before it sends the email. Not every email type uses it.
+* **Delay Minutes** – How long Tourpaq waits after the last change to a booking before it sends the email. Not every email type uses it. For example, **Deposit received**, **Product Reservation Email**, and **CarRegistration** ignore it.
 * **When to Send** – The number of days before or after the due date or return day. It appears only for **Payment preminder**, **Payment reminder**, **Payment ReReminder**, **Welcome home**, and **Welcome Home Reminder**.
 * **Subject** – The subject line of the email.
 * **Body** – The message content. You can add placeholders like customer name or booking number.
+
+You must fill in **Email Type**, **From Email**, **From Name**, **Subject**, and **Body**. **From Email** must be a valid email address. Where **When to Send** appears, you must fill in both of its fields.
 
 {% hint style="info" %}
 Placeholders are short codes the system replaces automatically.
@@ -155,7 +157,7 @@ Set:
 #### Test the template
 
 * Open the template. **Test** uses the saved version of the template, so save your changes before you click **Test**.
-* In **Email**, enter your own email address (or a dedicated test mailbox) as the recipient.
+* In **Email**, enter your own email address (or a dedicated test mailbox) as the recipient. Don't use an address at a placeholder domain such as `example.com`: Tourpaq doesn't deliver emails to those addresses.
 * In **Test booking**, enter the number of a booking of the brand. The test fills in the placeholders from this booking.
 * Click **Test**, and then check your inbox.
 * Verify that:
