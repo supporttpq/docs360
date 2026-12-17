@@ -26,7 +26,7 @@ Correct setup ensures customers see the right images in lists and hotel views.
 
 This page covers hotel **photos**.
 
-If you need to deliver hotel-related PDF documents to customers, upload them on the **Documents** tab of the hotel. Tourpaq accepts PDF files only and adds them to the tickets of bookings that include the hotel. To deliver documents for all bookings of a brand, use [Ticket Attachments](../../email-setup/tickets-attachments/ticket-attachments.md).
+If you need to deliver hotel-related PDF documents to customers, upload them on the **Documents** tab of the hotel. Tourpaq accepts PDF files only and adds them to the tickets of bookings that include the hotel. To deliver documents for all bookings of a brand, use [Ticket Attachments](/broken/pages/6LThQxG9jH0tbO7DphKp).
 
 If you need to attach documents to a specific booking, use [Comments](../../booking/new-booking/comments.md).
 

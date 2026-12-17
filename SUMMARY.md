@@ -508,8 +508,7 @@
 
 ## <i class="fa-envelope">:envelope:</i> Email Setup
 
-* [Tickets attachments](email-setup/tickets-attachments/README.md)
-  * [Ticket Attachments](email-setup/tickets-attachments/ticket-attachments.md)
+* [Ticket Attachments](email-setup/tickets-attachments.md)
 * [Email Center](email-setup/e-mail-center.md)
 * [Dynamic Email/SMS Center](email-setup/dynamic-e-mail-sms-center/README.md)
   * [Setup for Dynamic Email/SMS Center](email-setup/dynamic-e-mail-sms-center/setup-for-dynamic-e-mail-sms-center.md)
