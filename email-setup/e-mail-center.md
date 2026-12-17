@@ -94,44 +94,20 @@ To add one, use **Insert Variable** next to **Subject**, or the **Variable** lis
 
 ### Types of automatic emails
 
-The system can send many types of automated emails. Common examples, as named in **Email Type**, include:
+The system can send many types of automated emails. Common examples, as named in **Email Type**:
 
 * Thank you for booking
 * Reservation canceled
 * Payment preminder
 * Payment reminder
-* Booking canceled in 48 hours
 * Deposit received
-* Insurance information missing / Insurance information still missing
-* Second payment received
-* Full payment received
-* Welcome home / Welcome Home Reminder
-* Reporting Schedule Communication
-* Booking updated
-* Hotel release
+* Welcome home
 * Flight Changes Email
-* Seat Email Reminder
-* Financial Export Email
-* Questionnaire After Deposit Paid
-* Wait list booking
-* Vouchers Generated
-* Attributes are missing
-* Creditor Invoice
-* Special offer Rejected
-* Hotel Reporting / Extras Reporting / Supplier Extras Reporting
-* Documents Uploaded
-* Email sent from view all bookings / Email sent from Customer Export
-* Request more rooms
-* Early booking rooming list
-* Quotation list
-* Stop sales introduction
-* Extras Category Reporting
-* **Pending payment notification** – Sent when the payment provider (DIBS) needs more time.
-* **Captured money but no allotment** – Sent when payment succeeds, but availability is gone. A refund often follows.
+* Hotel Reporting
 
 The list in **Email Type** depends on the features of your company. For example, **Vouchers Generated**, **Individual Payment Email**, and the flight change types appear only when your company has the matching feature.
 
-For the conditions of each type, see [Email Templates](email-templates.md).
+For the full list of types and the conditions of each, see [Email Templates](email-templates.md).
 
 ### Step-by-step: configure an email template
 

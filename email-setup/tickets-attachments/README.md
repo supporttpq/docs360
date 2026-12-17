@@ -49,7 +49,7 @@ The **Ticket Attachments** page contains these controls:
 
 ### Words used on this page
 
-Some labels match what you see in the system. Here is what they mean in plain language:
+Some labels match what you see in the system. The [Glossary](../../integration/glossary.md) explains more terms. Here is what these mean in plain language:
 
 * **Transport**: how the customer travels, like a flight or transfer.
 * **GDS**: an external flight booking system used by some suppliers.

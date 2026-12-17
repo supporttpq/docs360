@@ -425,17 +425,6 @@ It can be used for:
 
 Sent from the hotel contract, with the contract attached and a link to approve or reject. It needs an active template of this type.
 
-**Email templates with ticket attachment**
-
-Common examples:
-
-* Thank you for booking
-* Reservation canceled
-* Insurance information still missing
-* Full payment received
-* Booking updated
-* Flight Changes Email
-
 **39. Product Reservation Email**
 
 Sent to a passenger who bought a parking extra.
@@ -559,7 +548,19 @@ These are sent when a flight changes. An e-ticket can be attached.
 
 </details>
 
+### Email templates with ticket attachment
+
+Common examples:
+
+* Thank you for booking
+* Reservation canceled
+* Insurance information still missing
+* Full payment received
+* Booking updated
+* Flight Changes Email
+
 ### Related pages
 
 * [Email Center](e-mail-center.md)
 * [Dynamic Email/SMS Center](dynamic-e-mail-sms-center/)
+* [Ticket Attachments](tickets-attachments/)
