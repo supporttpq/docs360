@@ -8,7 +8,7 @@ Templates keep your messages consistent. They can also insert booking details au
 
 ### Where to manage templates
 
-You manage most templates in the [Email Center](email-setup/e-mail-center.md).
+You manage most templates in the [Email Center](e-mail-center.md).
 
 ### Purpose
 
@@ -476,7 +476,7 @@ To work correctly, you need:
 
 * Contract type set to **Allotment** or **Request** on the hotel.
 * **Reservation Dept Email** filled in on the hotel.
-* An active **Confirmation Hotel** template in the [Dynamic Email/SMS Center](email-setup/dynamic-e-mail-sms-center/).
+* An active **Confirmation Hotel** template in the [Dynamic Email/SMS Center](dynamic-e-mail-sms-center/).
 * The **Hotel and Transfer Confirmation** setting selected for the company.
 
 **46. Confirmation Transfer**
@@ -487,7 +487,7 @@ To work correctly, you need:
 
 * An extra in a category of type **Transfer**, with contract type **Allotment** or **Request**.
 * A supplier for the extra, with **Reservation Depth Email** filled in on the supplier.
-* An active **Confirmation Transfer** template in the [Dynamic Email/SMS Center](email-setup/dynamic-e-mail-sms-center/).
+* An active **Confirmation Transfer** template in the [Dynamic Email/SMS Center](dynamic-e-mail-sms-center/).
 * The **Hotel and Transfer Confirmation** setting selected for the company.
 
 </details>
@@ -561,5 +561,5 @@ These are sent when a flight changes. An e-ticket can be attached.
 
 ### Related pages
 
-* [Email Center](email-setup/e-mail-center.md)
-* [Dynamic Email/SMS Center](email-setup/dynamic-e-mail-sms-center/)
+* [Email Center](e-mail-center.md)
+* [Dynamic Email/SMS Center](dynamic-e-mail-sms-center/)

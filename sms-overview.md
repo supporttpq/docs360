@@ -128,7 +128,7 @@ Tourpaq creates an SMS for:
 * Flight change reminders (**Flight Time Change**). See [Flight change](flight-change/).
 * SMS from a service case. See [Communication (Email & SMS)](service-cases/communication-email-and-sms.md).
 * Two-factor login codes. See [System Setup – Two-Factor Authentication (2F Auth)](setup/system-setup/system-setup-two-factor-authentication-2f-auth.md).
-* Warnings, for a [warning notification rule](warning-notification-rules.md) that sends SMS.
+* Warnings, for a [warning notification rule](email-setup/warning-notification-rules.md) that sends SMS.
 * The daily managers' statistics, to the **Manager Statistic phone** on **System Setup** › **General information**.
 
 The names in bold are the values of the **SMS type** filter. The other SMS show when no SMS type is selected.

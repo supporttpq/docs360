@@ -62,7 +62,7 @@ You can:
 * Apply filters to define the target audience.
 * Send a test message with **Test** before you activate the template. Save the template first, because the test sends the saved version. Enter a booking number of the selected brand.
 * See when a template was last updated.
-* See what Tourpaq sent in [Email/SMS Center Statistics](../../e-mail-sms-center-statistics.md).
+* See what Tourpaq sent in [Email/SMS Center Statistics](../e-mail-sms-center-statistics.md).
 
 {% hint style="danger" %}
 **Important**
