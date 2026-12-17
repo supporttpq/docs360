@@ -269,7 +269,7 @@ Adjust **Role**, **Brands**, or **Rights** if gaps appear.
 * **Brands** act as a visibility boundary for brand-scoped setup and data.
 * Missing brand access can block workflows that depend on brand configuration.
   * Example: offer texts, email templates, payment settings.
-  * Related pages: [Select text for Offers](../../offers/select-text-for-offers.md), [E-mail center](../../email-setup/e-mail-center.md).
+  * Related pages: [Select text for Offers](../../offers/select-text-for-offers.md), [Email Center](../../email-setup/e-mail-center.md).
 
 #### Blocking and deletion
 

@@ -422,7 +422,7 @@ The Edit Passenger functionality integrates with and relates to numerous other m
 * [**E-mails**](https://tourpaq.gitbook.io/staging-tourpaq-docs/booking/new-booking/e-mails) - Email communication history and passenger email delivery
 * [**SMS**](https://tourpaq.gitbook.io/staging-tourpaq-docs/booking/new-booking/sms) - SMS communication with passengers and phone number usage
 * [**Email Center**](https://tourpaq.gitbook.io/staging-tourpaq-docs/email-setup/e-mail-center) - Email template configuration and delivery management
-* [**Dynamic E-mail/SMS Center**](https://tourpaq.gitbook.io/staging-tourpaq-docs/email-setup/dynamic-e-mail-sms-center) - Advanced communication workflows
+* [**Dynamic Email/SMS Center**](https://tourpaq.gitbook.io/staging-tourpaq-docs/email-setup/dynamic-e-mail-sms-center) - Advanced communication workflows
 
 **Travel Documents:**
 

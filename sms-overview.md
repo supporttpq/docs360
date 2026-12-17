@@ -122,7 +122,7 @@ Without a provider, Tourpaq keeps every SMS in the queue and sends none.
 Tourpaq creates an SMS for:
 
 * SMS you send to bookings from **All Bookings** (**Booking SMS**), and to customers (**Customer SMS**).
-* Templates of the [Dynamic E-mail/SMS Center](email-setup/dynamic-e-mail-sms-center/) (**Dynamic SMS**).
+* Templates of the [Dynamic Email/SMS Center](email-setup/dynamic-e-mail-sms-center/) (**Dynamic SMS**).
 * [Guide App SMS](guest-app/guide-app/sms.md), and confirmations and automatic cancellations of extra orders (**Destination APP Sms**).
 * Offers and offer reminders (**Select Offer Sms**). See [Customer Offer SMS template](offers/customer-offer-sms-template.md).
 * Flight change reminders (**Flight Time Change**). See [Flight change](flight-change/).

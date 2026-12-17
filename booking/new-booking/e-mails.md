@@ -69,6 +69,6 @@ Each row in the E‑mails tab represents one e‑mail sent for the booking.
 * For delivery problems (for example, the customer did not receive the e‑mail):
   * Check the **Sent address**.
   * Verify that the customer’s address is correct in **Customer information**.
-  * Consult your e‑mail logs / E‑mail center or contact IT / system support.
+  * Consult your email logs / Email Center or contact IT / system support.
 
 <figure><img src="https://sonat.com/api/Document/Image/19670ef0-8b8a-4cda-8eb6-249681e07016/60a72aeb-a272-4428-a118-b6074b1b35b5/ef1bc44c-bc67-48ac-838b-ff608f3455b6.webp?width=1860" alt="View e-mail details showing recipient, sent time, and delivered message content" width="900"><figcaption><p>View e-mail content from the booking email log.</p></figcaption></figure>

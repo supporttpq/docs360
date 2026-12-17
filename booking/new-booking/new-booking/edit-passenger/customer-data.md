@@ -113,7 +113,7 @@ If documents were already generated/sent, you may need to regenerate or resend t
 * [E-mails](https://tourpaq.gitbook.io/staging-tourpaq-docs/booking/new-booking/e-mails) - Booking email history and management
 * [SMS](https://tourpaq.gitbook.io/staging-tourpaq-docs/booking/new-booking/sms) - Booking SMS history and management
 * [Email Center](https://tourpaq.gitbook.io/staging-tourpaq-docs/email-setup/e-mail-center) - Email template configuration
-* [Dynamic E-mail/SMS Center](https://tourpaq.gitbook.io/staging-tourpaq-docs/email-setup/dynamic-e-mail-sms-center) - Advanced communication workflows
+* [Dynamic Email/SMS Center](https://tourpaq.gitbook.io/staging-tourpaq-docs/email-setup/dynamic-e-mail-sms-center) - Advanced communication workflows
 
 **Booking Management:**
 

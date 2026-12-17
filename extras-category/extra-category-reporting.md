@@ -19,7 +19,7 @@ This functionality provides timely information about passenger extras. It suppor
 
 #### Configure Email Center
 
-In **Setup → E-mail Center**, configure the email sent by the service:
+In **Email Setup → Email Center**, configure the email sent by the service:
 
 1. Select the relevant brand in the brand selector.
 2. Select **Extra Category Reporting** in the **Email Type** dropdown.
