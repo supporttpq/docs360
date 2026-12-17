@@ -1,4 +1,4 @@
-# Setup for Dynamic E-mail/SMS Center
+# Setup for Dynamic Email/SMS Center
 
 ### Overview
 
@@ -13,7 +13,7 @@ This feature is designed to:
 
 ### Template setup
 
-<div data-with-frame="true"><figure><img src="../../.gitbook/assets/image (6) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt="New template setup screen for Dynamic E-mail/SMS Center."><figcaption><p>New Dynamic E-mail/SMS template setup.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../../.gitbook/assets/image (6) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt="New template setup screen for Dynamic Email/SMS Center."><figcaption><p>New Dynamic Email/SMS template setup.</p></figcaption></figure></div>
 
 ### Access
 

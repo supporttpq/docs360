@@ -80,7 +80,7 @@ For each email template, you can configure the following fields:
 * **Reply To** – The address that replies go to, if it differs from **From Email**.
 * **BCC** – Addresses that get a blind copy. Separate several addresses with a semicolon (;).
 * **Delay Minutes** – How long Tourpaq waits after the last change to a booking before it sends the email. Not every email type uses it.
-* **When to Send** – For payment reminders and welcome home emails only: the number of days before or after the due date or return day.
+* **When to Send** – The number of days before or after the due date or return day. It appears only for **Payment preminder**, **Payment reminder**, **Payment ReReminder**, **Welcome home**, and **Welcome Home Reminder**.
 * **Subject** – The subject line of the email.
 * **Body** – The message content. You can add placeholders like customer name or booking number.
 
@@ -107,7 +107,6 @@ The system can send many types of automated emails. Common examples, as named in
 * Full payment received
 * Welcome home / Welcome Home Reminder
 * Reporting Schedule Communication
-* Thank you for your LMS booking
 * Booking updated
 * Hotel release
 * Flight Changes Email

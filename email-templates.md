@@ -231,7 +231,7 @@ Sent by automated transport passenger reporting.
 
 **13. Thank you for your LMS booking**
 
-Not used. Tourpaq doesn't create this email for new bookings.
+Not used. Tourpaq doesn't create this email for new bookings. The type still appears in **Email Type**.
 
 **14. Booking updated**
 
@@ -433,7 +433,6 @@ Common examples:
 * Reservation canceled
 * Insurance information still missing
 * Full payment received
-* Thank you for your LMS booking
 * Booking updated
 * Flight Changes Email
 

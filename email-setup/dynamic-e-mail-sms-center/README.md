@@ -62,7 +62,7 @@ You can:
 * Apply filters to define the target audience.
 * Send a test message with **Test** before you activate the template. Save the template first, because the test sends the saved version. Enter a booking number of the selected brand.
 * See when a template was last updated.
-* See what Tourpaq sent in [E-mail/SMS Center Statistics](../../e-mail-sms-center-statistics.md).
+* See what Tourpaq sent in [Email/SMS Center Statistics](../../e-mail-sms-center-statistics.md).
 
 {% hint style="danger" %}
 **Important**
@@ -90,7 +90,7 @@ For an email, write the subject and the message body. For an SMS, write the mess
 {% step %}
 #### Choose who should receive it
 
-Under **When to send**, add at least one rule. Then set the filters on the other tabs for the bookings you want to reach. For all rules and filters, see [Setup for Dynamic E-mail/SMS Center](setup-for-dynamic-e-mail-sms-center.md).
+Under **When to send**, add at least one rule. Then set the filters on the other tabs for the bookings you want to reach. For all rules and filters, see [Setup for Dynamic Email/SMS Center](setup-for-dynamic-e-mail-sms-center.md).
 {% endstep %}
 
 {% step %}
