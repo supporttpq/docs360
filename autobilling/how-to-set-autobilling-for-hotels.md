@@ -186,23 +186,43 @@ To regenerate an invoice, go to **Finance → Invoices**, click the clock icon n
 
 **Deposit invoices**
 
-This section applies only to hotel deposit invoices (type **Deposit**). They are created from the deposits on the **Deposit** tab of the hotel, for creditors that have a schedule. The service creates the invoice when the **Deposit Date** is today or in the past. The invoice number then appears in the **Invoice No** column of the deposit. Deleting a deposit also deletes its deposit invoice.
+This section applies only to hotel deposit invoices (type **Deposit**). They are created from the deposits on the **Deposit** tab of the hotel. The service creates a deposit invoice when all of these are true:
+
+* **Automatic Billing** is switched on for the hotel.
+* The creditor of the hotel has **Automatic** switched on (on the **General** tab) and at least one schedule of any type. The schedule can be on any of the tabs **Schedules Hotel**, **Schedules Hotel Before Arrival**, **Schedules Extra**, **Schedules Supplements**, or **Schedules Handling** under **Users → Creditors**. The day and type of the schedule make no difference.
+* The **Deposit Date** is today or in the past.
+* The deposit has no invoice number yet.
+
+The invoice number then appears in the **Invoice No** column of the deposit, and Tourpaq sends the invoice email. If no invoice is created, no email is sent. Deleting a deposit also deletes its deposit invoice.
 
 {% hint style="warning" %}
 **Schedule in the past** does not create deposit invoices. If a deposit invoice is deleted, running **Schedule in the past** does not bring it back.
 {% endhint %}
 
-| Situation                                                                           | What to do                                                                                                                                           |
-| ----------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| The deposit invoice exists, but it is wrong or the email failed                     | Regenerate it in **Finance → Invoices**.                                                                                                             |
-| The deposit has no invoice number, and the **Deposit Date** is in the future        | Nothing. The invoice is created on the **Deposit Date**.                                                                                             |
-| The deposit has no invoice number, and the **Deposit Date** is today or in the past | Check that the creditor has a schedule under **Users → Creditors → Schedules Hotel**. Then delete the deposit and add it again with **New deposit**. |
+| Situation                                                                           | What to do                                                                                                                                                       |
+| ----------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| The deposit invoice exists, but it is wrong or the email failed                     | Regenerate it in **Finance → Invoices**.                                                                                                                         |
+| The deposit has no invoice number, and the **Deposit Date** is in the future        | Nothing. The invoice is created on the **Deposit Date**.                                                                                                         |
+| The deposit has no invoice number, and the **Deposit Date** is today or in the past | Check the conditions above. If the creditor has no schedule, add one under **Users → Creditors**. Then delete the deposit and add it again with **New deposit**. |
 
 {% hint style="warning" %}
 Delete only a deposit that has no invoice number. Deleting a deposit that has an invoice number also deletes that invoice.
 {% endhint %}
 
 <figure><img src="../.gitbook/assets/deposit-tab-annotated.png" alt="The hotel Deposit tab with five numbered callouts. 1: the Deposit Date column; the deposit invoice is created when this date is today or in the past. 2: the Invoice No column; a deposit invoice exists for these deposits, and the number opens it. 3: rows without an invoice number; the Deposit Date is in the future or the creditor has no schedule. 4: the delete icon; it also deletes the deposit invoice. 5: the Invoices table with the deposit invoices of the hotel."><figcaption><p>The hotel Deposit tab: what each part of a deposit row and the Invoices table shows.</p></figcaption></figure>
+
+**Creditors that should only get deposit invoices**
+
+Some hotels should get deposit invoices from Autobilling but no regular hotel invoices. Set them up like this:
+
+1. Open **Users → Creditors**, select the creditor, and on the **Schedules Hotel** tab add a Hotel schedule. Any day works.
+2. Open the hotel. In the **Automatic billing** panel on **Basic setup**, switch on **Automatic Billing** and **Send only deposit invoices**.
+
+The schedule makes Autobilling pick up the deposits of the creditor. **Send only deposit invoices** makes the regular hotel invoice run skip the hotel.
+
+{% hint style="info" %}
+Don't use a **Schedules Extra**, **Schedules Supplements**, or **Schedules Handling** schedule for this. They have no **Send only deposit invoices** option, so they may create other invoices for the creditor.
+{% endhint %}
 
 #### Finalizing settings
 
@@ -242,13 +262,17 @@ After all configurations are made, click **Save** to apply the changes.
 
 ### Troubleshooting
 
-| Issue                     | Cause                      | Solution                 |
-| ------------------------- | -------------------------- | ------------------------ |
-| No invoice generated      | Automatic Billing disabled | Enable checkbox          |
-| Invoice missing bookings  | Schedule not triggered yet | Check schedule timing    |
-| Incorrect amounts         | Room cost misconfigured    | Verify hotel cost setup  |
-| Invoice not sent          | Email setup missing        | Configure Email Center   |
-| Missing extras in invoice | Separate schedule enabled  | Check “Add Own Schedule” |
+| Issue                                                        | Cause                                                                                | Solution                                                                                                                                                              |
+| ------------------------------------------------------------ | ------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| No invoice generated                                         | Automatic Billing disabled                                                           | Enable checkbox                                                                                                                                                       |
+| Invoice missing bookings                                     | Schedule not triggered yet                                                           | Check schedule timing                                                                                                                                                 |
+| Incorrect amounts                                            | Room cost misconfigured                                                              | Verify hotel cost setup                                                                                                                                               |
+| Invoice not sent                                             | Email setup missing                                                                  | Configure Email Center                                                                                                                                                |
+| Missing extras in invoice                                    | Separate schedule enabled                                                            | Check “Add Own Schedule”                                                                                                                                              |
+| No deposit invoice, although the **Deposit Date** has passed | The creditor has no schedule of any type                                             | Add a Hotel schedule under **Users → Creditors → Schedules Hotel**. Then delete the deposit (only if it has no invoice number) and add it again with **New deposit**. |
+| No deposit invoice                                           | **Automatic Billing** is off for the hotel, or **Automatic** is off for the creditor | Switch on **Automatic Billing** on the hotel, or **Automatic** on the **General** tab of the creditor.                                                                |
+| No deposit invoice email                                     | No invoice was created, so there is nothing to send                                  | Fix the missing invoice first (see the rows above). If the invoice exists but no email was sent, check the Email Center setup.                                        |
+| Unwanted hotel invoices after adding a schedule              | **Send only deposit invoices** is off for the hotel                                  | Switch on **Send only deposit invoices** on the hotel.                                                                                                                |
 
 ### Related Pages
 
