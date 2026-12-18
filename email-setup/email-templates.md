@@ -483,7 +483,7 @@ To work correctly, you need:
 
 <details>
 
-<summary>47–64: Reporting, gift cards, deprecated templates, and flight change variants</summary>
+<summary>47–65: Reporting, gift cards, deprecated templates, and flight change variants</summary>
 
 **47. Seats vs Beds Reporting**
 
@@ -545,6 +545,10 @@ Different flight change templates can be used based on the type of change:
 * Tiny earlier / tiny later
 
 These are sent when a flight changes. An e-ticket can be attached.
+
+**65. Flight Changes SMS**
+
+Sent as the last reminder of a flight change, as an SMS to the phone number of the booking. If the booking has no phone number or the brand has no template of this type, Tourpaq sends no SMS. For the flight change steps, see [Flight Change - Email Template](../flight-change/flight-change-email-template.md).
 
 </details>
 

@@ -55,7 +55,7 @@ The image is placed in the email body.
 
 <div data-with-frame="true"><figure><img src="../../.gitbook/assets/up-confirm-ok-v2.png" alt="Confirm image insertion with the OK button."><figcaption><p>Confirm the image insertion.</p></figcaption></figure></div>
 
-<div data-with-frame="true"><figure><img src="../../.gitbook/assets/image (387).png" alt="Image inserted in the email body."><figcaption><p>Image inserted in an email.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../../.gitbook/assets/dynamic-upload-image-inserted.png" alt="Email body with a sentence about the destination and an inserted photo of a vineyard village."><figcaption><p>Image inserted in an email.</p></figcaption></figure></div>
 {% endstep %}
 
 {% step %}

@@ -85,7 +85,7 @@ The second dropdown contains the timeframe options:
 * Before
 * After
 
-In the third field, enter the number of days. The email/SMS is sent as soon as all requirements are met.
+In the third field, enter the number of days. Tourpaq sends the message on the day the rule matches. For example, with **Departure date**, **Before**, and 24 days, it sends the message to bookings that depart in exactly 24 days. The booking must also match the filters of the template.
 
 The timeframe dropdown shows only for **Booking date**, **Departure date**, and **Return home date**. **Last minute** has only the number of days.
 
@@ -240,7 +240,7 @@ Use **Resource Filters** to send clickable product links to guests. Guests can a
 
 When you use **Resource Filters**, the **Variable** list of the email editor gets one variable per selected category: `[AUTOBOOK - <category name>]`.
 
-<div data-with-frame="true"><figure><img src="../../.gitbook/assets/setup-autobook-variable-v2.png" alt="Variable for inserting product links into the email body."><figcaption><p>Variable for inserting product links.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../../.gitbook/assets/dynamic-setup-autobook-variable.png" alt="Variable list of the email editor with the AUTOBOOK entry for the selected category, and the inserted variable in the email body."><figcaption><p>Variable for inserting product links.</p></figcaption></figure></div>
 
 You can attach this variable to a button, text, or image. When the guest clicks it, they are taken to the Customer Center. They see a message that the product is added. They must save the booking to confirm it. The variable works only in the email body. Tourpaq does not replace it in the subject or in an SMS.
 

@@ -158,7 +158,7 @@ Set:
 
 * Open the template. **Test** uses the saved version of the template, so save your changes before you click **Test**.
 * In **Email**, enter your own email address (or a dedicated test mailbox) as the recipient. Don't use an address at a placeholder domain such as `example.com`: Tourpaq doesn't deliver emails to those addresses.
-* In **Test booking**, enter the number of a booking of the brand. The test fills in the placeholders from this booking.
+* In **Test booking**, enter the number of a booking of the brand. The test fills in the placeholders from this booking, so the email shows that booking's customer data. Use a test booking if you have one.
 * Click **Test**, and then check your inbox.
 * Verify that:
   * The sender, subject, and content look correct.
