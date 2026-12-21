@@ -20,20 +20,20 @@ This helps you validate bookings before you finalize them.
 
 ### How It Works
 
-* Tourpaq uses the [**Dynamic E-mail/SMS Center**](email-setup/dynamic-e-mail-sms-center/) and a dedicated confirmation template.
+* Tourpaq uses the [**Dynamic Email/SMS Center**](email-setup/dynamic-e-mail-sms-center/) and a dedicated confirmation template.
 * When a booking requires supplier confirmation, a **Send hotel Confirm.** button appears on the booking.
 * Clicking it sends the confirmation email to the supplier.
 
 ### Notes
 
-* You must configure a confirmation template in the [Dynamic E-mail/SMS Center](email-setup/dynamic-e-mail-sms-center/).
+* You must configure a confirmation template in the [Dynamic Email/SMS Center](email-setup/dynamic-e-mail-sms-center/).
 * Only bookings with a hotel or transfer that meets the requirements below show **Send hotel Confirm.**, and only when the **Hotel and Transfer Confirmation** setting is selected for the company.
 
 <figure><img src=".gitbook/assets/image (13) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Set up confirmation email templates
 
-You can set up confirmation templates in the [Dynamic E-mail/SMS Center](email-setup/dynamic-e-mail-sms-center/).
+You can set up confirmation templates in the [Dynamic Email/SMS Center](email-setup/dynamic-e-mail-sms-center/).
 
 Use one of the confirmation template types:
 

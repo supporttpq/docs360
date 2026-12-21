@@ -189,7 +189,7 @@ The consent is the customer's **Newsletter** setting for the brand, or else the 
 When a call for a booking fails, Tourpaq:
 
 * marks the booking to be sent again and counts the attempt. The next runs pick it up until it has failed five times. A later change to the booking sends it again.
-* logs a warning of the type **Unable to Send Booking to HubSport** for the brand, with the booking IDs (not the booking numbers) and HubSpot's error messages. Use [warning notification rules](../../../warning-notification-rules.md) to get it by email.
+* logs a warning of the type **Unable to Send Booking to HubSport** for the brand, with the booking IDs (not the booking numbers) and HubSpot's error messages. Use [warning notification rules](../../../email-setup/warning-notification-rules.md) to get it by email.
 
 When a booking is sent, Tourpaq clears the mark and resets the count.
 

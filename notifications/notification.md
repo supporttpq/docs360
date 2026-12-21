@@ -191,10 +191,10 @@ This saves time and reduces duplicate work between agents.
 
 ### Related pages
 
-* [Warning Notification Rules](../warning-notification-rules.md) — choose who receives which system warnings, by email or SMS
+* [Warning Notification Rules](../email-setup/warning-notification-rules.md) — choose who receives which system warnings, by email or SMS
 * [Stop Sales](../stop-sales.md) — manage Stop Sales rules linked to Stop Sales notifications
 * [All Bookings](../booking/all-bookings/) — find and open bookings referenced in notifications
 * [Service Cases](../service-cases/) — manage customer service issues that may also generate notifications
 * [Customer Information (Errata)](../customer-information-errata/) — notifications related to customer errata based on booking and stay periods
-* [Email Templates](../email-templates.md) — manage automated email content triggered by booking events
+* [Email Templates](../email-setup/email-templates.md) — manage automated email content triggered by booking events
 * [Extras](../extras-setup/extras-general-page/extras.md) — the **Display allotment** setting that lists an Extra under Extras With Allotments

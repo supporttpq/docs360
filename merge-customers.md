@@ -24,6 +24,8 @@ At the top of the page, duplicates are automatically grouped based on three crit
 Users can switch between categories using the tabs above the list.\
 The number of remaining groups is shown next to each tab (e.g. _34 remaining_).
 
+Select a brand before you merge. Tourpaq doesn't merge customers between brands.
+
 Each group contains potential duplicates that you can review and merge into a single main customer profile.
 
 ***
@@ -49,22 +51,23 @@ Each row represents a customer record within a detected duplicate group.
 
 #### **Columns**
 
-<figure><img src=".gitbook/assets/image (553).png" alt="Duplicate customer group table with main selection and subgroup checkboxes"><figcaption><p>Duplicate customer group table: choose the main profile and select which duplicates to merge.</p></figcaption></figure>
+<figure><img src=".gitbook/assets/merge-customers-page.png" alt="Merge Customers page on the ZIP and Address tab. A group of two customers is shown with the Main checkbox ticked and the Merge, Accept, and Delete buttons above the group."><figcaption><p>Merge Customers page: tick Main on the customer to keep. The Merge, Accept, and Delete buttons appear above the group.</p></figcaption></figure>
 
-| Column           | Description                                                                                                                             |
-| ---------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| **Main**         | Radio button indicating which customer will be kept as the “main” profile when merging. Only one main record can be selected per group. |
-| **Subgroup**     | Checkbox to include customers in the merge operation. All selected records will be merged into the chosen Main customer.                |
-| **Cust ID**      | Unique customer ID in Tourpaq.                                                                                                          |
-| **Booking No**   | Shows if the customer is attached to existing bookings (important when deciding what to merge).                                         |
-| **Name**         | Registered customer name.                                                                                                               |
-| **Email**        | Customer email address used for grouping and verification.                                                                              |
-| **Day Phone**    | Primary phone number.                                                                                                                   |
-| **Gained Bonus** | Shows accumulated bonus points associated with the customer profile.                                                                    |
-| **P. Code**      | Postal code.                                                                                                                            |
-| **Place**        | City or locality.                                                                                                                       |
-| **Address**      | Full address.                                                                                                                           |
-| **News**         | Indicates if the customer is subscribed to newsletters (`✓`) or not (`×`).                                                              |
+| Column              | Description                                                                                                                    |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| **Main**            | Checkbox indicating which customer is kept as the “main” profile when merging. Only one main record can be selected per group. |
+| **Subgroup**        | Checkbox to include customers in the merge operation. All selected records will be merged into the chosen Main customer.       |
+| **Cust ID**         | Unique customer ID in Tourpaq.                                                                                                 |
+| **Booking No**      | Shows if the customer is attached to existing bookings (important when deciding what to merge).                                |
+| **Bkgs. in future** | Shows a `✓` if the customer has a booking in the future, and a `×` if not.                                                     |
+| **Name**            | Registered customer name.                                                                                                      |
+| **Email**           | Customer email address used for grouping and verification.                                                                     |
+| **Day Phone**       | Primary phone number.                                                                                                          |
+| **Gained Bonus**    | Shows accumulated bonus points associated with the customer profile.                                                           |
+| **P. Code**         | Postal code.                                                                                                                   |
+| **Place**           | City or locality.                                                                                                              |
+| **Address**         | Full address.                                                                                                                  |
+| **News**            | Indicates if the customer is subscribed to newsletters (`✓`) or not (`×`).                                                     |
 
 The table helps you compare duplicates before merging (email, phone, spelling, address, newsletter status, and bonus points).
 
@@ -88,6 +91,10 @@ They will be hidden from future duplicate detection.
 
 Merges all selected subgroup customers into the main customer selected in each group.
 
+#### **Merge, Accept, and Delete (one group)**
+
+When you tick **Main** or **Subgroup** in a group, the **Merge**, **Accept**, and **Delete** buttons appear above that group. They work like the buttons above, but only for that group.
+
 ***
 
 ### Merge workflow
@@ -98,7 +105,7 @@ The system pre-groups customers using email, phone, or address similarities.
 
 #### **2. Select a Main customer**
 
-Click the radio button under **Main** on the row you want to keep.
+Tick the checkbox under **Main** on the row you want to keep.
 
 #### **3. Select customers to merge**
 
@@ -119,11 +126,23 @@ Choose whether to:
 When merging:
 
 * All customer information (email, address, phone, newsletter preferences) is consolidated under the **main** customer.
-* All bookings linked to subgroup customers are automatically reassigned to the **main** customer.
 * Bonus points from subgroups are combined and added to the main profile.
-* Subgroup customer profiles are removed after merging.
+* Bookings of the other customers move to the **main** customer in these cases:
+  * Merges in the **ZIP code + address** tab.
+  * Merges in the **Email address** and **Phone number** tabs, if your company has the **Merge customers without deletion** setting.
+* Without that setting, a merge in the **Email address** or **Phone number** tab deletes the other customers. Their bookings don't move and don't count for the main customer.
+* When bookings move, Tourpaq keeps the other customers as linked profiles. Open the **Merged Info** panel on the main customer to see them.
 
 This ensures a unified, clean customer database.
+
+#### Special Guest after a merge
+
+A customer is a Special Guest when they have more than one booking with the status **OK**. After a merge that moves bookings, Tourpaq counts the **OK** bookings of the main customer and of the merged customers together:
+
+* If the total is more than one, the main customer becomes a Special Guest.
+* The merged customers are not Special Guests.
+
+Canceled bookings and bookings with the status **Error** don't count. If an **Error** booking later becomes **OK**, Tourpaq counts it from then on. For the full rule, see [Special Guest on the customer page](customer/customers/customer-details.md).
 
 ***
 
@@ -144,14 +163,12 @@ The **Merge customers** page helps administrators:
 * Instead of deleting duplicates, this method **links** all customers in the group.
 * A **parent customer** must be selected.
   * All **bonuses and rewards** are redirected to the parent.
-  * Linked duplicates still retain **their bookings**.
+  * The **bookings** of the linked duplicates move to the parent.
 * On the **parent customer page**, you can:
   * View links to the linked duplicates.
 * On each linked duplicate customer page, a link to the parent is also available.
 
 📌 **Important:** If any customers in the group have **future bookings**, one of them must become the **parent** during the merge.
-
-<figure><img src=".gitbook/assets/69d3b6e8-726a-421c-ba1c-b4ca7124becd.webp" alt="ZIP code and address grouping with parent customer selection"><figcaption><p>ZIP code + address grouping: select a parent customer to link household profiles.</p></figcaption></figure>
 
 ### Performance Tips
 

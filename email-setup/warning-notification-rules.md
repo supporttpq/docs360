@@ -34,9 +34,9 @@ Create contacts that can receive warning emails or SMS messages.
 
 In the list, click the **Test notification** icon next to a contact to send a test email to the contact's email address. The test doesn't send an SMS.
 
-<div data-with-frame="true"><figure><img src=".gitbook/assets/warning-contacts-list.png" alt="Warning Contacts list with name, phone number, and email address columns."><figcaption><p>Warning contacts list.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/warning-contacts-list.png" alt="Warning Contacts list with name, phone number, and email address columns."><figcaption><p>Warning contacts list.</p></figcaption></figure></div>
 
-<div data-with-frame="true"><figure><img src=".gitbook/assets/image (79).png" alt="Add or edit a warning contact."><figcaption><p>Add or edit a warning contact.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/image (79).png" alt="Add or edit a warning contact."><figcaption><p>Add or edit a warning contact.</p></figcaption></figure></div>
 
 #### Warning Send From Email
 
@@ -44,7 +44,7 @@ Set which sender email address is shown on warning emails.
 
 Tourpaq uses this address for the **Services watcher - Warning** and **No Running Gds Flights Service** warnings. Other warning emails show the brand's contact email as the sender.
 
-<div data-with-frame="true"><figure><img src=".gitbook/assets/warning-send-from-email.png" alt="Warning Send From Email tab with the Email field and the Save button."><figcaption><p>Set the sender email address.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/warning-send-from-email.png" alt="Warning Send From Email tab with the Email field and the Save button."><figcaption><p>Set the sender email address.</p></figcaption></figure></div>
 
 #### Warning notification rules
 
@@ -54,9 +54,9 @@ For each rule, choose the **Warning Type** and the **Preferred Provider**: **Ema
 
 Tourpaq sends an identical warning (same type and text) at most once a day.
 
-<div data-with-frame="true"><figure><img src=".gitbook/assets/warning-rules-list.png" alt="Warning notification rules grouped per contact, with warning type and preferred provider."><figcaption><p>Rules list.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/warning-rules-list.png" alt="Warning notification rules grouped per contact, with warning type and preferred provider."><figcaption><p>Rules list.</p></figcaption></figure></div>
 
-<div data-with-frame="true"><figure><img src=".gitbook/assets/image (82).png" alt="Edit a warning rule."><figcaption><p>Edit a rule.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/image (82).png" alt="Edit a warning rule."><figcaption><p>Edit a rule.</p></figcaption></figure></div>
 
 ### Types of warnings
 

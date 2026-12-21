@@ -33,7 +33,7 @@ This is the main tab. You use it for most links.
 
 This tab defines how the link should open when clicked.
 
-* Options may include:
+* The **Target** list has these options:
   * **\<not set>** (default behavior)
   * **\<frame>** – Opens link in a named frame. Enter the name in **Target Frame Name**.
   * **\<popup window>** – Opens link in a popup window. Enter the name in **Popup Window Name** and choose the window features under **Popup Window Features**.

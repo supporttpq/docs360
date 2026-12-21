@@ -1,4 +1,4 @@
-# E-mail/SMS Center Statistics
+# Email/SMS Center Statistics
 
 ### Overview
 
@@ -20,7 +20,7 @@ Use this page to:
 * See message status, like sent, failed, confirmed, and queued.
 * Compare results across templates and categories.
 
-<div data-with-frame="true"><figure><img src=".gitbook/assets/statistics-overview.png" alt="Email/SMS Center Statistics with the date period, filters, totals, and the Overall Statistics chart."><figcaption><p>Overview of message activity for the selected period.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/statistics-overview.png" alt="Email/SMS Center Statistics with the date period, filters, totals, and the Overall Statistics chart."><figcaption><p>Overview of message activity for the selected period.</p></figcaption></figure></div>
 
 ### Statistics
 
@@ -36,7 +36,7 @@ The page also shows percentages for the selected period.
 
 These percentages cover **Emails Opened** and **Emails Confirmed**, and **SMS Sent** and **SMS Queued**.
 
-<div data-with-frame="true"><figure><img src=".gitbook/assets/statistics-percentages.png" alt="Summary panels with totals and percentages for emails and SMS messages."><figcaption><p>Percentages for opened and confirmed emails, and sent and queued SMS messages.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/statistics-percentages.png" alt="Summary panels with totals and percentages for emails and SMS messages."><figcaption><p>Percentages for opened and confirmed emails, and sent and queued SMS messages.</p></figcaption></figure></div>
 
 ### Date range
 
@@ -66,5 +66,5 @@ To save the statistics for the selected filters as a PDF file, or to send them b
 
 ### Related pages
 
-* [Dynamic E-mail/SMS Center](email-setup/dynamic-e-mail-sms-center/)
-* [E-mail center](email-setup/e-mail-center.md)
+* [Dynamic Email/SMS Center](dynamic-e-mail-sms-center/)
+* [Email Center](e-mail-center.md)

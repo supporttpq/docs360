@@ -1,4 +1,4 @@
-# E-mail center
+# Email Center
 
 ### Overview
 
@@ -18,6 +18,8 @@ Use the Email Center to:
 ### Access
 
 Open **Email Setup** → **Email Center** in the back office.
+
+The brand needs SMTP settings. Without them, Tourpaq sends no email for the brand. See [How to set SMTP Settings](../brands/how-to-set-smtp-settings.md).
 
 ### Table structure
 
@@ -56,13 +58,15 @@ If you activate **Thank you for booking** on 10 June, bookings made from 3 June 
 
 #### Row actions
 
+{% hint style="warning" %}
+Delete carefully: without a template, Tourpaq doesn't send that type of email for the brand.
+{% endhint %}
+
 Each row includes these action controls:
 
 * Click the email type in a row to open and edit the template.
 * **Delete (trash icon)**\
   Removes the template after you confirm with **Delete**.
-
-Delete carefully: without a template, Tourpaq doesn't send that type of email for the brand.
 
 ### Template fields
 
@@ -75,10 +79,12 @@ For each email template, you can configure the following fields:
 * **Hidden** – Hides the template from the list unless **Show Hidden** is selected.
 * **Reply To** – The address that replies go to, if it differs from **From Email**.
 * **BCC** – Addresses that get a blind copy. Separate several addresses with a semicolon (;).
-* **Delay Minutes** – How long Tourpaq waits after the last change to a booking before it sends the email. Not every email type uses it.
-* **When to Send** – For payment reminders and welcome home emails only: the number of days before or after the due date or return day.
+* **Delay Minutes** – How long Tourpaq waits after the last change to a booking before it sends the email. Not every email type uses it. For example, **Deposit received**, **Product Reservation Email**, and **CarRegistration** ignore it.
+* **When to Send** – The number of days before or after the due date or return day. It appears only for **Payment preminder**, **Payment reminder**, **Payment ReReminder**, **Welcome home**, and **Welcome Home Reminder**.
 * **Subject** – The subject line of the email.
 * **Body** – The message content. You can add placeholders like customer name or booking number.
+
+You must fill in **Email Type**, **From Email**, **From Name**, **Subject**, and **Body**. **From Email** must be a valid email address. Where **When to Send** appears, you must fill in both of its fields.
 
 {% hint style="info" %}
 Placeholders are short codes the system replaces automatically.
@@ -90,41 +96,20 @@ To add one, use **Insert Variable** next to **Subject**, or the **Variable** lis
 
 ### Types of automatic emails
 
-The system can send many types of automated emails. Common examples, as named in **Email Type**, include:
+The system can send many types of automated emails. Common examples, as named in **Email Type**:
 
 * Thank you for booking
 * Reservation canceled
 * Payment preminder
 * Payment reminder
-* Booking canceled in 48 hours
 * Deposit received
-* Insurance information missing / Insurance information still missing
-* Second payment received
-* Full payment received
-* Welcome home / Welcome Home Reminder
-* Reporting Schedule Communication
-* Thank you for your LMS booking
-* Booking updated
-* Hotel release
+* Welcome home
 * Flight Changes Email
-* Seat Email Reminder
-* Financial Export Email
-* Questionnaire After Deposit Paid
-* Wait list booking
-* Vouchers Generated
-* Attributes are missing
-* Creditor Invoice
-* Special offer Rejected
-* Hotel Reporting / Extras Reporting / Supplier Extras Reporting
-* Documents Uploaded
-* Email sent from view all bookings / Email sent from Customer Export
-* Request more rooms
-* Early booking rooming list
-* Quotation list
-* Stop sales introduction
-* Extras Category Reporting
-* **Pending payment notification** – Sent when the payment provider (DIBS) needs more time.
-* **Captured money but no allotment** – Sent when payment succeeds, but availability is gone. A refund often follows.
+* Hotel Reporting
+
+The list in **Email Type** depends on the features of your company. For example, **Vouchers Generated**, **Individual Payment Email**, and the flight change types appear only when your company has the matching feature.
+
+For the full list of types and the conditions of each, see [Email Templates](email-templates.md).
 
 ### Step-by-step: configure an email template
 
@@ -149,7 +134,7 @@ Either:
 
 Set:
 
-* **From Email** – Use a valid address that belongs to your domain.
+* **From Email** – Enter a valid email address.
 * **From Name** – Use a clear name that customers will recognize as your company or brand.
 {% endstep %}
 
@@ -172,8 +157,8 @@ Set:
 #### Test the template
 
 * Open the template. **Test** uses the saved version of the template, so save your changes before you click **Test**.
-* In **Email**, enter your own email address (or a dedicated test mailbox) as the recipient.
-* In **Test booking**, enter the number of a booking of the brand. The test fills in the placeholders from this booking.
+* In **Email**, enter your own email address (or a dedicated test mailbox) as the recipient. Don't use an address at a placeholder domain such as `example.com`: Tourpaq doesn't deliver emails to those addresses.
+* In **Test booking**, enter the number of a booking of the brand. The test fills in the placeholders from this booking, so the email shows that booking's customer data. Use a test booking if you have one.
 * Click **Test**, and then check your inbox.
 * Verify that:
   * The sender, subject, and content look correct.
@@ -183,6 +168,15 @@ Set:
 * The system then uses it automatically.
 {% endstep %}
 {% endstepper %}
+
+### If an email isn't sent
+
+Check these points in order:
+
+* The template is **Active**.
+* The brand has [SMTP settings](../brands/how-to-set-smtp-settings.md).
+* The booking is inside the look-back window of the email type. For example, **Thank you for booking** covers bookings made in the last 7 days.
+* The time in **Delay Minutes** has passed since the last change to the booking.
 
 ### Best practices
 

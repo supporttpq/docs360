@@ -1,4 +1,4 @@
-# Setup for Dynamic E-mail/SMS Center
+# Setup for Dynamic Email/SMS Center
 
 ### Overview
 
@@ -13,7 +13,7 @@ This feature is designed to:
 
 ### Template setup
 
-<div data-with-frame="true"><figure><img src="../../.gitbook/assets/image (6) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt="New template setup screen for Dynamic E-mail/SMS Center."><figcaption><p>New Dynamic E-mail/SMS template setup.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../../.gitbook/assets/image (6) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt="New template setup screen for Dynamic Email/SMS Center."><figcaption><p>New Dynamic Email/SMS template setup.</p></figcaption></figure></div>
 
 ### Access
 
@@ -35,6 +35,8 @@ Before you edit anything, select the correct brand in the brand list in the page
 
 The settings below apply to **Dynamic Email / SMS** templates. A **Confirmation Hotel** or **Confirmation Transfer** template has only the name, sender (**From Name**, **From Email**, **Reply To**, and **BCC**), **Active**, **Hidden**, subject, and body fields. You can create one of each per brand.
 
+You must fill in **Template Name**, **Email Type**, **Template Type**, and the subject. For an email, you must also fill in **From Name**, **From Email**, and the body. **From Email** must be a valid email address.
+
 #### Basic template settings
 
 * **Template Name**: a clear name you can recognize later.
@@ -43,7 +45,7 @@ The settings below apply to **Dynamic Email / SMS** templates. A **Confirmation 
 * **Active**: allows the template to be used for sending.
 * **Hidden**: hides the template from the list on the **Dynamic Email/SMS Center** page. Select **Show Hidden** there to see it.
 * **Hour to send**: the earliest time of day Tourpaq sends the message. If you leave it blank, Tourpaq sends it as soon as a booking matches.
-* **Product Resourser With And:** when checked, the system finds all bookings with all resources purchased / not purchased
+* **Product Resourser With And**: changes how several selected items are combined. See **Product Resourser** below.
 
 #### Email-only settings
 
@@ -67,7 +69,7 @@ The settings below apply to **Dynamic Email / SMS** templates. A **Confirmation 
 
 <div data-with-frame="true"><figure><img src="../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1)  (83).png" alt="Sending options and rule builder for a dynamic template."><figcaption><p>Sending options and rule builder.</p></figcaption></figure></div>
 
-Use these fields to decide **when** the message should be sent.
+Use these fields to decide **when** the message should be sent. A **Dynamic Email / SMS** template needs at least one sending rule.
 
 The first dropdown contains the primary sending options for the template:
 
@@ -83,7 +85,7 @@ The second dropdown contains the timeframe options:
 * Before
 * After
 
-In the third field, enter the number of days. The email/SMS is sent as soon as all requirements are met.
+In the third field, enter the number of days. Tourpaq sends the message on the day the rule matches. For example, with **Departure date**, **Before**, and 24 days, it sends the message to bookings that depart in exactly 24 days. The booking must also match the filters of the template.
 
 The timeframe dropdown shows only for **Booking date**, **Departure date**, and **Return home date**. **Last minute** has only the number of days.
 
@@ -144,7 +146,7 @@ If you select multiple items in **Customers who have not bought**, a booking is 
 
 For example, the system sends the email as follows:
 
-![Example of bought and not bought filter logic](https://docs.tourpaq.com/assets/images/email_center_bought_or_not-2d059498dd98bfbfdb95f18ad94222f1.png)
+<div data-with-frame="true"><figure><img src="../../.gitbook/assets/dynamic-setup-product-resourser-with-and.png" alt="Table of four example bookings that bought Pension, Baggage, both, or neither. For Customers who have bought, the default setting sends the email to bookings 1, 2, and 3, and With And sends it to booking 1 only. For Customers who have not bought, the default setting sends it to booking 4 only, and With And sends it to bookings 2, 3, and 4."><figcaption><p>Which bookings get the email, with and without Product Resourser With And.</p></figcaption></figure></div>
 
 Note: `1` means the email is sent. `0` means it is not sent.
 
@@ -152,15 +154,15 @@ Note: `1` means the email is sent. `0` means it is not sent.
 
 <div data-with-frame="true"><figure><img src="../../.gitbook/assets/image (6) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt="Message editor for a dynamic email template."><figcaption><p>Dynamic template message editor.</p></figcaption></figure></div>
 
-The message editor works like the regular **Email Center**.
+The message editor works like the regular **Email Center**. To add an image, see [Dynamic Email - Upload Image](dynamic-email-upload-image.md).
 
-The email body can include the name of the Transport Supplier.
+The email body can include the name of the Transport Supplier. To add it, select **TransportSupplierName** in the **Variable** list of the editor.
 
 Support is available for Real Transport. The Transport Supplier name inserted into the email is taken from the outbound transport.
 
 #### Add a link to the Customer Center
 
-Write the link text (for example, “Open your booking”). Select it. Then click the **Link** button in the editor toolbar.
+Write the link text (for example, “Open your booking”). Select it. Then click the **Link** button in the editor toolbar. For all options of the link window, see [Dynamic Email - Link Dialog](dynamic-email-link-dialog.md).
 
 <div data-with-frame="true"><figure><img src="../../.gitbook/assets/image (7) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt="Add link button in the message editor."><figcaption><p>Add link button in the message editor.</p></figcaption></figure></div>
 
@@ -238,7 +240,7 @@ Use **Resource Filters** to send clickable product links to guests. Guests can a
 
 When you use **Resource Filters**, the **Variable** list of the email editor gets one variable per selected category: `[AUTOBOOK - <category name>]`.
 
-<div data-with-frame="true"><figure><img src="../../.gitbook/assets/setup-autobook-variable-v2.png" alt="Variable for inserting product links into the email body."><figcaption><p>Variable for inserting product links.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../../.gitbook/assets/dynamic-setup-autobook-variable.png" alt="Variable list of the email editor with the AUTOBOOK entry for the selected category, and the inserted variable in the email body."><figcaption><p>Variable for inserting product links.</p></figcaption></figure></div>
 
 You can attach this variable to a button, text, or image. When the guest clicks it, they are taken to the Customer Center. They see a message that the product is added. They must save the booking to confirm it. The variable works only in the email body. Tourpaq does not replace it in the subject or in an SMS.
 

@@ -137,7 +137,7 @@ The HubSpot service runs every hour. Tourpaq Support can set another interval fo
 
 When HubSpot rejects a booking, Tourpaq tries again on the next runs, up to five times. After that, Tourpaq sends the booking again the next time it changes.
 
-Each failed run logs a warning of the type **Unable to Send Booking to HubSport**, with the bookings and HubSpot's error message. To get it by email, add a [warning notification rule](../../../warning-notification-rules.md) for that warning type.
+Each failed run logs a warning of the type **Unable to Send Booking to HubSport**, with the bookings and HubSpot's error message. To get it by email, add a [warning notification rule](../../../email-setup/warning-notification-rules.md) for that warning type.
 
 The most common cause is a customer email address that HubSpot doesn't accept, for example one ending in `.con` instead of `.com`. Correct the address, and then save the booking: Tourpaq sends it on the next run.
 

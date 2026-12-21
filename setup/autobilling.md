@@ -48,7 +48,7 @@ Most companies need Tourpaq Support to enable them.
 If you are unsure whether these services are enabled, contact Tourpaq Support.
 {% endhint %}
 
-### Creditor setup&#x20;
+### Creditor setup
 
 Autobilling needs a creditor.
 
@@ -96,7 +96,7 @@ If a product is used across multiple brands, Autobilling may not work if the bra
 
 Autobilling sends emails to creditors.
 
-Set this up in **Setup → E-mail center**.
+Set this up in **Email Setup → Email Center**.
 
 Create these email types:
 

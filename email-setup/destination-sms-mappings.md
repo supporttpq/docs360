@@ -12,6 +12,8 @@ Good templates help customers get clear and timely updates. For example, order c
 
 Open **Email Setup → Destination SMS Mappings**.
 
+The page is available when your company has the **Use Destination** feature and you have the **Destination Sms Mappings** user right.
+
 {% hint style="info" %}
 **Hotel**, **Excursion**, **Arrival**, and **Resort** messages go out when a guide sends them from the Guide App. If the guide writes custom text, it replaces the template text.
 
@@ -26,11 +28,11 @@ Use this page to:
 * Make sure messages for orders, cancellations, and payments are sent correctly.
 * Keep customer communication accurate and consistent.
 
-<div data-with-frame="true"><figure><img src=".gitbook/assets/image (107).png" alt="Destination SMS Mappings page."><figcaption><p>Overview of template mappings.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/image (107).png" alt="Destination SMS Mappings page."><figcaption><p>Overview of template mappings.</p></figcaption></figure></div>
 
 ### Types of SMS and email templates
 
-<div data-with-frame="true"><figure><img src=".gitbook/assets/destination-sms-template-for.png" alt="New Destination SMS Template form with the Template For list open."><figcaption><p>Template types you can configure.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/destination-sms-template-for.png" alt="New Destination SMS Template form with the Template For list open."><figcaption><p>Template types you can configure.</p></figcaption></figure></div>
 
 ### Field explanations
 
@@ -55,11 +57,11 @@ Available options:
 * **Resort**: Destination or resort-wide messages. Sent from Guide App > SMS > Resort.
 * **Pending payment notification**: Messages for extra orders whose payment is pending. If the payment provider approves the payment for an extra order but doesn't confirm it yet, Tourpaq sets the payment to pending, and the customer receives the **Order** message and this message.
 * **Cancel order**: Sent when Tourpaq automatically cancels an extra order that the customer didn't finish.
-* **Flight Change**: Tourpaq doesn't use this template. Set up the flight change SMS in Email Center; see [Flight Change - Email Template](flight-change/flight-change-email-template.md).
+* **Flight Change**: Tourpaq doesn't use this template. Set up the flight change SMS in Email Center; see [Flight Change - Email Template](../flight-change/flight-change-email-template.md).
 
 The templates for **Hotel**, **Excursion**, **Arrival**, and **Resort** appear as **Destination** in the Guide App.
 
-<div data-with-frame="true"><figure><img src=".gitbook/assets/guide app menu.png" alt="Guide App Destination template selection for Hotel, Excursion, Arrival, and Resort messages."><figcaption><p>Destination templates in the Guide App.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide app menu.png" alt="Guide App Destination template selection for Hotel, Excursion, Arrival, and Resort messages."><figcaption><p>Destination templates in the Guide App.</p></figcaption></figure></div>
 
 #### Other fields
 

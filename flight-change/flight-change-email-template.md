@@ -33,6 +33,7 @@ To support the different types of flight changes, you can create the following *
 | _Flight Changes Small Earlier_ and _Flight Changes Small Later_ | Used when the time changes by more than the **Tiny** limit and no more than the **Small** limit. |
 | _Flight Changes Large Earlier_ and _Flight Changes Large Later_ | Used when the time changes by more than the **Small** limit.                                     |
 | _Flight Changes Flight Number_                                  | Used when the flight number changes.                                                             |
+| _Flight Changes SMS_                                            | Used for the SMS reminder. Tourpaq sends no SMS when the booking has no phone number.            |
 
 Earlier and Later show the direction of the time change. Set the limits in minutes, separately for earlier and later changes, in **System Setup** → **Flight Change Queue** → **Flight Change Configuration**.
 
