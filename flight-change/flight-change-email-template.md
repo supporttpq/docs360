@@ -64,3 +64,24 @@ All **Flight Change Email Templates** can include the following **variables** to
 <figure><img src="../.gitbook/assets/image (586).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (587).png" alt=""><figcaption></figcaption></figure>
+
+***
+
+### **Confirmation link**
+
+Add `[ConfirmationLink]` to each flight change email template, so that guests can confirm that they received the change. When a guest clicks the link, Tourpaq registers the confirmation, and you see it in the **Confirmed** column of [E-tickets Overview](../e-tickets-overview.md).
+
+To add it as clickable text:
+
+1. In the template, select the link text, and then click **Link** in the editor toolbar.
+2. In **Protocol**, select **\<other>**.
+3. In **URL**, enter `[ConfirmationLink]`.
+4. Click **OK**, and then save the template.
+
+A click on a `[Hash-key-link]` link in the same email also confirms it.
+
+To send guests to your own page after they confirm, fill in **Confirmation Link** in the brand's [General Settings](../brands/general-settings/).
+
+{% hint style="warning" %}
+Don't build the confirmation address yourself with `[MessageID]`. A hand-built address can fail to register the guest's confirmation.
+{% endhint %}

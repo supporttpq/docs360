@@ -271,7 +271,7 @@ This section allows you to:
 
 **Web Booking Link -** URL used for staging enviroment booking
 
-**Confirmation Link**
+**Confirmation Link -** Optional. The page that a guest is sent to after clicking a `[ConfirmationLink]` link in an email, such as your own thank-you page. See [Flight Change - Email Template](../flight-change/flight-change-email-template "relative-link").
 
 **Website Reset Cache Link -** URL used to reset website cache.
 
