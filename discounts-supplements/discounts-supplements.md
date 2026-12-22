@@ -376,7 +376,7 @@ The customer sees this message before changing the name:
 
 After the customer saves the change, the fee shows on the passenger, and the totals update. With the code `CNS`, this happens right away, without a reload:
 
-<figure><img src="../.gitbook/assets/customer-center-name-change-fee-on-booking.png" alt="Customer Center booking overview with a Name change supplement line of DKK 861 for the first passenger and DKK 287 for the second, the updated extras total of DKK 1,148, and the booking total of DKK 16,946."><figcaption><p>The name change fee per passenger and the updated totals in the Customer Center.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/customer-center-name-change-fee-on-booking (1).png" alt="Customer Center booking overview with a Name change supplement line of DKK 1,500 for the first passenger and DKK 500 for the second, the updated extras total of DKK 2,000, and the booking total of DKK 17,798."><figcaption><p>The name change fee per passenger and the updated totals in the Customer Center.</p></figcaption></figure>
 
 The ticket lists the fee on each passenger who changed a name, as a **Name change** line. The amount is the fee multiplied by the number of name changes. An infant has no fee line.
 
@@ -385,7 +385,7 @@ The ticket lists the fee on each passenger who changed a name, as a **Name chang
 To set up the supplement:
 
 1. Set **Discount or Suppl.** to **Supplement**, **General/Specified** to **General**, and **Fixed/Manual** to **Manual**. Tourpaq never charges a **Permanent** supplement.
-2. In **Code**, enter `CNS` in capital letters. With another code, Office shows a warning after you save, and the Customer Center shows the fee and the new total only after the customer reloads the page.
+2. In **Code**, enter `CNS` in capital letters. This ensures that the Customer Center shows the fee and the new total instantly after the customer saves the name change. If you use another code, the fee shows only after the customer reloads the page.
 3. In **Settings**, tick **Change Name Supplement**.
 4. In **Price**, enter the fee. Or add a price row on the **Prices** tab, with a departure period and a booking period that cover the booking, and ages that cover every passenger (for example, 0 to 120).
 5. In **Brands**, set the brand to **Internet sale** or **For sale+Internet sale**. Tourpaq charges the fee only in the Customer Center.
