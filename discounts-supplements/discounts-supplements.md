@@ -141,6 +141,7 @@ The entities having this checkbox active will:
 * Auto Select in Bkg Wnd:
 * Not combine with disc: if checked, the disc/suppl will not allow any other disc/suppl in the booking
 * Not combine with extra bed disc: if checked, the disc/suppl wil not allow the extra bed discount to be given, also this rule applies to child price(CH1 in pricelist). Discount will remove all extra beds from the booking even if it is applied to only one pax.
+* Change Name Supplement: charges a fee when a customer changes a passenger name in the Customer Center. See [Charge a fee for passenger name changes](discounts-supplements.md#charge-a-fee-for-passenger-name-changes).
 
 ### Prices
 
@@ -359,6 +360,47 @@ When a discount/supplement is part of a campaign, to apply it to a booking, inse
 <div data-with-frame="true"><figure><img src="../.gitbook/assets/image (5) (1).png" alt="Save Passengers control"><figcaption></figcaption></figure></div>
 
 <div data-with-frame="true"><figure><img src="../.gitbook/assets/image (6).png" alt="Campaign discount applied to booking"><figcaption></figcaption></figure></div>
+
+### Charge a fee for passenger name changes
+
+Use a Change Name Supplement to charge a fee when a customer changes a passenger name in the Customer Center.
+
+* When the customer opens a passenger for editing, the Customer Center shows the fee.
+* When the customer saves a changed first or last name, Tourpaq adds the supplement to that passenger with quantity 1. Each further name change for the same passenger adds 1 to the quantity.
+* Tourpaq charges no fee for other changes, such as gender, for infants, or for name changes made in Tourpaq Office.
+* The supplement doesn't appear in the list of supplements you can add to a booking.
+
+The customer sees this message before changing the name:
+
+<figure><img src="../.gitbook/assets/customer-center-name-change-alert.png" alt="Customer Center message, in Danish, saying that a name change costs an additional 500 DKK."><figcaption><p>The message with the fee in the Customer Center.</p></figcaption></figure>
+
+After the customer saves the change, the fee shows on the passenger, and the totals update. With the code `CNS`, this happens right away, without a reload:
+
+<figure><img src="../.gitbook/assets/customer-center-name-change-fee-on-booking.png" alt="Customer Center booking overview with a Name change supplement line of DKK 861 for the first passenger and DKK 287 for the second, the updated extras total of DKK 1,148, and the booking total of DKK 16,946."><figcaption><p>The name change fee per passenger and the updated totals in the Customer Center.</p></figcaption></figure>
+
+The ticket lists the fee on each passenger who changed a name, as a **Name change** line. The amount is the fee multiplied by the number of name changes. An infant has no fee line.
+
+<figure><img src="../.gitbook/assets/ticket-name-change-fee.png" alt="Ticket specification with a Name change line of 1,500 for the first passenger and 500 for the second. The infant has no Name change line."><figcaption><p>The Name change fee per passenger on the ticket.</p></figcaption></figure>
+
+To set up the supplement:
+
+1. Set **Discount or Suppl.** to **Supplement**, **General/Specified** to **General**, and **Fixed/Manual** to **Manual**. Tourpaq never charges a **Permanent** supplement.
+2. In **Code**, enter `CNS` in capital letters. With another code, Office shows a warning after you save, and the Customer Center shows the fee and the new total only after the customer reloads the page.
+3. In **Settings**, tick **Change Name Supplement**.
+4. In **Price**, enter the fee. Or add a price row on the **Prices** tab, with a departure period and a booking period that cover the booking, and ages that cover every passenger (for example, 0 to 120).
+5. In **Brands**, set the brand to **Internet sale** or **For sale+Internet sale**. Tourpaq charges the fee only in the Customer Center.
+6. Leave **One-way (only)** cleared for round trips. For one-way bookings, create a second supplement with this box ticked.
+7. Leave **Price Type**, **Age**, **Period/Trip Length**, and the minimum and maximum trip length empty. If you set them, they must match the booking, or Tourpaq charges no fee.
+
+<figure><img src="../.gitbook/assets/change-name-supplement-setting.png" alt="Settings panel of a supplement with Change Name Supplement ticked. Family Discount and Linked To Extras are locked."><figcaption><p>The Change Name Supplement setting in the Settings panel.</p></figcaption></figure>
+
+If the code isn't `CNS`, Office saves the supplement and shows this warning:
+
+<figure><img src="../.gitbook/assets/office-code-warning.png" alt="Edit Discount/Supplement page after saving a supplement with the code cns in lowercase. A warning says that Change Name Supplement is ticked and the correct Code is CNS."><figcaption><p>The warning in Office when the code isn't CNS.</p></figcaption></figure>
+
+{% hint style="info" %}
+The customer is charged only if the customer can change names. See [Name change rule](../transport/transport/transport-creation/name-change-rule.md).
+{% endhint %}
 
 ***
 
