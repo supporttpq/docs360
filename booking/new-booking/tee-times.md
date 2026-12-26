@@ -69,9 +69,9 @@ The **Tee Times** tab in **Tourpaq Office** is used to create a **tee time booki
 2. Click the desired time slot to reserve it for that passenger.
 3. Repeat for the remaining passengers.
 
-<figure><img src="../../../.gitbook/assets/18.09.2026_11.00.44_REC.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/18.09.2026_11.00.44_REC.png" alt=""><figcaption></figcaption></figure>
 
-4. Hover over the selected allotment to view about total allotments, booked allotments, price and cost)&#x20;
+4. Hover over the selected allotment to view about total allotments, booked allotments, price and cost)
 
 ***
 
@@ -85,16 +85,22 @@ The **Tee Times** tab in **Tourpaq Office** is used to create a **tee time booki
 #### **Result**
 
 * Each selected passenger is assigned to the chosen time slot.
-*   In the booking page -> passenger details, the tee time extra category will be displayed with the extras calculated for each passenger&#x20;
+*   In the booking page -> passenger details, the tee time extra category will be displayed with the extras calculated for each passenger
 
-    <figure><img src="../../../.gitbook/assets/18.09.2026_11.08.48_REC.png" alt=""><figcaption></figcaption></figure>
-*   The assigned times will be visible in the booking and may also appear on printed documents or operational lists, depending on your setup.&#x20;
+    <figure><img src="../../.gitbook/assets/18.09.2026_11.08.48_REC.png" alt=""><figcaption></figcaption></figure>
+*   The assigned times will be visible in the booking and may also appear on printed documents or operational lists, depending on your setup.
 
-    <figure><img src="../../../.gitbook/assets/18.09.2026_11.12.40_REC.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/18.09.2026_11.12.40_REC.png" alt=""><figcaption></figcaption></figure>
+
+***
+
+### **Check-in at the golf course**
+
+On the day of play, guests confirm their tee times on a tablet at the golf course. A guide can also check them in. See [Tee Time Check-in](../../integration/tee-time-check-in/).
 
 ***
 
 ### **Related documentation**
 
-* [**Teetime**](../../../extras-setup/extras-general-page/teetime.md) – How tee-time products and time-slot availability are configured (Generic Allotment).
-* [**Golf Course Check‑In Module**](golf-course-check-in-module.md) – Self-service and staff check-in views for tee times.
+* [**Teetime**](../../extras-setup/extras-general-page/teetime.md) – How tee-time products and time-slot availability are configured (Generic Allotment).
+* [**Tee Time Check-in**](../../integration/tee-time-check-in/) – Guests and guides check in players at the golf course.

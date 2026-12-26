@@ -46,18 +46,18 @@ Use Tee Time Rules to:
 
 <div data-with-frame="true"><figure><img src="../../.gitbook/assets/image (489).png" alt="Tee Time rules"><figcaption></figcaption></figure></div>
 
-| **Field Name**            | **Description**                                                                                                                                                                              |
-| ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Pax limit**             | How many times this product can be booked for each passenger (per interval) (e.g., 4 players).                                                                                               |
-| **Latitude**              | Geographic latitude of the golf course; used for mapping and location services.                                                                                                              |
-| **Longitude**             | Geographic longitude of the golf course; used for mapping and location services.                                                                                                             |
-| **Product Parent ID**     | Used to link products that share the same allotment across multiple companies.                                                                                                               |
-| **TeeTime Pin**           | Unique system-generated identifier for the specific tee time slot; used self checkin module). If the product is a child of another product, the tee time pin will be changed for the parent. |
-| **Only first week(s)**    | Allow to select Tee Time only on the first (n) week(s).                                                                                                                                      |
-| **Limit Per Day**         | Maximum number of times this tee time can be booked per day (e.g., 1 = only once per day).                                                                                                   |
-| **Limit before hour**     | Restricts booking availability: **value = number of hours before**, plus an optional **cut-off time**. For example: “2 / 11:00” means bookings close _2 hours before 11:00_.                 |
-| **First available price** | When enabled, the system automatically shows the earliest available tee time price instead of the exact slot price.                                                                          |
-| **Requires confirmation** | Booking requires manual confirmation from staff or supplier before becoming valid.                                                                                                           |
+| **Field Name**            | **Description**                                                                                                                                                                                                        |
+| ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Pax limit**             | How many times this product can be booked for each passenger (per interval) (e.g., 4 players).                                                                                                                         |
+| **Latitude**              | Geographic latitude of the golf course; used for mapping and location services.                                                                                                                                        |
+| **Longitude**             | Geographic longitude of the golf course; used for mapping and location services.                                                                                                                                       |
+| **Product Parent ID**     | Used to link products that share the same allotment across multiple companies.                                                                                                                                         |
+| **TeeTime Pin**           | The four-digit PIN that guides use to log in to [Tee Time Check-in](../../integration/tee-time-check-in/set-up-tee-time-check-in.md). If the product is a child of another product, the PIN is changed for the parent. |
+| **Only first week(s)**    | Allow to select Tee Time only on the first (n) week(s).                                                                                                                                                                |
+| **Limit Per Day**         | Maximum number of times this tee time can be booked per day (e.g., 1 = only once per day).                                                                                                                             |
+| **Limit before hour**     | Restricts booking availability: **value = number of hours before**, plus an optional **cut-off time**. For example: “2 / 11:00” means bookings close _2 hours before 11:00_.                                           |
+| **First available price** | When enabled, the system automatically shows the earliest available tee time price instead of the exact slot price.                                                                                                    |
+| **Requires confirmation** | Booking requires manual confirmation from staff or supplier before becoming valid.                                                                                                                                     |
 
 {% hint style="warning" %}
 **TeeTime PIN** is not saved by the refresh icon alone. If you shuffle the PIN and leave the page without clicking **Save**, the product keeps its previous PIN.

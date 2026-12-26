@@ -128,6 +128,12 @@ Lead handling, campaigns, and segmentation happen in the CRM itself.
 
 ***
 
+#### [Tee Time Check-in](tee-time-check-in/)
+
+A web page for a tablet at the golf course, where guests and guides check in players for their tee times.
+
+***
+
 #### Communication Integrations
 
 Communication services automatically distribute booking and operational information to suppliers, hotels, airlines, and other partners.
