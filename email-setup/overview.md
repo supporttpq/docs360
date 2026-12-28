@@ -1,43 +1,54 @@
 ---
 description: >-
-  Find the Email Setup page for your task: automatic emails, dynamic emails and
-  SMS, ticket attachments, warnings, and Guide App messages.
+  Set up the emails and SMS messages that Tourpaq sends to your customers, your
+  partners, and your own team.
 ---
 
 # Email Setup overview
 
-**Email Setup**
+## Which page to use
 
-### Purpose
+| To do this                                                                         | Open                                                                                                                                                |
+| ---------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Send a PDF with every ticket, such as your terms and conditions                    | [Ticket Attachments](tickets-attachments/)                                                                                                          |
+| Write the standard emails, such as the order confirmation and the payment reminder | [Email Center](e-mail-center/)                                                                                                                      |
+| Send your own email or SMS to bookings that you choose with filters                | [Dynamic Email/SMS Center](dynamic-e-mail-sms-center/)                                                                                              |
+| See how many customers opened or confirmed your own messages                       | [Email/SMS Center Statistics](e-mail-sms-center-statistics.md)                                                                                      |
+| Get a warning when something fails in Tourpaq                                      | [Warning Notification Rules](warning-notification-rules.md)                                                                                         |
+| Write the messages of the Guide App and of extra orders                            | [Destination SMS Mappings](destination-sms-mappings.md)                                                                                             |
+| Add links, images, or booking details to an email                                  | [Links in emails](e-mail-center/links-in-emails.md), [Images in emails](e-mail-center/images-in-emails.md), [Variables](e-mail-center/variables.md) |
 
-**Email Setup** groups the pages that control the emails and SMS messages Tourpaq sends to customers, suppliers, and your team. Use this page to find the page for your task.
+## Email Center or Dynamic Email/SMS Center?
 
-### Which page to use
+Both send messages to customers by themselves. The difference is who decides when:
 
-| To do this                                                                       | Open                                                              |
-| -------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| Let a brand send email                                                           | [How to set SMTP Settings](../brands/how-to-set-smtp-settings.md) |
-| Add PDF documents to ticket emails                                               | [Ticket Attachments](tickets-attachments/)                        |
-| Set up the automatic emails, such as booking confirmations and payment reminders | [Email Center](e-mail-center.md)                                  |
-| Check when each automatic email is sent                                          | [Email Templates](email-templates.md)                             |
-| Send emails or SMS messages to bookings that match filters                       | [Dynamic Email/SMS Center](dynamic-e-mail-sms-center/)            |
-| See what the Dynamic Email/SMS Center sent                                       | [Email/SMS Center Statistics](e-mail-sms-center-statistics.md)    |
-| Get a warning by email or SMS when something fails                               | [Warning notification rules](warning-notification-rules.md)       |
-| Set up the messages of the Guide App                                             | [Destination SMS Mappings](destination-sms-mappings.md)           |
+|                    | Email Center                                             | Dynamic Email/SMS Center                                      |
+| ------------------ | -------------------------------------------------------- | ------------------------------------------------------------- |
+| **What starts it** | An event in Tourpaq: a booking is made, changed, or paid | Your own rule, such as 10 days before departure               |
+| **Who gets it**    | Every booking with that event                            | The bookings that match your filters                          |
+| **Templates**      | One for each email type and brand                        | As many as you need                                           |
+| **How often**      | Depends on the email type                                | Once for each booking and template                            |
+| **Messages**       | Email                                                    | Email or SMS                                                  |
+| **Example**        | Payment reminder                                         | Parking information for everyone who departs from one airport |
 
-### Before you start
+## See what was sent
 
-* The brand needs SMTP settings. Without them, Tourpaq sends no email for the brand. See [How to set SMTP Settings](../brands/how-to-set-smtp-settings.md).
-* Each page needs its own user right, for example **Email Center** for the Email Center. You see only the pages you have access to.
-* **Dynamic Email/SMS Center** needs the company feature **Dynamic Email/SMS Center**. **Destination SMS Mappings** needs the company feature **Use Destination**.
+| To see                                          | Open                                                           |
+| ----------------------------------------------- | -------------------------------------------------------------- |
+| All emails and SMS messages of one booking      | The booking, tabs **E-mails** and **SMS**                      |
+| Emails across bookings, with their status       | **Tickets › E-tickets Overview**                               |
+| SMS messages across bookings, with their status | **Tickets › SMS Overview**                                     |
+| Totals for your dynamic messages                | [Email/SMS Center Statistics](e-mail-sms-center-statistics.md) |
 
-### Related pages
+## Before you start
+
+* The brand needs [SMTP settings](../brands/how-to-set-smtp-settings.md). Without them, Tourpaq sends no email for the brand.
+* SMS messages need an SMS provider, set up in **Setup › System Setup › SMS Config**.
+* You need the Administrator, Brand Manager, or Support role, and the user right of the page. **Email/SMS Center Statistics** isn't open to the Support role.
+* **Dynamic Email/SMS Center** and **Destination SMS Mappings** also need a feature on your company. Ask Tourpaq Support to turn it on.
+
+## Related pages
 
 * [How to set SMTP Settings](../brands/how-to-set-smtp-settings.md)
-* [Ticket Attachments](tickets-attachments/)
-* [Email Center](e-mail-center.md)
-* [Email Templates](email-templates.md)
-* [Dynamic Email/SMS Center](dynamic-e-mail-sms-center/)
-* [Email/SMS Center Statistics](e-mail-sms-center-statistics.md)
-* [Warning notification rules](warning-notification-rules.md)
-* [Destination SMS Mappings](destination-sms-mappings.md)
+* [E-tickets Overview](../e-tickets-overview.md)
+* [SMS Overview](../sms-overview.md)

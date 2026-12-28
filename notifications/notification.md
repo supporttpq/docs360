@@ -196,5 +196,5 @@ This saves time and reduces duplicate work between agents.
 * [All Bookings](../booking/all-bookings/) — find and open bookings referenced in notifications
 * [Service Cases](../service-cases/) — manage customer service issues that may also generate notifications
 * [Customer Information (Errata)](../customer-information-errata/) — notifications related to customer errata based on booking and stay periods
-* [Email Templates](../email-setup/email-templates.md) — manage automated email content triggered by booking events
+* [Email Templates](../email-setup/e-mail-center/email-templates/) — manage automated email content triggered by booking events
 * [Extras](../extras-setup/extras-general-page/extras.md) — the **Display allotment** setting that lists an Extra under Extras With Allotments
